@@ -1,0 +1,2593 @@
+{
+ "generated_at": "2026-12-29T12:43:50Z",
+ "keywords": [
+  "السكة الحديد",
+  "سكك حديد مصر",
+  "هيئة السكة الحديد",
+  "نادي السكة الحديد",
+  "معهد تدريب طنطا"
+ ],
+ "counts": {
+  "news": 357,
+  "youtube": 87,
+  "telegram": 8
+ },
+ "source_status": {
+  "google_news:السكة الحديد": 105,
+  "google_news:سكك حديد مصر": 102,
+  "google_news:هيئة السكة الحديد": 100,
+  "google_news:نادي السكة الحديد": 100,
+  "google_news:معهد تدريب طنطا": 1,
+  "google_news": 408,
+  "rss:المصري اليوم": 0,
+  "rss:Egypt Independent": 0,
+  "rss:Daily News Egypt": 0,
+  "rss:Enterprise": 0,
+  "direct_feeds": 0,
+  "youtube:السكة الحديد": 20,
+  "youtube:سكك حديد مصر": 17,
+  "youtube:هيئة السكة الحديد": 19,
+  "youtube:نادي السكة الحديد": 14,
+  "youtube:معهد تدريب طنطا": 19,
+  "youtube": 89,
+  "telegram:صدى البلد": 5,
+  "telegram:اخبار مصر": 3,
+  "telegram": 8
+ },
+ "errors": [],
+ "news": [
+  {
+   "title": "أزمة محلات شارع المحطة بالأقصر.. من عقود 2005 لإيجار 20 ألف جنيه",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5tYmZrVDBwVDZ3a3dZSy1pQUlHMkVBRnROeF8wWXBUSGRwNnZiUTlVMjJEZ0ZLclNLTEF4aFgxX3JKQWVMLVE?oc=5",
+   "source": "القاهرة 24",
+   "published": "2026-12-29T11:33:18Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "من القاهرة إلى بني سويف ونجع حمادي إلى الأقصر.. سر تأخيرات قطارات الصعيد",
+   "url": "https://news.google.com/rss/articles/CBMi1gRBVV95cUxORElKLW5iamZaY3NIb2tZdHFOQU03QkNtNzFuWWZuLTlzV0hwQ1V2M0V2ZTdoeFA3WUVMSElmcGp3WFdtRV8xdEs2elNnWGFuTHEtZ3BBRy1vSUZqM0hKa0lpOEtFNGhsMHI5NHpZTWFMVkdiSkxSQ2MzOVVDcHF5clh5VHlrcVFkcTF1TnBJa1BGQ3JNRkw0SHBKMDY0bTdKNUMySDltSm1qZzMxQXNVV1o5X0NNcjZzNjJKTDJMN1IwdzFsUEpJUjd5OURjNTJWWDNJVDkxS3FhZ2prQXQ0a0k1b21qRnh3allobDQ5RDRBRDRDZm4yeFZSc1NDZDQwTzlhczdueldWYjJrT2U2cHMyY19Xa1RmSE51Mkpna2JxQXg5LTFsNjRHeXZQNEIzTFZ2M0dma1FIVkgtZzhrNkw3ZkZNU0NEc2Y4VV83TmFOWEwwel9IVVhkX0YtSm5oenFNZEZoUDd3UlBjZGxTLVliSnROaDBSWEg1QjdFWWdUdUNPUjd6NkJUcDlUSllkYkZ0TzRZOFFnMWMyQjA5YjU4cXdoaXIzLTRXckJtT28zVkJMUGZUZW1pbUVGNUtWMlhVWGdkZDYxN2ZleExHaXkyQ0J2aUVDUnJjQksxQnpvNmozeS1fV3JjTkpjNXZIWDhDYkZrQkRwY2FaS2xDc1ZFNVlKUW5IUGxWMG9RVnJJZkJyWTl6UmlnNmh2V3MzRW5DWFN2VGVzZDJfWDYya3M2d3JIcTZOWnJwRHV1ZmJiY0RuRHlGZ2VlUzd6SEhObVg0NUZR0gHbBEFVX3lxTE9valIyTG1UcWVSYXdKOW9TTVN1VlFSOGV3V0xHN2ZyT2dncTNHbFNnUmFhWkhfcl9jb3VJUEt4dkNwNEVZSmp4RkM4WUJ0WE9CSy1HYWd6UGZtd1doU0ZyNUVmdHVtNXJYVkV5MlpBOUFDQV9raVFrZmUyQWVrNkJNa2dvNkJUTTFFUzIxSXpYOHJycFE4ZUx6algwVjliNVQzZEM4SDNCRksxenhuOV8xUFJEcTV1b1J6QlRnR1VIbFVYWGhhTVU3R2YyNFhfSkJiSUpXT3lqR0pxLUJpSVIyQjAtUDBwVUotVmxRTTNkcTJFLTR2R3VxY3Z4SFhmTGktc2YzdGhlWUFmQ2c1Z1E1UXp2WElIaVlXNDlvMld4Y0hOQk9yNmd3bmc0cWhpNDVqbks1QkFsTVlkLVFaejAwRXlBN2dPRVhJMjZ6UUI2QmEwZTk1dEhvVnowZ2tNZjN3WHlJVDlMa0I4UW0xWXFSUXlLX2tqQ2ZEMFZDN0Z4WFF6SFlWZFNxVjFfWnVvVWFwMTNhWDZkSmJwMmFTaWExZmt0cmZQYmM5endydGVJaGdjM1hzSWhwM2djOHV3MHRNaGtIOE1IWEFQamp4SWZ2MTVwSlFvaXpHMWtMdWxtTjRPS0EwNGZuYVJtcTdCWGFxX1hNaTM3LWVDVGxBeXQtR2MyQTdtVGZMNFNkVVdtRXRseGlHU0xxNFVUYnhEWC1TUEpnRTVIaHJYRUs2ZjRuSzlhQlYxWWFKbDdueVFPZG1ZRGhzbjlQM2ZpVmY5d2ZLRi1ibXAxT3RIRQ?oc=5",
+   "source": "Masrawy",
+   "published": "2026-12-29T11:22:33Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "الفريق كامل الوزير: لو فصلنا كل مخطئ في السكة الحديد أو دخلناه السجن مش هنلاقي حد يشغّل القطارات #خمسينة_اقتصاد #مصر #السيسي #الجيش_المصري #جيش_مصر",
+   "url": "https://news.google.com/rss/articles/CBMikgVBVV95cUxNbzJQTXg4Tlh2dndNR2JNNDhJMTJlcmExT0JSV0p0cWRiZ3pqeUp5RzNnTm5kdHZKUUVnc0RaalB3dWw5ekdaTWZPNzQ5OGt3d2NBdDFUQTJTY2RFYWI2Vm96WTN2QktHcElNN2ctZE56bldiRmUzTm85ZnZUYTY0NnRxUHBPSEM3SUxGb05BQS1ETi1kUWpEeFVMalRoWWtqZ2pxM1FfcGU0aW94RzNHWXAxUFdUVGJyZFhKZ1ZSUU9TbnRuSVkyQTJSUVMwMmN0NGNldHZfRlBNT2VQU3B5N1NPM0NXYThXWmRoeUJlMkpwS282QjEwRVRxQ1Vsck9MTlM2X3VfN2ZpTlJRMkhiQjRBYTlTMVZKZ3IwMTAzUi1iZkxWMXNpOUlOZUhZY3EwNE9WQzYzem5uMndoQ1g0VjdHaTkyYm1fNVpuYUdNZUNCYU9hNm5qT01QTFlZd1NfTlBDZ2Z1dTZwWjBfREptdGtVYkVoMkVkWnlkWHRlakl1bi0wVWl5X3YyQlY4T0NVT3k0ZlBLZjYzZHYySEMydEloZE4xSlBCNGlQQUtXMmtUVFpjc00wRERoSTZuWG1FR2o4UW51dUE1dHJpRkkyamR3NGpqV3VGeExCSDlFc0pCcU1fSlc2MERhT3lOdjRBR3poSmZNMFpkbjJwckRKMVUycDlINWdwUFZaUjdCVXJTZXJ4c0otOC1zQUlCTDcwRGhEOU11MHBMRUFTYXN4UjJkYkRxdk9DczAtVjdVS292QmMxQUhaSEx2T1l3MWFrbm1yWU1SXzlfVVZvcXBJbTlicjRiV19NbC1LMDZFZ25hM3dKVkNDbGJXMGZGdkgwVGdwa1ZMcTZLRXFGVEcxb2NB?oc=5",
+   "source": "Facebook",
+   "published": "2026-12-29T10:58:06Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "السكة الحديد: تعديل مواعيد بعض القطارات بالوجه القبلي اعتبارًا من الجمعة 1 يناير 2027",
+   "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNNmE5dXVaUGxvVFV4aFJkWWN4RDh2a2RDZUtxNXRHYU9TY05kU1pJU1RYZmtaVjlqLXJycmRUNHhfRWRaMWVaMWJJdWo2dWkyR2JuT3BKSm9rLTJLZ2pnYzloblNNT1h5dVlXcXM2RzVJZTNzanBrT3BqSm5OQktVanY3emZTeHJNR2VWcUdjY3d5Ylg1TkpMTmhvbXlaWU4xRnNiYzdNUDFpWHc3ZWpfcGhOblFLdFNYOXk1b3NldU9YMGJMSl95a0Y3QkJYeXEweGtUYTVVNXQ3MVJKcE84bHo5eWdrdkM5WDMwT3VOeVdORzNPWW9kcEh1dzNaWkgxZXNfTVNxVXJPT09ySVFMcGJIWnpVaUJxeThtSjFzQ1BMR3Nwalk1emhkdlpZWG5FcV9yT2YxUnVGQlQtQ1VaamhldU5BdlJJVG9yLTh0ZHoyVXV3Qk03b3Exa0I1TXhpUU13NllURndyRzhKbzhYc3lNRlJRSEU?oc=5",
+   "source": "بوابة أخبار اليوم الإلكترونية",
+   "published": "2026-12-29T09:52:27Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "السكة الحديد تعدّل مواعيد 3 قطارت بالوجه القبلي اعتبارًا من يناير 2027",
+   "url": "https://news.google.com/rss/articles/CBMisARBVV95cUxORmJpV0dvLWdLTWNyZkd5aWdHTXFsUnN5RktYNG1TbDZWQ0UtcnFFeTloX0ljOWp3LXRDZkVpNnBIYXd6UHQ2QWs0NDNuc3pId29lOElYUERnYlk3dGtrY1YyaEN6UHZCS0dXT3F3NHVUbW1KeG5CaklBQU9ldmNuY2FQelRBRk5JakJ0ck4wU3gwQlhvRkJYZ3psQVNTWWQ4TGIwVnlja1lJREtUd2JaMUlTdDJydEpqT0tNYWFVeU1XSXJBVmxwVUdRM2dGQ0h2eXlYR2RGV1F1akh4YVhic1pSS2EwR3ptbzNwU1hYckphR0tnYWlUcTVaM3M0XzFuZXVEWHZHMVh2aUlNTDltaWtJYzFodDcwWVluWGd4aUR1RGRPTTd3VGQ1SHExZzdHTl9PaHFsX1R1eVZSMVdWYlEwbFNrLUprTC0wd0FlOWJtSEdZc3dzZEhDTHdZVnMxc0NTU3lLd3d4SlY5RWhYY3ZFS0cwX1NOcEdmbXpwZHhhZzVHcnNlZU15WHRRZm9ZZm5uc1Q2N3J5NG5LbWZCemZxX2p4bnQ1T1ZMVlAtaFk3WEtOVjJxMVlta25UREtHSU5zazZiU0ViZmNCaHUyQjlKOVU4TEs3ZFFnRGlPVjVGbGx6R0JoczY5OXk3aFE3a0VPbE1Pd2Y2elRZUDdTOFRCeE5vNDlGRGdCUEhBbl9rUG1MNGI2Sm9ZdHN4LUY2aldmUENZS2hkNlk5cUZQS9IBtgRBVV95cUxOVTczWm1kVmt2cjk2SjNNblkyaVlfWnlFaVNQRm5KVDhkUzl0emNackVxaXhpV2lrS1ozLUkyd0lTc2I1RndWU0F5a3ViYXRRYm01OHl4eEtYNHhuRmF4UF9TYVAzVDk3WjllOTdTU1o0dXF2cEpFR2pPUHRsMDFpR3VRb1VrZ2c4NjN1Z2JKMFIxZ01WdnVELWpFaGduQ1U4Q0RSNUVDZGMyNFpxRkFUUV82bmZmRzhNQmlvU19SaW5aV3laakNzLVEtQ01rSms1TlhvTm1vWmdvX0VzeEI3emVETVB4N3hzTFo1MlBPbGRIaEI4dEtsYjRqTWFRemxsUHpHTGtVTXg2dzJHT2dzM1RKZ1VvbjhHWExPX05IMkRJbjNibUZVVDAzcjVZdGwtVUZiWllBZ08xU25zcGdodWdweUFsZDVQeXZ4bDF1N2VTVUQ1OEtaYWpYMzQ2TTEtYWs2Y2hFMW9iZi1STHdyZl81c0l0M25fMUNncGIzbXNJclVnQmxaUXZKSEtreUVjbm9Zd1JhY2Q4UDhFSEJFU0h0YkFwcXNDbnlYOVZYQVE0UzBzNzlZZnJVVzRwcHRqc2VCYVBUeFNCOFJxLU1HQVFWRTB6dWo2VlJ5Q3ZkblFoekRjaThHRlhhN1BKNUwwUmR4UDNlWE9KVHA0YXNja19ORTNfYzI5NHJnZ3NTRmN4eTcwU203eUk0ZTc5aDloRjQ5TC1WTlVBVTBSVmp5VjVjbVdrQQ?oc=5",
+   "source": "Masrawy",
+   "published": "2026-12-29T09:22:53Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "السكة الحديد تقرر تعديل مواعيد بعض القطارات بالوجه القبلي اعتبارًا من 1 يناير 2027",
+   "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNc0l6MlA3cnU0ZGstN3ZrOGYtS1FTcXZHX0t1YmNhemVPV096NVZOSmRTWVpselh5SGpuTEk4Mlc1UFNBZDJLUDluTEZTczNIWWx3b2wxSjRXcVFzaDl1M19GbnVxejNreXViWGpGVno1bWxYZWtBOFRSTmVZb0hSSDZCV2dlY2hqbGpHRm5qRjRISlM5VlNJU0QtbDFYTmprM2kyNmlfSVhVNVZ4NmpFYzFxZnBJck5PQjZDazdDQktIcUtLM3lyaDhCdzNjVHNKMTF1dmhKdmg4VTc2OTZaWUVlR1hhTElxdjh3Sy1UaDhqdkpzT3BuZ1pjeS1DWnVNOU1KTl9jS2FkQjg4VWVKS2JJZ01JUEE1WWJDT0pxanYzczJMalBBS2EwTW8wNmt2VDFicWlkUV8tQkM5SWt4U0JB?oc=5",
+   "source": "قناة صدى البلد",
+   "published": "2026-12-29T08:45:37Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "الجمعة المقبل.. تطبيق المواعيد الجديدة لعدد من قطارات الوجه القبلي",
+   "url": "https://news.google.com/rss/articles/CBMimgRBVV95cUxNVzRxTGJyNG45WEk2WVYwdDNJR3haNlNNYS1rSk5WNkZsMDN4UnBCRjYxT284SkVBbGFfUzhRZ3A2RTU4dzRyYUtuTThqa1V1UFVoell0V1BZd1ljZndCOWJERkEtUDlnOWhqazNYMU5reFpaRXMwUFdnR0IyanlYaFlOeDN1Yi05M0ozM3Zyc0VFUC0zWUxYTWFtYVJWdVpfb0dGaXlCY0hiNWRCSm1PNW5YZFhUcU5heGlaNDJqMU9JWlo3LWpScDY5RlZXRVIxZllFc2dJYV9KdmhtRlpRYno4STEzTXRiY0p5QXlxallGRGVSMTJ0dEVjbmRVYzB3ZVBMa0x3R0JyNTFUTHNKVjlBTTlPeHpQUC1jTjBNR3lMS3ZlMmdOZUNnNC1XYkRrOE9aaXh0VV9PMlJLMmR4QVhpZ1hnRDFfSXNoOTlCUWhxbHBBN1NtQnBHLVdNOTdJWndYWDNCalV3dTh1ckdweV9pZjBIT0hEOWlaR2hmUWRtbzRMS0RyUnpKUmhwX2lPaXZGcTZwNVozWm1xbnRCN19tbzNHY1FlcE5JY3VDUEdpamJxVGpLenRLWHAySmc0NlVrMDhKWTd2b2ZlTmZYNGJWWi1uT210VElMTFIzRWhYZnBiZk1nV0NqbUpXcU5KY0ktM3haUGRWdExybVJLeDMtZ2g2OGJMM1ZKcFA3VjhLdG9tWHNwWTdn?oc=5",
+   "source": "صوت الأمة",
+   "published": "2026-12-29T08:38:00Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "وزير النقل يكشف خطة القضاء على المزلقانات الخطرة",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tVFNqd0NYRjkzaGJTS3ZEUWl5MUNLWFRLOFRoU0p3SzJRdkFXc2JKRXdPVWFTclNvOHdNYkgybWw5S0E5RUdYaXEtMmltRlpXSUxfN0FKRVRKSHNoTXZZ?oc=5",
+   "source": "المصري اليوم",
+   "published": "2026-12-29T08:29:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "السكة الحديد: تعديل مواعيد بعض القطارات بالوجه القبلي اعتبارًا من الجمعة 1 يناير",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9teWY1bEYxZUxTckNoaFlTWnVyYWRIcWxUb2tKVHNHTlZKV3hibkpxLVNERElWdVFhYU41ckpGWHFqZTZCMVQ0YVhrdGpNeHJVdGxMUnhMUklrRTkyNmtn?oc=5",
+   "source": "المصري اليوم",
+   "published": "2026-12-29T08:27:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "السكة الحديد: تعديل مواعيد بعض قطارات الوجه القبلي اعتبارًا من الجمعة",
+   "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxNZ0h2QkZQQm5KSm1jUTBZRFpYWjBnWjJRSUNfYzg2WXg4dDBYaHlqdlZ6cUROV09wckh1UzRnSVJwRXVfYnR2MmxDWnh4WUZVRUpGaU82Z0pmZjFDaVREOHBYc0stbElyNFBHMUtXY2NfeFAyQ2xXeWhleVU3dGFEcXA3SmJQMFowX2FtUXl2bkstWS1qVXlJWktrcExhb0p4ei1qd1VZVjR5OGJQNDgtYklETFpDU25YWnRLRFRzTmtDWDN3SUNjUXNyY0lhWmQ2QXh5NFE3TElvYmRRbmV4RXhuWko2d3Nld0gxMFVsOGVqeDYwbXVnQk1nV28zSnh3OGNCdFhqVlVSTUlQbW9RNzNsYXowc1Y3ZUEtUW5lNXUzb0tvcE5Rel9aS29tRll4aU5CX2g3SlF2VWZjTGRrN2hwZ1lCN0NkekQyQlVpUzF5UnJjQzVMY3dpU0FlcXNvU0g5dHl6dUg3UnlKd3Q4RlNZZ1JWR3QtbU5wTzBZamtCY29UZ2NiLVE2NzlTU3lhd2ZxUXBZLVhtQ0FzOE1vZlBsenJmb0JJd0ZOV2JNSW9pWlZTRXdTYUlmNFBIbVhwLXR3d1g5TExvclNoTzZMRlhiekY3ckh5Vm9VUGtVSklyZEhFeGFiOV9zTzZoaF83QzQxWjVUUzhuaktBb201clRNUDB4RFnSAYIEQVVfeXFMTU16Y3c0SXRLUkU3MWhFanFPcjRDQndOekpOakw2Mkk5ZVNiS1Rza05xQWZpVDg3UWEwNEFPbWlEY25kNW9XOWtGZl91QWhERWlMeWo4V2ZVc0JGaGhOU3RQaUhVM1BoOW1jdUZHRl9UT0NDdzRXUUljTkh2UmJSR0N0SWgzcW8zZFExUlRCU2tMclNTQ3JlWVJyemJrRGdBZnBZQ0tJUEVVZXExVFlXMGNYWmE0YmhYRWh5bG9pV0JQUlpGb1VMRFlEQS05dW5IN0J1QTMxWWlvYlp1NG9zYWtKT1VZUlZBQk41WEFsMm1zcUVHQklURnlUZC15Ymp0anJMa05pNzd2OWNqLUhPcmpTQThsYXBXcVBHQ3lURHJNVzFBZWN3S2U5WnhfWVZfa1pWeWRwTC01RlNUV25VLVlBTDA4QkRFVy12VjhqanZ4NEJodW4xazVNNVZMbkd6R0lHX2ZQNUc3U3VhM05Pcms1QUpab3VJQV9FUDJoVEE1RUUzMk1sNzBmZmlwdDA4WU80YjQtVkFUbUNRM1Jtcm10MER6QjJTLTVIOGRHQ0lOSGxHQWhhNmNwU1ktMENfNllsZUI2QmFvd3lkbUoybWFSY0dRdmZOXzRZbTJHNURyY0c3QU45TDlFNVRSZ0IzM0lfdm5xUmJNNHRobVRUWDhRQQ?oc=5",
+   "source": "اليوم السابع",
+   "published": "2026-12-29T08:17:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "السكة الحديد: تعديل مواعيد بعض القطارات بالوجه القبلي اعتبارا من الجمعة المقبل",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPazVNY05aQl8wTmIyeFlWTFlfeTNFdTNBcWVzVUM4Tk01RnREbm9lXzhSZ1dzNmRHbFlxaGRGOEpHWjVoNGVSQjVFR29nZ3pvV1dnSDFCZndpMkJVUzZjbEJ0WXM1bTF3SmtHYlR5Y3RfZE5WZTJmWkhoT0FsZENqZXBBUFdfYzNYVzVFN3VKOVNaTFpkRzMtUG9GeDhGQnJ3YkQ5ZEQ5cw?oc=5",
+   "source": "بوابة الشروق",
+   "published": "2026-12-29T08:14:37Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "السكة الحديد تعلن تعديل مواعيد بعض قطارات الوجه القبلي",
+   "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxPV2tZVVdxemxGVF9pUmh6SDl6Z3Q4aW9CN21WbUlTUGphZUVzYUZzMW1UVUNqU19oV2pxd0dheXJzVVhlOXNuRHREX0VvekNyUUNUMHFBUllRa1RHM0doT1BpMjV4Uzk1eWNZVjVBamZldDhLYW9Vblo4Mzg5OG1VcmQ0U0s4SnFvLWRJMUNMQmkyaUtzUXA3N2dmbXk1Szl1LWU3V1A0Z21qSUwwcXdnMFFwTEdwRWh2VkxBZ2M2SzBjOEhiQjB1MGhvdEFvUGVQVk5ZOWZMcG9qVmhoME4xZVhPR2F4bkxJRFVDWDRvS3d4dXYyZmppdVRfR3FOZHljYmt3bVZmVVkyOTFNZzlNdDVlczlWZG9RSnNzel80M2dGRDFveTF4TkdCZ0RQMXJ6SThURjlhMnJWQm54VG5CWXVKZ0dZU0xNLXlmVkxFLWVMSVA2d3RwN24yeXQ5SnQybW9qb21Kcmo0dndlVWx4WHNYR2VPUTh1SlR1LUxpc0x4NGo3bXR3UFdhR3JwcXRRc1QwVkZCX1d6MEk1aWVSX0gtWkQ5QkRfM1psY2FCZkxqZDl6V0VGcTh5S3lUQUV2bEhoVGFiNUx1dw?oc=5",
+   "source": "مبتدا",
+   "published": "2026-12-29T08:14:08Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "\"السكك الحديدية\": تعديل مواعيد بعض القطارات بالوجه القبلي اعتبارا من الجمعة المقبل",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9wOGpPMVkwWm42eFJJS2RtTTY4a05tMDJuVnFJR3BoOXVUWjREQkNYZXc1bk9pM1FwTWpYdlJHMnNQWDZJUGV0Mm1yMVZ5cmZKb1E?oc=5",
+   "source": "بوابة دار المعارف",
+   "published": "2026-12-29T08:11:26Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "السكة الحديد تعدل مواعيد 3 قطارات بالوجه القبلي اعتبارًا من 1 يناير",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NSU54VEU0bWtkcHd6cElHYnZ0dkZtTzZGQjdEZGc5QTd4YmZNb1FxWTVyeHV3Zm1KSHlmQ1lYY2JQZ0hQRzFKSmtBdHpFMUxsMlhuNGV3?oc=5",
+   "source": "بوابة الأهرام",
+   "published": "2026-12-29T08:07:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "مواعيد القطارات من الإسكندرية إلى القاهرة وأسعار التذاكر اليوم الثلاثاء 29/12/2026",
+   "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOU1JkVWVpd1FVVHNRMnFzcm5Xbkh4dTR3LUR5YTVrWUtNUDVkXzRodmZpWXA1MEItTlgwUmtzczI4dFRxWnVwd0ppRkR0cThnVzMwQzVCRk1ScDlYMW9KdTRKWmxEb3F1M01IZEItNUUwMV9HUzFfOURFMjNBNXAxdmt2TzdPNWtZRHJfaUtpS1lBTWRYaGhjTlhqT2p0aGVWMERQWUdteTBIZ3YweFVrQXduQjZJOHI1ZnlzbHhuSmhEUjliQmx6N1NqQmhMYjM3XzAzQnZ5MHJqWWFjM18yYm5VaXBoaHF2SGNRNXBUSnNCNEdpaHlOQmtNRmZWWVhoYjFnajlpdklaVkhLRHd1QjR3YjZURnBYNEhoZGxBX0RYTmR5bnptclNUV2t1c19udXhuRlJqUDBZQTliOThQRnVibE0yUjVlcExsRFV6Uk8?oc=5",
+   "source": "أموال الغد",
+   "published": "2026-12-29T07:20:38Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "خريطة إنشاء كباري أعلى مزلقانات السكة الحديد الأكثر خطورة في المحافظات",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5GWG9hXzFqODY1S05hS0paT3pBN3ZQY3dEeHJNTGVjREkyVlZhV2lFV09USktxZHRTOUZZbFlrRWE4empQSzVLN2xoYWRzWTIzRFJWaWN0X0VpUnBL?oc=5",
+   "source": "الوطن",
+   "published": "2026-12-29T07:09:36Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "كامل الوزير: إجراءات الأمن والسلامة بالسكة الحديد أولوية.. ونعمل على معالجة العيوب",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc0VieXZDNDVYdVZId3dVMGt0N3VwTjgtaW8tNUgyQnJXLTRaRE1kM2UwbGpvbnRFNWFvMHJqUy1kMGdDZHZHMXNyZmpxeVEzVzRTM3hKNEVubHpjOFlyTlNWZVpPMFdOX1VUb1E0TXRoS2ZRRkwwQ19sdlZXOGh2cVEzQW1VUEUtcnZIeE5zeFJzTDVEbl9KajBNb1hIWVdLNjBiQnYwRQ?oc=5",
+   "source": "بوابة الشروق",
+   "published": "2026-12-29T04:43:07Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "كامل الوزير: لو فضلنا نفصل أو نسجن المخطئ في السكة الحديد مش هنلاقي بعد كده",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNmJRbl9OcVV2MlZJenJncTIwdE11dDNRSTRvYjZjdW5VYVRRTWJ1Sk5hYVJWblhHdndoa084ZmxVT3o0b0o5R0hkUm5MN21ueDd1V2hld1dVNl9Vbmx6VmoxVi1JMUUxU2plTlUzOXp4Y3ZkeUNpcnBZUVpKY0hyV191ZkZ2Uzl0b1k4NVpKaU90Y3hxcVhZc2sxc3YwQWxMdjl3Vl9oQQ?oc=5",
+   "source": "بوابة الشروق",
+   "published": "2026-12-29T04:36:23Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "السكك الحديدية تناشد المواطنين بوقف حرق المخلفات بجوار شريط السكة الحديد",
+   "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxOQWNhdm8tUlItLXBXZnBOQ3BJYTY1SlI2QlF0Y0twR2h3Q3VCSk1BVnNlZzlKbHk0WnNoLTh2SzQ1YkFSbDJXUTFYQ3QtZ25LN21OcGdod3ozTm42cDQ4TFQ2T2xjVzRYLUJzaEtWc1dhLXVhcm9KdTdtcDBYelBxRzZmRW9JNkZCTU5JdjlZcWNFdktlSEE1Q3lRVDBwY184bHZVd3pnZlhiZmpPcE9wbDdQVW1YNnNCWUhJNl9Hc1paV01pdUt5b0R4MktJVkUtTl9xNjA2NklIclYzUlNtdnd4Sm11TGlBaDU3cjlBM0c5MkZBLV9lNXNrcEtYY0EyR2xjRG95TzRyR05FQ0RVdVZGams3SGhmRUd6a2lSdml6cTMtYWJMRnRDSWNZYWlvTFNXWWtXdTlXNmthNFlkWHFpcVBhVG9KcFZaRVhrLUJvMG9GSjNYekNEbDZWUU5MRHlZQU5NNGVseWlmQWIwVG9JZkVSUG1QYk1sejR3TXNTWWYtNHdaWG4wSG5OeGZXbUhzNHd3VlUzWDREWTJCdW5oNFJRZllFYkdtbDl3U1VIMWhKVUEzdEdLaFltdktkQ09PWUJkWU1aUFF2bnp1RVJXM0VJZHhfc0h1dllRMFZSS1FzS0JuQ0V1SWp4ckNLTThwV1ZocnRVV3JWXzdjNUpoRG4wX0RxRm9pLUp1cG1oUWVKSnFZOFJpY3VNNVNnMVAyUHhJUdIBogRBVV95cUxNNHhnN28yVHktWTZuTFlRZndMakdLLTZpZXkwVVdldFdmckJ5WERZRk44SmVuMGNwaUtBeDZXVTFZd3RxeG5acERTOXMzNnBmS2YwUmZPcnFjaE9XYzBQcXNnSE45NDdJSklheF9IUUZWT0c4cUpMVUZZZ280WWRidVl3MHFVeEZ0WUZYRGctV1d5eUJWMkt0bVJVNnRiQmxSMzdFdy12Ml9IS2hZVWdjSmpOakZ4X1VRZHNTRThSODduUW5jdnl0WDBpb3QwOG1UM1l5MFB2NUVXMkh5Mm1qMTk0QjR6YmNzZmVMYWhVX0pGN2pXNVdvUHptWEI3aHY2VUxQVjFzX1dERjFaZGgtUFRHQ1FhU0llRGRUaTltaGlMeWUwYXNZa0xZenlmeWRfWWJYQnNndzJzWEpTMEpNOU5LUGZlZFQ4NlRDV1M1SXdMQzFGM3pCaHE1VnJfLUlmMldDTlJxdTlqbkhLeXYwaFI2d0FZdFVVQi1xbV96T0NwMTZXOWpyN1kzdWFQV2VEMEJYRU9NZjBRQkttMTVydWxPS1RlTm1TOExROVVpWWl5Q1lPS251aWVTbE9UejZka0NpbzM2NF9oZV9Ia0w1TGYxd3ZnMHo0Z0h2YTNFdFVkQ0hRXzdRVThSV3gxaWlzVExrXzZsS2ZjT1RNMEFiMFBFNGFPQzFpaERJajJBRHozMUw3b3ZDMF9WMUllTWNNUGc?oc=5",
+   "source": "اليوم السابع",
+   "published": "2026-12-28T23:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "مواعيد القطارات المتجهة من القاهرة إلى المحافظات اليوم الثلاثاء 29-12-2026",
+   "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxNN0tkUVE2cWpuODR5WHE1UkRGSE85S3Rac1lSUm0yczNtdTM2aFlZazdmd0VHVzNaZTBZV0c0bkJZbnZJLXh4NmJSZU5DN1g1dE81OC1WZnJkdzNBQ2RyQ0FnOUVPTE05Ml9HWUk2RkdEekFXc0owMmc3QzhNOC1tXy12RGJHSl9wejlYTlluQ1BxZDk1Y0NVeWVjQjZnaXl3ZjRkLVZQejF1YnFEYW5TdWQ0cHZsYktVRWdTMWhUcVVTQTlCQVNWVXhJTHlkaW9VMlRFZDJfTVBRQU5ZVEZHQ0RwU2ZGcy1fNjhjV180QWNxajYyWlVpM1ZRTHBoRWdqZUVXZmJXVE9RZG5vOEZYMndlb3dKTWRfU3VQWWVJZ0pOYXNVLTFnM3cwMmdvU3ltZjVxN21HYnlHU3RVYnFvRFI2WkRuNjJHNXVzemFTU1g3ZzJwV0xwOHhHRy1FWjBQdlhzRVJ4aHprdzZMcDNFVXFDbGxwcGp4WGMxX1pNcFZtM1o0Uk9SOWxGSEZDbUx1TzBfQWY5T0NNOW5ub2c?oc=5",
+   "source": "جريدة المال",
+   "published": "2026-12-28T22:30:00Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "وزير النقل: تنفيذ 40 كوبري ونفقًا ضمن خطة تطوير المزلقانات الأكثر خطورة بالسكك الحديدية",
+   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQRl9vZkRWTWZUS1NCaERMdGpWTXlqeGRQdHM2Y1JFcGF2M29SWlFLS3p0YkY5Vjlpd0E1bHJnN2l4bzF3MzNyYVJPbncxdGp2elBVQVROX0J4OVBaSm03bzRncFlzY0NTem5VbU5RZzNBVFJWbTEtVXhFaDRkYmFyS0xRVXA5QjQtNVhhbGNoNFo3SGNIdmhPc0huVXBVYWlKWlhUb01zN3Zyd01SQ0pHM2tiNUsxcXhONHFjTElLU1kyNlE3NVdETmIzNEZ4S2pGWlR4OTF1c2RRd0FHdDNKVUYwcldCQnh2aXRsZ1h1emJwRjNveDVYWnJmRkdlR0x6TkZYRlhOeUxxM0RsRnhzcUpNRW04TnhWVWd2SGs1a2pwQUs0bzZrUm5oMGpaZ1Vl?oc=5",
+   "source": "جريدة المال",
+   "published": "2026-12-28T22:24:17Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "كامل الوزير لمتعاطي المخدرات بالسكة الحديد: «اللي هيطلب العلاج هنعالجه ببلاش ونرجعه شغله» (فيديو)",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfbWFEYVE3M1hudmpOTW56aHZhUjVPc2tKcVZ0VWt2czhxbW5URER5cnZLWWtRSno4b1hVMEhSZTJldDczT29sZzQtQUJxT2pMUDVIS2tWeDF6X3c4Smow?oc=5",
+   "source": "المصري اليوم",
+   "published": "2026-12-28T22:08:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "مصر: جدل متصاعد بشأن المسؤولية عن «حادث العيَّاط»",
+   "url": "https://news.google.com/rss/articles/CBMivwRBVV95cUxObDBQRjVDbC1WZjZLckwzdDFPVkJEcVY1U0c5VmdKRm1HZ0ZBbUxUckpObWNpT25MdzctWGx6OHdnMi1uRjJrc2pDME9icjEwSmxsNlRoOEt0UmQ3MGdDT3E3LTdmMDNZZDB1ai1oYWdnQ2hpNUN1eWRrYW1MbTN5VGlfR1dsblgtQTdEN0xBcjF6Z1lwX2ZGNDU4d0JGTnFfR0pQY1llaTJIQ285NnEtTjlwbGc0LVFWUzkyMHdGdFpBaHFabFNXRXhPb3dCYlBjNHF6UGRrMjBvSlc0YjlRWnFfUnJkbUN4Tk1PQl95UFhJblp5dnZiV0lKSEpGLWJvQ1psSEllcG82T0l4RzNWQ3FVM2tHZWRZdWdaek5NcjNJX3p1OE1qUkxJcGozcVRLSDVqUG9EQUpIQWRGTll1SEl5MVRqa3FqejNMckpaeVJSQk5lb0pwVFFSdVA5dTNZbXE2ZWw3X3gwOXhfVktzdjlRZGtudHA3LVBMbF9vMnF3MlJXTUUxX0JGM2VmR2lSVG9hX21tSS1EWTRBd3RnQVpzVWltR3pPdHlUUmVJYk1KR2hleDhlWkJkSFNqSndPNlZUWWhxZzd6Ym9ScEY4UTZyUUhDamNSNzFjVklyc1hNT19TQVlUdU9Hd1ZKYUxiT21DakdKLUFfcnltNE11WERJNFVnQm43aEkwMnBEQUtfZ1hxeUkwbENPT1FrQ015aV9KWkpxQUlYMExpMENfVS1DUFpCQVlNVFlCWmloQQ?oc=5",
+   "source": "الشرق الأوسط",
+   "published": "2026-12-28T18:22:50Z",
+   "via": "Google News",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "الهيئة القومية لسكك حديد مصر تحذر من مخاطر اقتحام المزلقانات المغلقة وتجاهل إشارات التحذير",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBGR2dBLWd1bFdGN1BRQl9NTzlwSHdlc0t0dnJ2cEZ2NnJET2NOWmg4Ykg5SGdEeVFOMVpuU1phRFp0M3d3RkYw?oc=5",
+   "source": "فيتو",
+   "published": "2026-12-28T17:26:00Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "هل تعيد خطة سلامة القطارات الثقة بوزير النقل المصري؟",
+   "url": "https://news.google.com/rss/articles/CBMi6ARBVV95cUxPbVUzZ3hJTG4wd3VfTk1zdG4wcWxlTmtDZ3p1cnI2ZlZhZDRtaUVjc2lCVklNTUNacUhhSTluN1pDdUdrMTFDSTRXd1RJTkVqSGZlYlczMXJYaGpVN2RQdVBYR29wN090UVR1akVGR3hCX2pFQ0wydTU5RnNWcnFwYzluRnIwcUdLa2JWTUMxc2xCcUx0ZmtWUURSSFM4M1RoZzZZeWFGejBHTWlYeUdua0ctVzhRdEdGZlF2cllkbzdfa0hvX2h3M0V6dm1tNmFFeS1TWDZVc1g0S2ROQkFpN2d0NU05X2laSEcyakprS05ndHc4Y3N3NXpodlFLWEhRb3BURWdabktQSkNHRUhONWlKenVMOVRSV1FvZl93Zi1GbnQxdTJTMF9VR0xxWmJUVzhTUU1iQ0xtVzZCRTBQVG1nVUtEU1NrM0M5ckw4aXJZXzBuVW8tX2ltTy1mY1NkUExoa0I2U2FhQ2VQZVlSQjVOdDdfZXg5VmhYckZ2dzJueWl2ZkJJM0dyX25MQzdsN1MwUXhmcFZQUEhINFE5YWZ6NGM0YTZZalJUMUJTMEphdF9HN3JDRnFJX0c2V3dlQmRac2VVX1h6MHlYTTJjc0w0bGplcm4xWmJnMUlGNWNLSExiVVRWZHhKalhVaWE4WEwyWUJRNG0zd3NNZTNXTzZ6S3A5ZG5JYmpYWnNDV1ZZTjVEaVlRUktaQjlkVXA5Vkl3MjNoWkszYzBLcm9feWhPMnZPZXpLTFgzUnZMODdyZjlmNHljS3BydU1WbmlFRzlMQjZFRkMxSnBYU3ZTMFBCSkVBRGo5?oc=5",
+   "source": "الشرق الأوسط",
+   "published": "2026-12-28T12:40:51Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "قطار تالجو.. تعرف علي مواعيد الرحلات على خطوط السكة الحديد - صوت الأمة",
+   "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxPMGNtTjZocEVhMlJBR1hreGh0c1IyVUJEVWVGN2JYTF9jV1JkNmZqTS1lQnpEMGQ5RllMRzNLcmNzU2RoVTZYZjdNY0lzVzluY3lmOHhsRDlXUmlVNWRjRW96MWhvRGh3VVF6QjZLZ2tzaGxHNXRhcmNVazhJVlIweUtqTlhkVndTb2dtRGIwd1JMX0ktZFZtY29jb2VuMGthaHJKRUlkNklFWlNDX3d3bXdJc3RVb1FISmVlelhrTzFQMU43Y2RuNGN4a3Rodkt2X3BHb0JVczE0SWJrZ2p6VUFTWThrZTdwRFk4N0w3QzFha2hFNnhuakVNWkpvLTNpZ3dSSGV3SlE1ZjZvbUxuT0xfOG9OeVNnSGM4ZVZCU0NOM2xkbXc5NnJBUmFlbGtHMUw0djktNnBldGVqN2ZDZHRpdldSZ05LN2Eta0JBdjAzV3d0UkoxVW9WMGpkcDV4Uzcta1ZkM0NDY1Rkd0FsY2R3bmZHRHVNQ0lMdFRQZ1ZxRUE1Q2VwYTViSmNWek54QVFxWVdfZlNVMnEwTVdvRmptdmRmZ0tfN3JSZm1GdFdtVlRyTndXbDY3bEo0VW1xTEFDRWNXbVRuby1xbkg1bHBCeWMxX1lNS09BZVhERXZ4WXdydlFhT3l5cGJ4aXpseks0U1QydU1Vb1BEQ1VrbjNic3hnMThVMjdocGNtZkhQODJDanpZbXBJQUxZcGw1THlIRmh3?oc=5",
+   "source": "اخبارك نت",
+   "published": "2026-12-28T10:45:17Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "لماذا تتأخر قطارات الصعيد بينما تصل قطارات الإسكندرية في مواعيدها؟",
+   "url": "https://news.google.com/rss/articles/CBMiwwRBVV95cUxQVUdYTUVWSEZGQXQxczh0SEVKZ3k2Y0ZGQTI1a0hSX1U1enZOa1dJeTlpRXNQYXNWc0d5MHNLVzZWc2JxLXZQWWgzOVlYNXVYNkl3QjZKWVR2eTBPb0lLbldfZk52aWpMUWNsX2s0WTRwN2VKbVFmblNYUXVRcjR2WXhkRkJEdlRjVFlFMml6VWpLNzl6OG1JblpadkczaEtaSXUzaG5yV1J2RHZxV1FydVI5REFCYUU5bkYtdG41VXMtU2twSExndk9ZajMtYVZPLVZNNVdLTFNBdGQ2RENMVnhZcldqckt6RkhmLVY1OTdZamJncWhaR1FZcFJ6cGx5MV9jRGNTNkR5WkpLdmNROTZRaXlKTW0xalczS1g1QlZUZDY5d21uOVNGdEtLaENPcGlsdVVvRHpNcW1nTTlxUVZjd1pDaC1qUHNhU3A4TTVJaXVmN0xYcjdBVWRSVHhvTnVZWWJySWJfRmV4NHQyUVY2WnRFaFFKWXEwRFd0SHVDdlhyMzJPR1piUVllU3NtNUxWNjE1OEFDOTVTcFhPV3lJZjRwa3AyaEllLWRvUjV6S0E3MlV3emNGcGtwdmMyNHR2UDFHYWxNY3Btb2ZVUmNucklfZERTU1dKdmoyek1yRzlBMk45V1BtdVBWWlptZW9yWUt3Yzk4b3pIWXNjVjFzbi1TTnM0YmhKUnVJNmRlRk5DeDlUZnFGT1YxOG1xSklLZW1DS3hyaXpjNi1INm9MRVBVVzBEZXNyUnlZLUlfRGvSAcgEQVVfeXFMUFNPNXRxcW1kRjgtYlY3UTJ1cGZCQXZSV2ZKMHo0TktKZGhrSDI4NW5xVmMtMUVoOFA2aFB2SXo2UEVmejRpQnpDVUlCTnpQcHVrNmltLW4zd25kenlCaWVQN0s4cW5qRlhJdzZpbklvM0JGLVRTMkR1dE1JakhNNkNEeFdSSHAybzFfVVF2WG1neFpqVG9hLTFfdUwzeUdiclBKVVp1Nlc4ZDlrTmtsb3VydUZsOVlqYlVhekswVmdMby1VblByRF90X0gyVHkzaUtacm9JdmRhaHBXdlRhaWtJX3I2Y0ZoN3ViYldUTlpfbzIwZVdDeUh3LU9iV2FiSGxPSUhGSXZOYzE5d1BZQU9tT092ZE1YUkxRTTV1cmwza05rLU1jTUtOdkpKNnpVVmxiQ1g4aG5sTm5CbkF2ZkFpNHJGWnd2Ry1GRXZRbUlJLTVack9pTnkwVTBUR3lISTZ6V29nbUlIUC1lNlVLb1hGdjR4allPR0t2WlRiUU1FVW42ZC1SOTRwWW9tSXpiQkkxNE10UGhlbFhqNFFDQWFLSlp0WnVRQUtKMURRZzZDYTl2UkNnQWctT1ktcTBiN0Voa0hLSGVFTFhmS0tiOWVXcjZCY21ZRDFlVjFmbWtkclBtOF9UdlJsQWdLaVpPYmM5RnpEVlB2YjhLdnNBeVdxMFR5MGczUW9jcC1PeXZKaWxVZEp5b1QtY2FwWUV6RGo4YUNVaEFLY3JVWWNUNnNYeEJMN1RSSFVZNlVxWmVWTTZDaWpvLXc?oc=5",
+   "source": "Masrawy",
+   "published": "2026-12-28T09:50:01Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "أثناء عبوره شريط السكة الحديد.. قطار يُنهي حياة شاب بمدينة طوخ",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5IYU9fellHSnp5NDdBbEZyVlZYb2lrcTBwNFp4WURhUzh5dFUwRHhpZHdQLXF2MWVzZlhvSVB5RkxLWTBFRE5WVWJaS1NudFZMQ1JkVm9NQ1FoSjFNbFdv?oc=5",
+   "source": "المصري اليوم",
+   "published": "2026-12-28T09:29:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "\"السكة الحديد\" تعلن مواعيد رحلات قطار \"تالجو\" على خطوطها اليوم الاثنين",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9WQzVoVWpNZXQyWGZna2ljVzdJRkc2eDRwRVl2dWhsYmNIR0dQU0RfRy1acjI0U2FvRDZzd2hmQzJTdHNSZGJ5cllqb205dw?oc=5",
+   "source": "بوابة روز اليوسف",
+   "published": "2026-12-28T07:28:46Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "«السكك الحديدية» تسجل تجاوز عدد ركاب القطارات نصف مليار خلال العام الجارى",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVZkxTXzkycG1TclBMWldNNGpKMGx2aEkyQmx1S2VwSTRLdFdBNDRMOUJhLXRKLW1mNkVhRmRuSVN1ckpxZ2xCYmkxZkNNUDNKeGFwY2lBNHg3U3BBdWFZ?oc=5",
+   "source": "المصري اليوم",
+   "published": "2026-12-28T03:40:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "لميس الحديدي: بنصرف مليارات على السكة الحديد.. طب ليه الحوادث لسه بتتكرر؟",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBTUHN0STY3WldGNGZ3ZFV2ODZnNnRWbm9KMU9UZS1vMVlGanBkNkZOdnh3M1BTcy01aFVma3ZZclBsTVZUdTk0?oc=5",
+   "source": "صدى البلد",
+   "published": "2026-12-27T21:56:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "عودة حركة القطارات لطبيعتها على خط المنصورة – دمياط بعد رفع آثار حادث قطاري الطويلة بطلخا",
+   "url": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxOLWplOS1QaWpIVXltenJkZFAwZFhQeFhtUWFGeHNLNHE3QXVwRGU4Ml9uUC0wWEFOcjJ4Y01USXkxT19PbzVCQ2x3aGxLWDhkYVlibmNmMXFHNWNBTlN3ZVJSRVlmTEM3NDJUTnVJdUlpdGRHX3ZOSWluVTd3cHg2TF90bFFuVE9DbEh3VHJEdDd6SkxZTzNzLUJ2ZWhXWjc3dXAtbG96RXRVSDdHQXFWS1FfN3BzdUF0TXppUWFjbzNtZUpqOXRPd21OYmRBZURrLXUwUWRfZm52TXl0Tnl0UFZzeVY0X29mRUNrMzF2dmhzNGxBalN1V0RIYnoybHFLMVU2ZlpwcklqRDlYZGZscUd2Uk9EUjhuTnhRWWZhbDB5b25Pc0x2ZkRBQURUWllJNDBuZF9uMXZWZkhSOF9XRnlfRkFVLWY2SE1aWUVLMHM1OTg1UGgzYWtpNEdveXNINVIwMWF3b0tLNFd2bDVtbW9TOTBxRUN1Tk0tYVZjeW96b1FNMUhMeTNQaTNITklmSlVkMUhuUGYwX1QtZUJ0WUEtZ0hoNHd3ZmJ4YW9qSUFjSDBiVDFwUkcwMFpnZXA2eE1tQ0tTNEt2VE9LZmhka2RqTFVXeEhaSm5R0gHWA0FVX3lxTE4xYnU4NS01VWlQRGtMcTV5aU9abnkzRlF2cTJDanlzNVJrSG15MTdWNDBZTjRTaW8zUHVoMW1EX0xLZVZjWmt4TEduWkthUUgtcFAtVl9McTFzYUdkSHJ5WTA1WWh4WlJYRVFjUVViaXFfMk9iLUx0dVRnVVlId2JSMkdmeGcxNXJ0RHlpYWkxY0V1NnVOX29kR0ZuUFZsc0c4RDhmT3NQeFBWMlhnYktmckVUcHhaajAtMUZMeG8tNGdGcF85MWo5bUlhYmFuSURoZDNDWUJmVkt0RWcwa3dRazdmLTV6M1BCWVRGcDVkdk5wVnZPSlRtTFZFUDZUS2NuRDFabEEwazVQSDRxM0VBVFNORlZTX0hGLWxJanJ5VlZfNlduTUkzY01ENU9xSTFub1hha2dCX1BtUlJaUjIzdVNtSzA5TlA2MDY3V252cGg2UEVlVU8ydzBsRm9TXzZlWFlOanAwRl84VnJxWVREekJHX0NDT1ZPNlB2ZzNrT0V3cG9LODZSSUdpYjRMNVE1SmhWenF3dnRXbDFISnFSdV9KRVpscXBPOGtUVExzWWFNQWVGNUNrS2kzNXJFcTMtSzZ2S2ZDaXNKcmJISFJqWEVOX29n?oc=5",
+   "source": "اليوم السابع",
+   "published": "2026-12-27T13:30:00Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "السكة الحديد تعلن انتظام حركة القطارات على خط المنصورة دمياط",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JMFlaLVJIYVd0d1NXOWNvNlFkV3U2ZV85alZwaFNGUE5uZUFNaGttV1RLVnNhdjJQcDRGb3AyeHdRcTVBbmZDeXhYMnBoRTh4WWc?oc=5",
+   "source": "بوابة دار الهلال",
+   "published": "2026-12-27T12:36:28Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "بالصور- رفع آثار حادث تصادم قطارَي الطويلة بالدقهلية واستئناف حركة القطارات",
+   "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxPajR3dVl4cXpGMkVFaTdxOFVpUllFM0o1Qy1idEU2cXhUWUMyUlBTbHJZLUEwNFFqU0laNG11bkZ1Uy1jUllNWkxTaFNXUVlNRHBJTzFINzh1SE9iUS1pbEpGd0x2QVJodllSY3NWRGZMbTFSZzN2MkZhVlV6aGc4UVkxeVBOdGVSZ2Z0V2R4YmZkdWNIYUZlblZobEpTa09URWlGbFRjZndndm9kR2VETVhHNUhWeGRoQ1NoY0JxOGNVZGdQZjc2MjVhanZ2d1llekpoNUhweXdfQVhDbVhqajN0OWphUUFVUU5hd1IzZmMwMlZ6NU1mNHU4SDYwS2o2UUlzUzhoUUh2SDJGY2RuUjNBMEZCNHVKLXZvdjZKX3lWS0NLOVFZNS1XUWtvSTdvcUl3ZmhLTzlUc1MydTNuZFNGa19JLV8wa3ZQdmVTeFZ2MUZsLW5UazdSNi1fak56bmhNMzhCdVRtXy1uTGh2UFhhMk4ycVhJUEtUTGJnd2loRGRtZnhCREZaZHpiN3VfZmd0LUVkOFVNa2MybHcwY2M0N1dJSHlEc1dMQTNJcmg2WW5fSFp6aUJWMDViN09IRmlyMmV0bmQ1ajI1dHl0WjZFWVptM0Z5NGFCWWlhT3FGd3J6dnRUOTNhTW4xdXVqUlRXbmtpcWJGcUI3czczM25SczhvZDhJeWhrcXhrbEIzZlY4bTJVYmw1NzRVNnhkclFTa21LblZIMm5KUk83bUVwSVJFMS0wbTFoVzFtTXZiZ2EtY3pleUItTFNZcm1pRmhQYmp6aEFYVXJFakFnREp4UTRCUjU4TnRxNWdSbnZGUU1uV296WU9GT2NnUzDSAYQFQVVfeXFMTXJzVlhra18yX3d3czFPRWVkd3A2aVhpckFJWHZUTmZtZ2JrTno5Y2k2ZWhScFJJX3hMVDdlVER1dWlpanJkN041Vko1eDJVYmV0UDFzeXFLS2t6YTlDX3RLZnFEdkhOVUpEVzNjcEU2TUoxdVM2SFhrMmdQUnR6UmdKWTVCLXpzc1BBcGZMRkpOWEliclVCOEhkd2Y1TEhSczcySXI5RlY2WGJ3cGZLUW5XQkhYY0gxZEo4c3FGQk43WUpzTGc2czVETjB2X2JDMDQ0TGljd1FwS0hYN2FoRHE0aEJyWHcwLW40Q2JzZ3lGS0JYdWVvNFZiN2pMR1VIektMRjMxWjdzT2hBaHN4cWdDRTJlV3VVVVByWnhrLS1pR1NJYWdLRG1wcE9hNERSTDloMDlLZDM3bVo2WmRoMHZqVktjZ1NlXzBHYlJ2Ylh0REg1MF9qZ2FqaXJpc3YzNVNJb1hYcm4xZlI0ZG9BMzE3eG1KRkpYWXlLU29yU2VscDZ5VURtdWxIRFpsdERRbDNnMWh1ZGxETF9iRDhvY0FpOFJMeXpLd2Z3VmNPT0xmZ0FPdWhRb2RmZXBlTlYwT0wyOVp3eWJGZ0JHRkVpWDBvV0k3NTRsRGNjTTA0UkRBQnlZX2lIamtZZ0pxcGxHeGpRVVR0VzVyMUY3Zk5ybE9ZWVNaQ2V3WEhkT0JSdlM4UWlaelF6ZkowUU90cFFjN1c4WW5rTEI3SXNxaFIzWGZVTmlfMG10cVJGZzNHRzRNODdQV2RidUFPZzgyWkc5N3JIX3BGYUV6S043ak9IZ09fWmE0TGFZVW1sZkNPMk1HWUg5anRwWDdoc0REUGdENjc4YzQ?oc=5",
+   "source": "Masrawy",
+   "published": "2026-12-27T12:08:12Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "السكة الحديد: انتظام حركة القطارات على خط المنصورة – دمياط",
+   "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQQ00xU0FYdGdoQllicTE4aGJmVWFmc1pIdkJCSHl5Q3hxc3pZdjhRYmg0d19NU2RVYm90TEQwMXNtYktEZEkwbHlBcGJBSjA1WDRQS2prbW10OHJ3VkstaS0wMzR0QlhiRkN5MXRMTDFzVTg4QUdCQjBtcU9zSm5DTEdfLVNGWWtldnJiTUUyOWZ4dFA4WU1CelVSbmtLbzhldmhfX2dzQ2EzTzA2QWxmazBpSEtVbUt2cW1FcGFTZ1FmNDdfU2xaOFMtbzNaWWVLM2NqU21HNDVpREZQUTNTYS0wUnZmRWItMTFuYnQySDRfN1pNbUc5eUVYSjcyQ28xRDBTbE00eEtWQ19oQ3UyM1c0VmFqd3Jma3lpdVRyemgtQVEzQThwdlItVzB6TkUzUkt2SkRTbVdNQTF1cVlIcXR1NFFkdDJlaDNwQ2EyS0xrVndiNGJlcXNJcGFodw?oc=5",
+   "source": "جريدة المال",
+   "published": "2026-12-27T11:52:15Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "عادت القطارات إلى مسارها.. السكة الحديد تعلن انتظام حركة المنصورة دمياط بعد حادث محطة الطويلة",
+   "url": "https://news.google.com/rss/articles/CBMi0AVBVV95cUxOVWJqV1ZRdjZlWU91ZjF2bWNObFIxZkg4YnpkRWtVam5iLVF3T1pZWV9rREcwbXJSVnB4bUcxMHFlTU4tQTI0MVNhNExVYzZCQi1qY0tDc0ZaYU9WN294YUh3SF9xeWM5c1FvTFdGdkRuNXA2LWtJTWI2QzV4M0drc0kxUnAtbDBXVHRqc3h4bDgwUy1nTC1FVE1rTFN6SE9KbllvUXBBaVhaUGZLZVRkUXNFUlJDSmVZZ3A2SHRNZWltNVF4MklDaVNvX0lNZTVEekxGaHdVckxoZ0tmQlpEUk5XcjNCYzRtWmlzN0FRcGRwVkFZelFfVTRNQ3BydFl6enZlYV96N3F3N3B6MVk1TlZsYTZiWFFROFZxRHVmbkJVVmM0bDFOcE1pNTRYZk5INGtvZEhfVkEzN0F0ZnlHNFgyLXZLZnFGQ1NVdFFZcXhMdGF5cjl0VUt6V2VTMkJ4RkRVMTI5ZFllTmpnS204LUM0OUxmdmNOUV92YS1xTzVhd0o4T0JrRlFodFYxNVAtaWRjNlVGWGhCVDlUMzU1Yl9FYzFvMWhZUXE2WEM2cUpIeVU5SWhiZzQzQzdPbEhZRGtkaGpxVE9EbWJiNjhvNmtaUUk0S0J1a01FeXpCc0VWemUySkdpeFMzR0pIdFQ2VTdjQ29VV1BIZ21YVXNrdEFfU1l5M0hFRmhGdlNzeUdaRFZWOHVhTnhHdFdELUQxZ2VuU0tNeTNXNHZSc0Z6VVFJSTNtRDlEZnZlODBUWjNwTlFWM2tSbkxPT25JVUZwV1prTTZlcEExb0thRXVGYi1vQUtzSFR3Y2dtQ21RMklfdk1vZTRMR29LR25pWEppdVpsZ3ZkVlpzc196eFRnMkdYNDhndmIxbzJlbHRyT0RPZjNELW9VRUFFLWNMSE9XMHRhRndXNjY4dVNlcEF2M0FfQWtqQlEwR2hRSnFiYzg?oc=5",
+   "source": "أهل مصر",
+   "published": "2026-12-27T11:30:50Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "معتذرة عن التأخيرات.. «السكة الحديد» تعلن انتظام حركة قطارات خط «المنصورة/ دمياط»",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmdGpiN3VGVFhINzZHRjFlRjJhOE5sblNzSWx3cklvYkdpZFJlRHhBelhkS2ZsSVFDUlhVdjV5Wkl0YVZIVVRDTy1uVUJZTVpQZFhYbHJGOWJZZnZGTWNr?oc=5",
+   "source": "المصري اليوم",
+   "published": "2026-12-27T10:35:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "السكة الحديد: انتظام حركة القطارات على خط المنصورة دمياط في الاتجاهين",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5Obk5pWVZEdUJITzJiUUVOU1ZDSW5ISzVwa0dsRjR5VUhzeE5wNzFVRG5tRV9SR1RBV0FYWENnNTI5Q3pER2c?oc=5",
+   "source": "القاهرة 24",
+   "published": "2026-12-27T10:23:51Z",
+   "via": "Google News",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "انتظام حركة القطارات على خط المنصورة/ دمياط بعد حادث محطة الطويلة",
+   "url": "https://news.google.com/rss/articles/CBMiswRBVV95cUxQSi1fVDlXYVhnWWhoRTY3MXNNcXFjald1ZTFqbjBQTkFZR0NFelk1eEVEaVZBMjhmLTlVOVBfUnJLUEtvTE1JeUFTWVo3cXdmQ3RGZFlnQVV3QVU1NV9UMDlrN3RjT0hJQXBiM0F3RG4yMXVxUkhyRjhwVGNGWVJZcTdyM3RVRWxfQTN1ZUp5dmtBdGhVSHB4LTE0NHB5dzRhNEo5bmJJSlZQUDVtUWtnOVB4ZjQxZ0VTdGFNNVBYSzNua2MtOW9IM1JHT19XODFIX0hMTzVPTzhEV3VpRnBuN201TEt6aVg3cDdIdndQN1lKNDRiRGljTVRoekkxY0QtU19FdTlndnBpLVpOc0RQdEowaTJ1VkR0RzltV1N2WDlhOWxJTGJiOG1sN1piS3pRZGd3c2JCcTVwOE1fc3FQaHBCWXl1MWtGcXdoVFFwRUZVX09POW1IRXRPaVVCMmd6UXFBcWMxV05xa0hPNFJzZmpyb0xDTGkzNE40VTBJa09COU5PZzVrdEE4Y1BtUm1wWDFMQnRBQnNJbUlhcGN1bUVXUThEcEM4ZWhJUWtrWnR1OVhZd3BZeTRldGhRTWJVemFmdElYZFFqSW1aN095bjVCMTEwajlzUGU5Ul9ROWZDXy14eGtUZjYtSGlBRWZqRWhoVGNIbE45Sm9hd0tya09QS3JSaGl0ZEhnM2hIN2w2Uk42RU51VGVySHVmcV9udkxqcDloNDBZNkx1UUlVOTZic9IBuARBVV95cUxPTWt0RmtMZ0c3aDhzV0VOMjNoQ3VQdmxyY3VjYWpKenpMbmhkV3FvQ3hUaGJPdVQ1YkVHaks2RUZRZTlrZ1l2eFE0RmlmcjhaX0txQnBQV0xyZnBOd282VWxYUGZrSHhqZnJteVB1a0otc3ByMHlNVnRBRkRISDM1Qjd2NS1EaFFtTjdLYS1rZ2hOMUw4Mm9iQkxJTE5CSHR3N21yRVFhdW9TWm9uTFBTQjZTRWNqUGtMejNRbWsxQWU5TGxQM0xhcTByQ21hTXN6cXFLR0ZYcEdpNkZlUzJZY2N3cXJjZ3U0bGRxcjZOMm5OYURQM3BQa0FZMzlvWXVjWHd0YnVwdThKZV9KRXhST3YwS3p6ZEFLREtzSTBBMWxtUGY1YnNyTjN1ekpwaktUM19qLTBTaVlBdXR0enNtb0Rlak5EWHZ0bkZSTXFzMnZWZFZzaTh1Y1ZzcmhCSzI5OFVTTnIzSUpLcU9UZ0JLM2VwZm1DbFdzMUFiX1JlMGZaWFFOTmo2cndrUW9uaGl5MWg4enBPdnRrYVlYMkRIZjdiZUJoRFk0dHJJTldRc0lCUG1IZzFGRG1mUGQxbDVnYWQzUmJKNTFzOGxrRkZsaGRTOG5jdWNIWXNrZTRaZktIclBUaGMwbkVCY0tPckN4d2dxdHI3d0tiNFZJbjNnLXIxak9qcWR1TjAxYUZycGZMVXB0ZFdpS3NYNXBuckNrV25zbXNLcU10X0FpdUd4QWhKMXB5SEpV?oc=5",
+   "source": "Masrawy",
+   "published": "2026-12-27T10:22:53Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "القومي للبحوث الاجتماعية والجنائية ينظم ندوتين للتوعية بمخاطر التعاطي والإدمان بالتعاون مع هيئة السكك الحديدية",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JbDN6VEtiMlZMNTFnTDMwZ3hBa0R4ZEkzaHFGZ2NZMFF0OHpzTmJyVHNjdDJWTEZBZ3lIZzRUZktRdjl4a1kxdFh2WlRnM1J5MHpnZ0pIVFJYSGNLZlI4?oc=5",
+   "source": "المصري اليوم",
+   "published": "2026-12-27T10:19:00Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "وزير النقل يشهد التشغيل التجريبى لكوبرى أبوتشت أعلى مزلقان السكة الحديد بقنا",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1VcGZEbVJSaGNfSE5tclZOb3RIQTJsOUV1R0pwMGtrMEtTQ0lsOER5Q0VlaGhxNlpkSzhPU2VUa1FZc0HSAZoEQVVfeXFMUEJpaWQwdkdfVmRjYzJOVlJHSzNqeEtBenlINkg5TEJoQjBVbENoX2Z3SS1YckJmT010MGRVNjJacEtpVzBKRjBxWmdKNFRjUk4wVmRuNGFPZGxSNjRQSU5oZTJlVHZOc1VLTC1Db0lBM0Fma3c1M3V5ajZtWUk5MWVZOWR6NGR4bFRRaVgzdDhzdlVJSXNrT0d5RVItMzVaNWlZVDlNTzVJNUJZcVpZNmhlVFR1Wmw4dWlyTWpic0U0SXFEa0R5ajc4QXhwU2RzTTlkV2ZxNlRaTTBfZHRDUHpHblptRFd2QURzNlVZbndlSFNsSWhJZHZ5Y3Nqc3psVFhfT1FVbmI5c0xZNjR3RUZLenNSZ0dBZ19xbFl3OUtxZ3B1OUpyYlh2RENJczVqYkZJS3RPTUt6bmUtajRFTUJ0UzZmVTNiZE9BaVpyVjVYZEhKRmlCVUxjOER2QTRBWk9tRjlyV2hFdlkxSEx5R1ozeUNlX3M1WXBSVkFCSTNIczQ2QTk5VzJETXlNamNYbnpubmtsTWJHX2lvZFFBbEdpLXNzTEprdUttZ01ENlRwVU1DQ0ZTWGZMR1lVdm9jM1hLTDV4U2k2RExQbFVCNk40UVBFUnoxTkFlWDVLZWZMdDNXVDhNd1dLaEpxZl9DaHk5ajdRTWxwc21Rd083VjYyOFlxb3owZ3pCVmd4dXJFLU1PVFNuZGxpQQ?oc=5",
+   "source": "اليوم السابع",
+   "published": "2026-12-27T10:02:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "خروج المصاب والدفع بجرارات بديلة.. آخر تطورات حادث تصادم قطارين بالدقهلية",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pTVBldVY4MHJoV0xsek4tM18zUmIzZEgwMlI3UU5yY0N4TG1uUjJld0FPZWJVMVVJdzJCTDh6bkZiZTh4WHRFRjNyMDdfLVZmd0xVdFgzSVVjb0pDMnRR?oc=5",
+   "source": "المصري اليوم",
+   "published": "2026-12-27T09:10:00Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "سكك حديد مصر تعلن انتظام حركة القطارات بعد حادث محطة الطويلة",
+   "url": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxOMGZ6Tm5LQXNhVDVxQTRyQXk2OEg0ODN3WXo4LWNyT0Zyd3B1cGkya3ByeHFVWVc0cEo4bVFyTVpvZzRrQ01xRVUtd2E1MHRZRjZwMjh1NXdpek1pbWZSQnFXSVA4Yk56QU9LR3o1bFcwZnkta0FFMzVrOHY1c3g3aDhrUkl2UWtrRmFub3I3SVYwVTVrcUR5UmhPX2RQN3YyVmhkNVJFc0QyVXRLVHRQb0RUNzVrWl9BclpOOF9XMEF4aWl5YlVoRm1BaVkzeG1Tc0p4bHQ2VGVWbkh6eDRmWFlLX0o5OUdic2lHYWtVZEJPUVpNaHk4bWVGWFl1WC16RUVWMTJBM2E5RmFlRlRNcVVCYXI4VmR0UEtMbW96aDNpejRsejNxbHFVSXU2VjkyQ2c4bXRFOU5fR0VrMlp3bnNCbDIxMUVOTFpGZ01hYl9yNzA0MmVxZW4zZW5LY1hNbVBOMjZIY0s4Z0JXYXZnV0xUVEJfT1F4dUpzaWNqaUlJR2xFVl8zLTlCM2RNeE1YOFZwZmZsaWxoZFNCS3ZEbURuTUc0bEtKMjhGQ3c3UnMtaTA4WmlzS0JraWYwWDV5N0syRWNOdkoySlFwTzFWbGppSWJXVUJBWTlNZVBPWm5BTm1PV0lsUENPX1E0TEE?oc=5",
+   "source": "مباشر",
+   "published": "2026-12-27T08:20:58Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "وفاة شخص وإصابة آخر في تصادم قطارين في مصر",
+   "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNbWVWY1Awa3hnVHg3OWxTNDJjYW1qclVDMEhsblh1amtCZUxldjFWWE9NZE43YnBRY09XcWppZ05DQUhIQjhrNmtWQWtoejhWdDhyZW1NRVpXNDIxM2kxelNlRU5ETFNqSFRzNnBLc2p6emtJczM3bjBQTVkxNnZMcy1HMXQwQ0JKMEhBUUJYcnRWOEV1dzZaNW1LWmczLVBXTVhlM2VXeV9pajFXNXZHSE1wOGV3YWw4OTRKdkMtcVRyNnFkbEozVm5KOHNyaEQ3WXk0T0pWazV5ZnJlVWhiTUotd09CLU1YRFB1NW5ULXY3ZTBZcUcwRFFfdktPbkxaVDVqWmdIMk5hTTc2ZlhWTE9PSUxNTkhPX2taaTZIQm9JMXZUNmgxeVF1R1NQTkxCU21vN3Aydjc0c3g1dFJ2YVJ4MVREYXhsQVptc1VkSWE0MXpONXc?oc=5",
+   "source": "الجزيرة نت",
+   "published": "2026-12-27T05:54:56Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "تصادم قطارين بمحطة \"الطويلة\" للسكة الحديد في الدقهلية شمال مصر",
+   "url": "https://news.google.com/rss/articles/CBMiogRBVV95cUxOTUNYOG1jblg5MXV1eFlvOTA5LXJfZHRXZG1SbmVNY2dJUzlHbzU5WFZRLXl3QmFyY3VNQTlWM1FNYUpSdU82SXJEWGRXbnhYLW1DT1RpT1BfRmxqYnBheHpPUV9fMjNKNjNuT2x4WDhtRDNUSTRlTW9mZ3duZ3ZxUmhKN0dLeXZQV1I1bVA2TjFSWnlPaHV4dFlfeWFBbUhseWtpVW42b0FEanBjMV9KaGF5R2RxRi1oN2pTWjRuNHRFb3U3VklZQ0JLWEdVM1RVOV93RnlvX0tFR0g1VURnaTNuNDlWNnpXVVQ2RUJaSnFtaGRBbE91SENJdEpkMXZoZmNweDdoR0k4NUl1dnJ2dGc3SGE5VTFnbHVEc2FXamQ1OWFPZk8wMG1nSUljdjRTV3dHNUNwNW10cWJ5dzRVSVNqdExVQmhmSkh4YjdlckR3N1hiSHNxd29ORHM1cTMtS0w2UldoM2pZemJ4X1gzb1RzWVpMTFVIZDNROEFpN3pUbWhCMEd2cUpjc2xDd1hPOHpOX203NXZ5SHBsUk12RDJ2M0pkUXlpY0ZBSEgtUzZzRm91ZFhqY21aRV9oakMxYld6SmpzQ3ptaTFPUWo5dGR6WlZFMnhDd0w1eHB4ZGY4b3lTSThUWXNfbkhEbGc0SFVpOHRucEZ2dkg1ZnlIMFU3OWVyZjdXbUV3QmJzWTVFVDF1YjBRNVBHdVg5TFhScmfSAVdBVV95cUxQVDltY3FzOEhFQVlwbVJLZGRKNl9MU3FBdFQxQ1hMVEN5R0t2elRzMkR0Mm81clcwR21tY3ZRc2tOTXM3Z1RURThCYkl6OUVYNG1kZ1BUQTg?oc=5",
+   "source": "جريدة المدينة - صحيفة المدينة",
+   "published": "2026-12-27T05:08:00Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "السكة الحديد تكشف تفاصيل حادث تصادم قطارين بمحطة الطويلة في الدقهلية",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vOFJxbE9uZmgxVmlqdHpxQXZTX2VhWWQwYlI2Q05EZEhiSVlrOEdTcjAxXzVlMjlxeUNNTmZsUGhDNzdleERjRFlUc2Jnc0RWTXc?oc=5",
+   "source": "بوابة دار المعارف",
+   "published": "2026-12-27T02:20:51Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "بيان عاجل من ”سكك حديد مصر” في حادث قطاري طلخا",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1QM20tTDVidHpyV1NqWXE2bWZvV2RCZDF1SGZIZVkxTXNNS2ZRRU1fMFhKRlFFOFZUWTJGd1hIWWFsLUU?oc=5",
+   "source": "جريدة الديار",
+   "published": "2026-12-27T01:19:58Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "قطار تالجو.. مواعيد الرحلات على خطوط السكة الحديد",
+   "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxNZ2swaFpSTm1tZTZfTXBlYXBBSncxaHBTcV9JQ05XekgxSEVKcFB4d3p5RVBsc1I1TWtWS0R2Zk00ZmpMMm5iNFFFc1JOQ28wOE9ncG05ajA0T2VTLVBPYzd0RnJ6dEpPR3BrRlEyYjI2SzliYTNBM0hRMURzSDZkM3h4c254NEZmZDFwVnRFYjZtMm1lN0V0dFRsVi1JNGgzY0xWSndlYjJhVWE4dUtwTVlSNEQ4aUxuQ1p5UmpSeWg2MllNYzZvQVRaVVFzUXc3NENMOFVueElmWHVodXJ6emUtV1VhOGN1WWoxX0QyQ3oxQlFzXzlaeHY0YlU0VTBCZEVSdWYwNmFGUlJ3bmVnNExhUkY5LUhpZ3g5Q2NNSlVQb2d3ODdVZUdfMkMyU29sTk5EdFQzT3cxYmNGbjU4clFKUkctc3RuOFVwQTl2VWJub1BrTUUtVGJodG9NZjdDN0N1OFlqc2FvREFiOE9ZT0tsa20xTVE4SXBURXVkQk9GMkdUM1FPQ3FCdXhKZ0lZNHRxeVpVcnMydF9WQ2lkTVpFN2bSAZ8DQVVfeXFMTXVLUXo5X0xpYzIzU1I2THJrUnVBNGRJUnlhU0ZoQm1Pc3BqN1h2emU2M1RvVUxtcE8xUUZKbk4tU3Vmd2dXZTZzMzNPX1hOVXpzN2FsMFRfTUpWbFFsaFpDTFRKcEE3bUsyNV9BTWFsbWZpVFFCSlFlelpvTDF6c0JsNjRQd2xUZTFEMFhQc0daamxacWkyQkNKTFNnbzJ2S0tjenR2THVycmkxdHlZR3JBdU1TTVBwQXJwY1FId2plRFBSYnBGeldLS25PS3NkSEF6M2syQVliVnBQR0Z1LXp6MW1fd2VKTDh3cmJQdV9ZWHdncGJkbHBuX2pNQUVWVmZMWjBfUnVzaTNWTXlac0s3OHpEb2F3TzE2Mm96b3hJR0ZVZEJZSFpYZE9xRkFsdWFLOEVEb0ZsQnNkVUMtanFwenpiLXhjQU1wYjJXR2I5bk5KRlFZQnQ3XzgxYXRCX0ItLTl1cnpTN0ljRWE4Rk5pU2ZBOEdWcG53cFVGVjcyLTZ4amI4Ymwzd2ZicWNtcDJmM2VraE53Qjlud1R5bw?oc=5",
+   "source": "اليوم السابع",
+   "published": "2026-12-27T00:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "سكك حديد مصر تعلن تفاصيل حادث قطاري الدقهلية.. وفاة مساعد السائق وإصابة راكب.. المحافظ ومدير الأمن يزوران المصاب بالمستشفى وتوجيهات بصرف تعويضات لأسرة المتوفى.. وفرق الطوارئ مدعومة بالمعدات تسحب القطارين.. صور",
+   "url": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxPN3hXSEVmR2tZcnIxUlo3TDBPcklJaDZxc0ZxelhlUV8wMEFsTFdvUW5LdW4zblk0MEJ0YktiVU1Ta0R0UFJ1QWtSTVdPVVJubUtuXzhOUjNyb0ZjOUJ4QlBHaFZOaG5helV0RzlQTkx5cE9Rdk9WYUZPWUV0RkswdVZXUHNlTGljVXM4cjV4NzFPZkQ4NTcwYTF3aGgtbjFzdGlqSmxBbzdxOVViVUN6Sl9Kel9qdmVzTENvNklaeGt2ak9FUF9pUG95RzBMZ3FQcXQ1RGxJR1A3cjZmZHB1eE02NG42SjY3WVhURGpEeHpEeFR4Ni1LcXF5VmZaQXBvOWJoRVkzQmloVWlvRHlCM1l3bVNHLW1pSThKdDMxNEt0YWFaWFVETXZqVE4wSTNmaXNrazV0NVQzZ2VvRUVzQUhfOExRM1FsSXhXVGhoRHFpYnRZVm1qTWdYMEhLdFFhSDZYNWc4Q0J3TW52MUNnVnRWV01WZ04yLTl4OTNPOGZnN0ROV1BXaXNfclZmczBraEhaWUhUbVZDT2E4OXh1SDVVYUJ4OVhyaUJFTUY5UGNGV0tybDgtNTJ5dUNSXzFCQ2hfanRsY3JzbmNSR2N2SlhPZjE0QTjSAdIDQVVfeXFMT3lzTDFGME9kMHJsUjRDSVloY2dQRG5KN3RRaXJmMEVxcE9rckVISi1CRVdRWTVGWnJwUy1UVTNaS1lnOW00OUFTcFlUa0FlRDBXdTFSZUZQT3VlUUFGOWJ3ZkdXYTNzbUZ6WVItOWpxODl5UjNfd3ZyRlRBOHAzVDhEckJaZXFvM3VscE9vaHVDcGFOSzkxeUFOMy1hdDJMT1lvYkQ4d3FBM0xocURZOWlQLTdVbHBpdjBBTlhyRmRLQnhQM2R6OXdvYTIwQ0l2MkhBa2V6Rld6N0xIc1hRaVFqSjBFNVJhay1ya1NjaVJUQlZTdHJWZzlUa2FES3lqckg2TWg4Yk9SeWNHT3hMRS12WF9nZ1NLdHRQWGItVjltSnhwMzlScmNveERKR2cwaEZRR1NHV3dvSjlSbENwRW8xblJwYVJza3ZxdFZEaVFhd2RjLXdZb0M2dDF6ZWFfOERhMWdUVXkzRXphZl9oZlJpNkZkdFNzWHpoU2psLUo3ckFrZ2d4a3ZoVHdiMjlLRFh4OVByVkU1NWQzOWE4RXVQM0xMZW04Um1YQmZBZExQa2g3ckxidDN0U3dhYjRVRkFJOEhaZXFaSm9ucDI0QjhnZw?oc=5",
+   "source": "اليوم السابع",
+   "published": "2026-12-26T23:27:00Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "رسميًا.. السكة الحديد تكشف تفاصيل حادث تصادم قطارين بمحطة الطويلة بالدقهلية",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBoQmJvM3QyZ194bzlFZS1GNVFwQ1FrLTFlS1dhQ0xOM2pOSWhNeWMxOGM3OHVGNU5KTjdyNkRMc2dRcFh3azVHVDhJMjhXQjI5SDZMSEF1UEVRZWs0MWZj?oc=5",
+   "source": "المصري اليوم",
+   "published": "2026-12-26T23:23:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "\"السكة الحديد\": وفاة مساعد قائد قطار وإصابة أحد الركاب في حادث \"الطويلة\"",
+   "url": "https://news.google.com/rss/articles/CBMiqwRBVV95cUxPZU90WUpja0dSRWlNeHR3SHZteC1qZU9LZ0dDOXZaTTZaMlBjakJ4S3lmUFo2ZWFnZ3poNGtoRURUbTJtdGdzS215QjVvOWtuUlhkaEswQjdCNGtLbGh2UEk0Wk1JR2dHZGItNGVhc0dFUzV4QU1kRnAzWmMwSFI1NEE0cUJoZWZWdVdhTzgydWZVQXcwRHFEeVlJX1UwNjFrN0RSU0lpeVZSX1lZUS1hUXdrUXNQNnJLMVlPeDIxZjh6REYzZGw3cDgtN1VVOXoyUHJseXpEa0RmdHJZSjBpaFM4T2xoUThnN05kSWVwdVJJLXZpVnc2RVpySUdETG9oeWhoSGp4YjBzMGc4T0ZrLTUyQzlfWk1uSnNjUEM0TEhXdDRCWUZLcWc1ZTFFRXozVkJseEpXUlVxaFQ5RXJlald3ZUowa3JpREFFY2pyTmRPdHBBR1BEaHIxNUVwS2t1LTNhbVZkODBxSVBrd281c2xvOURCbU9tdGVPeW5yVVJ1VXU3cHBJaTZtNzktUldNcmFBalpUMXlFOXNHQlBiLWQ4N0QwTHotZ1k5UV9oNDFjeGFlYm1rY1k4VWZUUU9uU1BYWXI0X2wwR0NGdVRwNkF0RFJJSUZickhfQU1zcEZNR1RYNHUybFB0T3VqUlBMd1UxNW53TVdNOTJqbkhIenNFOWFhbzZjU1pyRTFtWmJ3M0pEZE11Z0dWaHZhaXJiZ0JFUXd3aE1kLVE?oc=5",
+   "source": "الهيئة الوطنية للإعلام",
+   "published": "2026-12-26T23:23:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "مصر.. قتيل ومصاب في تصادم قطارين بالدقهلية",
+   "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQdDlCWmVTR282bHlGc2ZvSUsyNkpQYWVhemJCd0MxdG9ZWG9qYk5BX0RSZkc4Ml9tWkFORUw1V0ZwRGN6NkVTeDRwcm5zb0FiVWZEdGNiNlNWdWJIRWk4YklWN3dtX3daTHplZC1ERC1HNEhoMld4bnhuTmRRMy15ZnZBRVpBZGUwR0pDUEg1WFFXOGw1RHJHT1ZoZXdiSl9nOTB6TEYzYnRkclprczlfWmU0eXBWTFNIR1AtOTVnZHJCSXBDRXdPc2dtQVc2aERCOU1MVWdoemRKdFp6cDktOV9aalJKQTdkRTNZT0otRlFSMmtELWdUYUxMNk9WRmh2cnB1SThzMHdsYkJSOGwxMFJEZHVRV1hWVDBHRVl2LS1HVkFzZzd5eDVnZ1RUQUNjc2lEX1hZb01HUnRfRm5MME4yX3k5QmNRRDlxb0U1NzBLNEpqdV9tSzVyOU93R19aNUtz0gHoAkFVX3lxTE9wZmlYbmc3RW9SUjluVUN2T1owTzE3TGVFMXFEYlVHbDh6SlRVNXhjU1VIdDliSjlaZElxR1QzS2ZkR1NfQ0ZaZG9tUFJOSkZ1VFZ5R0tVTS1LUWxwMjNZN2NRMVR3ZDVDenpCUmNoU3ZFQ09mQ3BITVlfR3J2LWVwSEJOVkFjeV9RQnNqVXhsb1FZd0ZXSldwS0Y2WDdpS1B3R1g2SExlMnRuUXZkR1Y4VEc4UDBkSlh2VDdCZkhYVTA2WTBrRzVKY2xIWEJMLU1qRGhjeVVQWTIwUVMtT3Q3N3FUeFo5REZvdE9MUC1Zb2RHS2ozXzBrVzdHYVQxbHJvZG41QjlGbC1kQXRWQzJYTHp3Qld5NDNTbFlDSng4VFdjZ2pEeGI3Z1RNWnpJbjRvWmJKcjljLWZwZk5Pb0xoLVozRTBKNGpCQ2dVNXBrYWJNQ2R6VDFicUlJY1RZM1NDWHFUbWlkcg?oc=5",
+   "source": "سكاي نيوز عربية",
+   "published": "2026-12-26T23:23:00Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "وفاة مساعد قائد القطار وإصابة راكب.. اول رد من السكة الحديد على تصادم قطاري الدقهلية",
+   "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxQMk9pV0JuYmpzY1k5WWFCcmxubGRpd241eUxkWTAxUjZXbDE5SU42Z0FvR2ZDWnNfeXlMeHNfRGl5a09mdFdhdkRXcER0VG80MXVUc0tPelN1ZnJjdUktR3NUWGZ1ZHNrWl9iRTBYbGR5T3VqOVVnSlRHc21MWk9NVTZpMWlHOHVEWWFHaG9leU1MYm1TQVh4TnpqUkJEX3k4RmlSVXp6QzBXUWJtSjRLcVlXQW54ajRpMjVfc0JHWWJwYnMwM1JBbXY1UkJuWFV5QVVlQUtpbHVqWU9obS10d2VKcVVQakJEem9yNmp1eWx6M2Z1ZWp0ajFmTktGcHdaV0xUQjhoczJTQWk3Ukkzdm5Db2piTnFMeklyRHlqY2RTUFpRY2hKLTd4aXNUZk5LamJLVUlrYldOSC15Z0ZoSl9JQTIzVnVLXzA3NzFGMXJhSi1jSFFLR0lzSlJYZ2RaR2NiZHdiNm5uZk93MHRTbg?oc=5",
+   "source": "بوابة أخبار اليوم الإلكترونية",
+   "published": "2026-12-26T23:15:09Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "السكة الحديد تعلن تفاصيل حادث تصادم بين قطارين بمحطة الطويلة.. وفاة مساعد قائد قطار وإصابة راكب",
+   "url": "https://news.google.com/rss/articles/CBMi-gVBVV95cUxOTkhJeUZjZXBDTnZKUWF0YUVFXzNnSGlBbDdRU1NMS184ZlI4MWNqWExsd0ZUNnU5ZjdrS1dUVEtCaFdiYVBNRzBPSTVWVzNHQnY5NTNZTEhlaHBvaGp2MC1LeU83SE9Md014dkRqX3hiNDhkbkdCdmtveE1OWTlEMnYtV2dRU0ZTQmFVcFV3Mldzc0VKcGxXQVNyMi1BOGgzdXJrajlzWTZlalJ0Q1lEeEpYNWpuQzEtcTljUk1nMzhVZ3BTY1FsSnJfSzlSZlFaYlo5UWZGbGE1d0FYaHN4MGl0bGNTRy1BMDh5amx3SlBGeFoyNDJsVkQ2OERWTHdZVk0xaE1nWXVLZnM4ZVlpa3laRUdqRnNfdXEwRFVOMzRjRHJGd3RVSGxITE9XZzZxaldrSmIzY3FtVnk4V2RPMGVud3NTLWk4azJZaVB0T0hSazhMaHhORG9RR3hGS3BvUWEtNWlWX0FzNW1kY3ZoZVJKQVRYQ1puRmxhQjcwOGFUT3FaYmw3b1kzVTFfV1lfN1hzdFZwWHYydFlIc2hzemdPZkZXWG9TSVBueTlkRGFfcXpFMFFVdFctNlp4MWVtV21DY0Ztb2tFLTRqRGFmWktLcm9tYlJqZzE3bkxsRV9FaTYxVmpIM2kxMGZzTlpSdm1xVVBFWF9zTFFDaHJuMWZlYlZ0UXVCcWpSWHRPWFFIVTk2OE0zVnBSNlBFMWhtdTMzQkZPLWJ2NFBoSjBlX2dOeXhILVJncWZJcGpTM3A4amNOMXRKcVY0WGh4VVNnNnprc2NPVHM2MnpJWFpKRDRhSjJaVU1IeFlvc2l5N0V4dnNReXN2SG5lYzh5NkpYSnBKa211akwtMW9GTi1nazhlenVFLXY0ZW9yai1rS0VFaWFiUnZPZ25YdWVRNEZzdDBPajNEXzZPc0o0b2Q2R19OenBwNFByZUVDZUM2U0F0Rktrd1Vic3VCd3RsRXgwbHNrNENjZEJ4T1R2M3hPdHpvNFl3bHZxT0HSAf8FQVVfeXFMTlRDb3RYSVMxNjF1ZDdkOXJMa2twMnEyUWUybGVwaVNpd3I1SFhldGR3bXpmTExFYkNBRjV5MThfQ3VSYTlGcUpKX19YakJkd2hiUkFNNGVhNGk1WldWYVp4QzdubmExdmgyeXlUUDFCUlRSaWpBX2tsUHZoVWRFOWJWLWcxYVVJWkhsWjBvZnJMTVlNcW9QZ0IzY196UGpVaUNpdUY1RWRLUkZ2QnZwdWZxdVpZc3NUNHVUYnlwNkwxR3hoNVlhSlpIS0hsc1Rod3ltNFRyOV93N2xwenhDQUpxdGJiOVR6TXdZS3gxYXNkNTZQcWJIbDZrMHl3bGZSRDAwSzhoZ0RJSVJoeW41UnlsNlRBdXpyc29CQWRDcTQ5VnN2TGxSTG5lQWl6Z1FQMUwtOTh4NnlMZnI1SV9sOEppV2ZFbGxidW5XRjZjQlI0d3RYMDNQMjdqQzVFWFV3VUZ4M2lpWnppa1NXU0NfeGdiUFFXWjVlNnR4UHplZGVRWW5fTUpTZ1YtOWd5cEN5bTFJRFV2Y1FvdWExUUZEMkh3YXRHeGNESlhwMkpIY052WjZaczVDeGpid0JrNV90ZnFUS05ZeXdCQzRLQzk1UEc2c2l3blZfTGRJU0VFa0VjVXRGaHVrSUdiUW90NTV6bDNpNEN0dTV6UEx4UFRYYlZDUW91dm8xVG1pTEpGZy1lRXcyMTEyV3g5Q3Z4NFlxLUVNX3M5c2p1bGFMYXExMDFmdDRPejItZW9ETF8zS1N0clZoVUR0Uy1aRzhaUEt0bm9aRExieWM0YzdFd3dhaUZ6RXVSaWFvRWl5cWh0MVNyLTdTTFpiVWJrcHkxdHZoZjR3ckprTnNQT1RaZU5DX0pYeG85SFBCSDZpNVhMRWhLeGR6QWJxN3o3VlZxdE12ZXh5SThaSTFIVDdKamtqTGtOdEVWaGtsbnNZeExvWTEzUmU4VUUwZTVVSGlhV3JvSnAyYUx2UnJHUW1YSHI4MjdHYlRsY0dfanNaTkhtUGM?oc=5",
+   "source": "Masrawy",
+   "published": "2026-12-26T22:45:52Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "سكك حديد مصر تعلن تفاصيل حادث قطاري الدقهلية.. وفاة مساعد السائق وإصابة راكب",
+   "url": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxNWkFMbldYUTJwOHNQck5zd1VFbzVhLU1GVXVkQ0VjSDZCODZLdFVMQS1Yd3VzakFNOVlKemphWWF2ZkNwamJJOVRad0RpSXlvYVpvaHFtRTYyTGQtYUNqTmw2ODFKV0x6UkxnSklNN3RkbzdtN3FBZlRjMnYzaW0xYi1Eb1k1MmVrMlY5VGUtaDl0ay1wRFQwNmFKZXZZaG1CTm9TbjA5eDlJNVFNQ041eEdYUTR6b0hERnlqM19ocGpZTTJmVFp1bWVLaEVOQmg2LUZETWx3blE1cjIzbWJhS3RMOWlKVmRkRDBCZ1JsZ0F4QVM1elZUcVMwWDc4QTB6di1fdDE5SmNjYTV2MHJRd3IwalpLanZ4Q09zSVJFd2M4cUM0dkJUWkpCeXVDUE4wNkVQc2pXdWF1SWkwZ25xYjJuNW5DSm1hRmlqZGdZcnNMaUhTRmI5RjNIN3RtM29BNHVBZDJsWTV2MHRhQUtsOTYtV19rY0xURlQ4b2RaNkc4ZWRjeVJzdXpFMGFaUmpiOG5QZFVCVi1NV0pGVXY5YzZMaWZDNjlwMFY3LTlmNEJIQUR4Zm03a0hadlpIdmowc00yVlZ2bG5wTV9RUmxZb0x6b0lkbEHSAdIDQVVfeXFMUG9hZG0wMWhXaDNjbU5WQjBnMFg4OWtiMTl2ZG9MSWlvYkZjeTBvcV9CQ3pFX3Q4OXlHVF9LSi10UjNyQUJGTjdULTlvWlR0UkZpV0EyZTlhblYzYXZxMm5ldXEyU053QlFTXzNyWGVSWkNuS08xcWtVWTVRZXQ5TXNzNWFmSVBadW5BRERnc01UXzN5dUc0VGVQOTQydnFBa2g4X3lxYnI3UHF5dV9jUHctUlE5Y3poWmIyX3l1NkU4UTFzLTdYYVVEcHRQUFljamVmeGJSSFRPams3Yi1CZ0dNLUh3bnN5Z2cwN1J0OFJRUjRKNF8xMUxzWVNER2dXd3hLX3ppRmZrbGcxRDZzUWZRWF9RZDlWZU9URUowV0RKTjVOZndPM3VWR1R5RHpTdDlFWGhPS2pFNmZfRWxCQXpyQU5GcVRHalZNZzBhakdKSGIza05ZNDhJZTgwXzFOZW9OYUt1dnRhR1FPYUt2TmFVZXlYV3c5ajFYWElMYkZOVHdGUjJTV0dGRHVGYTlPNEtLMjI0Y3JIQU11Z3dQZ0p5OUdmVDQ1NWM4MDVvYzF3bHNlTmdyeE9SNnRHc3V6Wl9SZDE0M0NwRGcyOUVwOS0xdw?oc=5",
+   "source": "اليوم السابع",
+   "published": "2026-12-26T22:36:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "السكة الحديد: وفاة مساعد قائد قطار وإصابة راكب في حادث بمحطة الطويلة بالدقهلية",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfcGVDT0xYYjJRTmM4RVJEeUZ5RHlVaFdCWEFNc2NKQmw3YTNfRDFwNGF5LUlSQmJDcURjN0w0bUtOWDUyczVjdWhLdXgzRDN3c1ZjdF9B?oc=5",
+   "source": "بوابة الأهرام",
+   "published": "2026-12-26T22:36:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "بتكليف من الرئيس السيسي.. كامل الوزير يقدم واجب العزاء لأسرة شهيد التصدي لسرقة قضبان السكة الحديد بقنا |صور",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBET0ZkbFV4MFFEWnFzdlJNdEwyeF8zNUtGa3RUU2dwYklkMS1ERFJKbndJSFA3Y1ZLbzdRMkhydXN0UVgyaWpOaXpoQW9Ob1daMnBmZnN3?oc=5",
+   "source": "بوابة الأهرام",
+   "published": "2026-12-26T22:27:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "مواعيد القطارات المتجهة من القاهرة إلى المحافظات اليوم الأحد 27-12-2026",
+   "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxQWU9mVldOZnI3RkRGNFR3Tzd1a0JSUXc2VG9rMjRrVVhiUW9VXzdEM2JvQ2hCYmdJTWVuSUFqMzRjZUhCTUcwSjhITGlwMWpUX19ROU42WXVZQklqQl9aRlpwNWlaTG5yclprelMwa2N3c0Z5eEZCU01uMDBzRm9nLTVhRHR1djB3akVBQzVSSm9JM3Ayd1VYWVNJTnA5QTFPblg2anE3TmxtckVfZldOcHctMkV5TjROM2NyeGJWMTRLNkI4cEZjNnBRdWRXZHFGY280YlFPN0lMZG5FcVJjbW4yeXpkNmtVRjJPX291dk9pYzVqLXIxOWczT1VmRDk4Mm5CaDNVWkNoM0swWEYzYWhCeDFla0h0MXJDUXctSnRhekJ0NVRIdm91clRHeGJ3S1hlQU01elZHeDBJcTV6Tnp5bTB1UGNrOW8wWlpuV3Jha3RYZUVodXRFTC1oR2VEcm9GeUtSUDVJdG40RFFicEVmc2xwZ3NtNVBNNy1BX0ZiX3hveWlOeGlYeUhmTWJmaWZxYllzWFFMajVkRmc?oc=5",
+   "source": "جريدة المال",
+   "published": "2026-12-26T22:21:16Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "أول بيان من السكة الحديد حول تصادم قطارين بمحطة الطويلة بالدقهلية",
+   "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPaE9rYkl1MEh3dFMyOWxVa0Y0NVl4Qk1ySXhXMHR2azRoMEZrLXJZemtzRUEwdHJSYnU2bWk2X0lQb3BWOXdhcHBjV0NROThTVkNQaFppUVFjZFpRWDhBN0Q3VEFLU1Z1LUhkWURrTnNVdl8ydWpRNnBobUdaZlItSDJXdlFmT3F3U2hBaDlwZG9PVlBTTzd4UTR0ejJjSWphT0hhYW1Ta2x6MnNVSWFQOGRNUWluWmtQRUdyR2lxbUswWHhlSmVDNGZPbnZRZlBUTV9BX3pVdmhvOHA5SGI0TXplclExWDc3dGtMeEJUbXg0X3lNaWdsVjk5RVV5QVBYLVNGaDNGWm9QME80S1I3YU8zQVJvY2pWa0dCWGlwT2NwR09KNEktY1JXX2paejFlcGh1QVZDcGYzYnBmNHQwX2JtNA?oc=5",
+   "source": "موقع مصر الإخباري",
+   "published": "2026-12-26T22:16:00Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "توقف حركة القطارات على خط \" دمياط – المنصورة \" بعد تصادم قطارين بالدقهلية",
+   "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNa0xXOG1wZS1CdGl1aUdJSWpRaGZ4eEZRdkk5Nk9FTFloZWxuNVpSQTZQWGVaWWxiaURVRmprNkx0NzI1TEZrZmZpckhhZUdnZkFHa1Y5UnR2aHVFUHNfbFpwWEJlRWg5MDRDNjV2UXNpVTMxb29qVzNJelZzVzdEd0dIdVh1cEtMcmtWTDBKLVJ5b1VTd1lSYnQzWDlrREZUYmE1ZzR0ZE81NWZyT1Frbm9TTkNIdlhITnRzRFJ1elBNRHBtS0dNb0VZY1Jpci1uWUN6clZXdW9tWmtPclEwTHJuX19XNWx5U1c1b2lrZWJtZklfSnlFVkRDV05LYlJnNjF1b1BVRzNYUzlZYjNtRkJ0UWNJN2pqVExmai1uTTBUS1I5RFhoYmtLdEllMlJ6X0RjMDRfc1lTYnlsS0N6d0phWWN4ZHlYX3VqMTRmXzNCMk9VRUp1aWlrYi1YUnNSNlhnSVdmUmlHNmFDVWc?oc=5",
+   "source": "بوابة أخبار اليوم الإلكترونية",
+   "published": "2026-12-26T22:11:59Z",
+   "via": "Google News",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "السكة الحديد تستدعي أوناش الطوارئ لرفع عربات القطارين المتصادمين بطلخا.. والإسعاف تدفع بسيارات لنقل المصابين",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1nRTZuekktbFV6akk0eHJlR1NMZzJVOGZGdmpwWWNfck1Kb0tfblJ5NEZHWm9hQ0cyWmN0R3ZRenNLRHppSUE?oc=5",
+   "source": "القاهرة 24",
+   "published": "2026-12-26T22:08:53Z",
+   "via": "Google News",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "تصادم قطارين في مصر.. وفاة شخص وإصابة آخر والسلطات تستنفر",
+   "url": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxNb0liM0RRU0VHckQ3VFF3Qm5EOGg3SlQyaUNKOEhUWDhWX3ZvYmlmMXlJa3NxRlM3WEZEUEh4OHpSMTVETnR0VWM2am4ySUFROXF4TzBnX21lUHJadjFGV1FmbXFLMTkybldEMFp3ajFlRkhNUDhVZmI2LVp3ZEttQ0hlbnF3aVFLWmxOUUhiQm1LVDEtWHVGLWF1YVctck82WWpJM19iTENiUGlxbndHS0pLVVc5T3pscjBlbjhPdUNnN2NSRE5zZS1VZW10VTBsenkwcktQYk1kTHV0ZHhnN0NzSWxNaEd3cmJDei1HZnB2ZUkyVzBHUm1Cc3BkQVJrOUZMRHZYMW9Yb3Bnc0dmdUk5YkItXzk1aGFndTV5M09KNGY0N3BwSzAyeUQweW94TG5Bb0pKNjByS0JWOTI2ek92UE5CQndHTmM4aXNFUnBJOTBkN2xJVlplTjg4REJCNWQzQjB0Um5mRVFJb0dGdWhpeWk5ajBZWjFtd0NJVVg3TEpYdUlCMTVBM0dyMG9Pc0s0LThuWnhrcWNDejZzVmExMVBTMHppQUtGZFVQaFpIUTNrdE9scjZEcFVMb0liZlZMNjF5ZWtjUnNBR09ZWFJLLWVLamdvejRYZHBCY0JjVXc4MUp0NjRCd9IB6wNBVV95cUxNb0liM0RRU0VHckQ3VFF3Qm5EOGg3SlQyaUNKOEhUWDhWX3ZvYmlmMXlJa3NxRlM3WEZEUEh4OHpSMTVETnR0VWM2am4ySUFROXF4TzBnX21lUHJadjFGV1FmbXFLMTkybldEMFp3ajFlRkhNUDhVZmI2LVp3ZEttQ0hlbnF3aVFLWmxOUUhiQm1LVDEtWHVGLWF1YVctck82WWpJM19iTENiUGlxbndHS0pLVVc5T3pscjBlbjhPdUNnN2NSRE5zZS1VZW10VTBsenkwcktQYk1kTHV0ZHhnN0NzSWxNaEd3cmJDei1HZnB2ZUkyVzBHUm1Cc3BkQVJrOUZMRHZYMW9Yb3Bnc0dmdUk5YkItXzk1aGFndTV5M09KNGY0N3BwSzAyeUQweW94TG5Bb0pKNjByS0JWOTI2ek92UE5CQndHTmM4aXNFUnBJOTBkN2xJVlplTjg4REJCNWQzQjB0Um5mRVFJb0dGdWhpeWk5ajBZWjFtd0NJVVg3TEpYdUlCMTVBM0dyMG9Pc0s0LThuWnhrcWNDejZzVmExMVBTMHppQUtGZFVQaFpIUTNrdE9scjZEcFVMb0liZlZMNjF5ZWtjUnNBR09ZWFJLLWVLamdvejRYZHBCY0JjVXc4MUp0NjRCdw?oc=5",
+   "source": "العربية",
+   "published": "2026-12-26T22:05:00Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "مصدر بالسكة الحديد يكشف تفاصيل تصادم قطارين بالدقهلية| صور",
+   "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNR2ViOFo5VkJscHpidEF5LV9DUklmQ1U3LU9WSWhYV25jWUJpMEctTFIxRmZlWklNM1NIWkc3ZVJGbllGam11RE1qRjVVVF9BTjc3bk9iODgzYldyOEJOV01lVUFYRlhhMENxVEZqWHZnN1ZrVU1LTWgzaWJVTTJxcWNfWk96cW1GVGQ1ZERRZlU0bk16Q0t6LU5KV3pEaEkwdGFUbnpMbUpZX2ZPdnFDUDJ0ckYyNV9pR1ItQzhDckZoWDF2R3ZlMkcxblA2RXZkNnZFTEdHVGV0aEhtWlU2eDNLckpHdlo3WmJUYnptRVlITWlUSDdUSTNYT1BfTFRQYzZXMmwzSmc5ZUdqODg4YUJpMGZRbklDZjNyLXVXcHFpckRtbER1cDhFU3dNQ3pXSXVjNTlDZmRLWFdwYXA2LVRWd2tsY1F6WldzSTN4Vmx3WWxuZUoxU0lLR0h5Y2Qwal80cXFLZzdSRks5YTBDYXZvYncwb0U?oc=5",
+   "source": "بوابة أخبار اليوم الإلكترونية",
+   "published": "2026-12-26T22:01:02Z",
+   "via": "Google News",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "حادث مفاجئ يهز السكة الحديد بالدقهلية.. قطار يصطدم بآخر وسقوط ضحايا",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE03cXV0akxzandhRmNtY2dGMmxvNktFY0dWRGdBc0o3N3FoSjh5cmlwOWJtNjRESFJKbkhHNW5US29iSFZfN2hWbkV3?oc=5",
+   "source": "elmaser.com",
+   "published": "2026-12-26T21:57:00Z",
+   "via": "Google News",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "السيسي يوجه بإحالة المتهمين بقتل مدافع عن قضبان السكة الحديد بقنا للقضاء العسكري",
+   "url": "https://news.google.com/rss/articles/CBMiggVBVV95cUxOMmMzSVdaOFU4QUUtM09STWxBMkYwSDlXSlc3ZVpCYjlVQ3FXWENORzZwV0N3SlBJUzl2aDZuQTQxeTZCNm80eEtGckNQaW1XdzBwOHF2V3NGNHE1cjloQ2JPeVY5V3JDNXlDNUZnendmOGZXelZuQ043YWdHTWI1d19CeVVvTW9sLThGMndOWnlYVDdqQmxTR1JTeGpPOExwUENXM2plaVNYeGRqODhoQlg0T2hZV3IwMVpNdFQzMG4zSXpsZVpoNHFLb3F5OWdBcXZDVWoxdWQ0Ni1PWHNkZTltMFV0WU53QnVIZzg2cmJCTEdfaTRCZk4wcVRNY3JsRDdrZFpYaHVESjlBR0ZYN0JRWEQtRWdzZkdlRTItMHd2T1o3M3pSRC1uYmdESDBGdWxhczhiOWFmdjlVVWlMaTVSaTBfWEsxWjZWLXVxWFBzN3FSWnVkQUdHby1BSWUtNUhjTDNnTnd6eXluaEZsV0M5akF3NGZWUkdwTkREM1lqLWRBRGZGVFV3SVFueGJUY19fYktXRUhwZHBRTFNyb3FuNm9RS1BWd0FiSlhpSHRjS0Q5WEkwUG5pcmRaa2dxWjNVUjJEUFZ3X1pGWG5NblJ1a2hWSlh1UHc3bEo3M3RrLWlnMmZmRlVlNWlTYS1GZlVTMjZHd1ZKWW9WRHFhLVBkd2ZGdFIxNlVaMGZvS2MxdGxUR0U5ZDJGUTNIVnJkZWhINWpKWEwxbTZqNXVkd184ZTA5V0o5UzJjZzNSOG5vMUszalZqN2ZRTjBzREpDeUpDTHUtcmxOSDhkNU15bkc5azFiSTZxSzdueWNsZEppVDlXYVlucGlJV3gwclF3c2c?oc=5",
+   "source": "مباشر",
+   "published": "2026-12-26T19:25:12Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "خطوات الاستعلام عن موعد ومكان اختبارات وظائف وزارة النقل عبر منصة التوظيف",
+   "url": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxNRWlEem0zbTdXQ0p4VC1HRW8yWGRCSnBQZXBuYlZOR2hWaHJsY0VMZjRHdndIU2dTcEtDbTQ0Znc2MXE4NFdyTTlYZ0pVTzlyN3RpdHFRczhmTkxqTGJZVjhkRTNrZWloREJfc2FMOE1xQ1VDU3EwdzVWOFdSZmMtZHl6Wl9uLTMxX09BM1JOLVJRNTFPZmVIdXlwbkQ5bExsbjJhV2F2Z2gzSjhjdWNXakhCMTdxU1pDN2lVRnJSSDY2VlZWSXBKZkEwZXhsa0E5QXo1cU9tMzFqUEpOZ3VuV1dUVU1Ed2Z4UXBZeUxtOWpoWXZldWQ4Tzltb3VkZDktRHdrR09VZmh3SHZRYk1nRDhBd3J3anZGZmtyMXhkVDk0VUFPdUh2bVZRcEJUeGpIZW9Fd2xfWF9kTjVFUjFqYllhcFl6VE9TYUdnSklidkRPNFgtZjFxMkJ6VUluQzU0QmZmTXJaYkt1WW5SQlpVMkFNM3MwMjZvTXl0aTNoQWJlOTlfRG02NlRkTTd2X3lDcnlycUJ6dUR3Mk1SdHpfQnA4RWxFZzZJU3d5a0RmRkpUR2ZpYW1CY2NHYldZQ0VPejZuNGxaeDRBb25nMFU3WWNxaThGRTQxZlRUdFU4OVhENnBZQjEtQ0RsMjJDY2l4NklBSXNrX0l2SU91ekxV0gH6A0FVX3lxTFA2UUpWOXFPSmJ4bHEyY1ZYeUdlQnhGaGlmVGdnVXhwV3RnT3FsVVVVd2dIN1g5WFQ5Q0lPekpncVBQdk9jblFTckxxeWdJbmc2b0hJZE9qTnRxSzlKNTUyLUh2LXJHeTRPZEFobGZ1NTVham1hYTBoVGdwX0pMWW5SYnhhOXJuRjBHdV90UXI0MTd4X1RMMjFfdmlkTmQxTDBCTENodmlvbUt1UUY3QUFtbmJqYnhiNUJtWmw0SjJMeHZDQmc1LXh3Z1EzUHhLTUdFZzJncU9SdXV6ZTVIR0o3cHFTSFRCbVN0NGpKUjlUcUNVMmljTFJGLXJNeDdZNUkxUExCcGdWVjl1UGJqc1J3ME1jOHRrM25WTEdyM3V5QkNvZHdwUFlwaEZDTm0wQ1lGWlNZMk9SMDJQcDhHTzdEWlBTZ3VYSmZudkxtYU5vbnJfWThwNEREMk55NDJpMlJNZm1RYVdQTFFNdHFITS1zYnI3SEdsODVnNERyd1pHNTE5WU40OW9UdUg2M0Zybm45NVBMYTk0ZmNGcVB3WHJWSGwycFNqaWs0RkplS2JOZVpUSmNUdktVQThVb3Y3ek1xY0JseG9oQ0ZLR0ZnSDFseTl0RHo2b1k5QktDUTNhTUZBZDdlZG0xTUlUSElTdTJNZEhldVlKTWZn?oc=5",
+   "source": "اليوم السابع",
+   "published": "2026-12-26T17:19:00Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "بدء الاستعلام عن مواعيد ومقار اختبارات وظائف السكة الحديد والأنفاق بالرقم القومي",
+   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9peE9BelhRMnN3dEF4dWs2bUcxVmd2R1lRWnNldW9HV3hRblFuOTZ6OHhJQjhUTkNLZ3daNkF5cDY?oc=5",
+   "source": "بوابة الغد",
+   "published": "2026-12-26T13:27:32Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "مجلس الوزراء يوافق على طلب الهيئة القومية لسكك حديد مصر التعاقد مع الشركة الوطنية",
+   "url": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxNMy1vLXNueWRKN2FqSFFJVFQxU0I4VnM0VkIxWGgyd3A0bF90TndfTzBTUTZhVjRHcGtKalhYSXdHbDh2ZW5rU1FCbVozQUtzUXdMcXF5OGFBeVBPa2ItWWVFQnFKRExUQkR5clBjR2ppdFVmUVJ6RGJ0XzNiV0EwUjJVUzJyMnpZWk5zeUZnWUg4Tk9ucDRsYUZUSUVzbV80Yzlmc3hXeVBxeXlCLTl1R2Q3OGY5YjVucWRlbnJTQWUtZ0Y2LTA5Y2ZoQlRKQVB1cGlSRGt3S1pyM2NqRVpJdGRoWUVWVGpLMkNQMFBTZUxOdF84ZDk0VkRnMWFWLWVfcElPYUpXLUh0VWxCaHQxZEs5YmJFeVhldThjYWMzYjhPWDN0amZvcEFZV2RFSE9nU0Iwd3Z0VmVSRVNGVlhoc2VLVThNd1V4ZDRxSWxXQkU2RjVSNmJKQUVKMDhwRlZYWWNTNjNtT0plOU5VQjVNVUxiNGFyUjk5a09LMVZnUWFXVmxVZEJTdExqU3BfLXpMU05mdlpOUXRvTVl2RzhBLVB5S1hWd1F4TzZLRHVIeEt6TWl4eEp3VlYtRlNWTk5WODNuYlRIVGpaeGF0WkhQWE13?oc=5",
+   "source": "صوت الأمة",
+   "published": "2026-12-26T09:56:00Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "وظائف السكة الحديد والأنفاق 2026.. خطوات الاستعلام عن موعد ومكان الاختبارات",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA4VGdFVG5EUW1EbjktZVJWUmhlRFB2clgzWjBoMWlGdms0c3JneVo2OVYxbXU0cGVlT1UwblNGOXlsdmZoMmxn?oc=5",
+   "source": "صدى البلد",
+   "published": "2026-12-26T09:19:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "\"السكة الحديد\" تعلن مواعيد تشغيل القطارات على خط القاهرة/الاسكندرية",
+   "url": "https://news.google.com/rss/articles/CBMiqARBVV95cUxOTGZrMHRuVWNhRVpVNU5yN2pzVm1fR3IxZzFtSzBJVGlFcjRnVG51emp6bkZSNmx0RndzU0VjWHE1aS13cTh6eE5Tc2NDRHN1Slhsc0JiYUMzM05wLUVnYWpHSlVCd3pzU1BFYWlzTUtsTTdxdlF3Zm92ME9wV010Wkc5VEZ2N1pDNUN3cEZVUU9WOGdmNDlHRk82MlRhaEZrblp4aDJNbGJVckJuTWRHT1U0SkgzMllYUlJxb2dhSmVPWDN4ZGRhamZmNHlKa0E2QVk1WXQxQjUzRUtXYWxKQnNnbVFnZmduNHlDZ1FHOVZValJKWWI3M0R6SnNZY25QaGd2UHczckVuVXJjQ3NrbHZycE1QY0RrclpKZ21MYXBXNVdIZ1ZzNUJYbkd4RXhleG1OTmJJX3cyOWF5UEE3dWowUlcyZ3hlSlNOU01DYnFIbjh1dEFST0lwcnF1QTZ3TnNPU1BRV09meXZFMWdJQmZKQVRETzg1V2IyVUN5UndhWGNHSm1KdWY5RmpqSDRXWVJycjZsLXBuOGRRNURsaGdFTFFLMXJ1QWV3MG5CZWxOVWdlckdDMzZjdmZwZnl3YTlVY0V5SzNLMUM5dC1SZ3RDeXgzRzl5bm83dkpuOGZ2NkZPcllkZzVQbUJXR0xDdkVyNkdybEJQYnhxUlB1Mjl5RFJOT3o1bW1uTVc2blo4bmE2ejlabmdRNVNuaEpWdlpPSGV4Z1k?oc=5",
+   "source": "الهيئة الوطنية للإعلام",
+   "published": "2026-12-26T07:37:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "السكة الحديد تتيح حجز تذاكر السفر لذوي الهمم ومرافقيهم إلكترونيًا",
+   "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxOWlMyY0d3LWFLLVVWaHEyb211ODlWdWE5OEVDM0pYb2Q2MFlvM3BrNDJ0N21uWkZPSjBPWDNvQlp5aF9zc1JzWG5LZUR0dFBnRzFFLTRnZ0x4dE0tTG9MTk9tdHNpckduVk9abV93NEN3MHBTVG1SMU03Ml9sRmJXTGJ2UHNXcnpkWjdOcHotb1k4ZW5vU252bGZGTF9YbnRtV1BFUGQ0dDVZbEpPRlJuM0NWNHJVTjZ3LVlsRHJ4UkNmRDBWUk53MWsxdFYyT0FjM3Iway0wcjVUYUlfOGR4QUJETDJwN29NMGt4VXIwWGtQaXN6V0FhYXMtb1VtcmJ4ak1xbGNBLUxGRmNkcW5ocXoybXZLUGFFUXVta28waGkwc1doMTQ4QV9wTU5YNDZ2MzMwdFNNVG1fcmNCVHRSeXB6aFVkZ3JCZ2ZOVk5ZNlRraURsTnhSUXZ0QmZVb1V2TGpRZ0VJVWpVWmwydmloV0lqRGo0bnE3TWhYbUk2aHhwMG0yUVZEWnJmQzJjakZhT3lnclBZM2pvcGJQZVpoemE2V0N4elRxcWtQdlFZNnlDczBoVE1Zb3pnclZTNEI3Ymc2aE0taFIzZU90ZkhZZS1WSTg4U1B4dDZodmhGZHNqbURlS3JUVEpYa1kzSkI1cEswZDNMYXRlU1VNcjczXzdtdFpBTlMwa0gwaXA2emNyN3VoZHJFaGRqX1JuRTA3djRVVVpHONIBogRBVV95cUxQWC01UDhydEtxRXRNUnZqYzBSS1lLM3RvMEJRTjJhZmtpX29rV053R1V1Y3ZlWFFoZ3NnRnRQRmxBam1PbmFUYVZIdlZLcXllUE5tcTMzbHRKSXk1T3NMWnBCRU5DUDBCSVFmUjJMbzVEMGVxZEhoQkdyV0RZY3J6S3kybnBPckp4QUg1dG9VTVBLMFFocml6aU1LUERuRjZyUFFlcm0xc2RGYy0ycHFabW9Ybnktc2tlWEMyazBDWm5Tb3NRdXFheV82a0pENnpQZ2x3elpNS3c2WkVpM1F0aTFGd0IxdGgxSnpOS1NFS0U3NFQyRGVhNXI0UjFNWE1SNC1GRlZQcnV0YXBSc1AtS3ZGcHdMWmRsRzRXVlVLbVE5YkowVmpwYWJxckxsZnE1aE1TU1ZIR0JlVnZyOWFvNnFVS2laeUdqUmFZZWwwSFJsRlU0RERPWWJteTRmdkN3NjBoUTV6NnppaGpLVVFWbnJYcUp5WFZOLTlUUnloMWRLUk9NRThsN2c1ZlhuSXdnMnFxYkJHZGdYTlJwUkxlbXIxak10dkFSOHRaYTVIWXhEOUtCQTl6Q0R5NXVNOWRCX0pIa3ZLbVRzZngybl9SVExncGU0UjJ6bzRaSUxfOGZGaGxyOHNZakt1ZjhoaE5BZG13UGRFaXFuMVZlSHpwLVJwQlpZVW91TlhCMWxnaTRpYTF3bmRjQzk2dkJ1U1dKeXc?oc=5",
+   "source": "اليوم السابع",
+   "published": "2026-12-26T07:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "اعتبارا من اليوم.. السكة الحديد تعلن مواعيد تشغيل جديدة لعدد من القطارات على خطوط الوجهين البحري والقبلي",
+   "url": "https://news.google.com/rss/articles/CBMimwZBVV95cUxNX3ZhMnFEakprUDRkT0V0d3JXZEtBSWxRQnlJUk5NLVktVGtVNjZCc0lPdEdSYVpKRTFENTZZeHIwOW53c2JtWThtczMtbTJSY3hqb0pkclRaaXVnZ2s1WVUzVmMwc0RBMWdnam52anRReDhodTBBUWpsWWJjTU5zc2pRR0tCVHluMVBhNkJpR1preWtLUURKNGRMNHBNTjZhT3JtQjROZW5XTGR4SU5wMFpFUVF0RXFYNlUyY1d0WC1JYmFtUjhqUnFUTkloX2FUSnNlREk3b21iYzV3Vm9QeThoNXpBWHp2cUFQWnNzRUtGOElhR3FUU0ZlYjNkTk1PeWp3R3hEcm9wUEkyZ2xfS2hDSzBBYjhpNC1FSE9oaWIxcXdJV1VVTUtJSEFyWE5Kd05OQUNkemk1Z0lUZzkxWmZkMkdSTklIaVBlRGtIRHZQR0pCZVNZcEFSajY1ZkZvYVNpMVJIbzBLaE03YWlJMmxKVzRSdDlYRU1NNlhUVEpNZ0lPUTdSWTZOd1B2WE1qM1V6UHA0WnYzWGsyd0g2M1N6QU5yeW42RTZUeDdXMnhiRnJaOTctT2lyY1BCWlBkLVFhTUlLWlBuRDZmQktTNHVGdFNWZ2dYZnJHTE9PbGNYVnhDZVJ4RE1YSlhHdG9JcWhEWGdUekdrTGh5Tk1xQVk5c1ZxMHJvTEx0empuQ1JXQmhBUUNqdUFBOEtrRmJlNjBoLUxyU2U5VmoydHRLeE0yVF9VRG9tT1hLNTVoMk5DOGZsNkdEM1F6VHJhODkzd2FpOFQ1MktNYXpJVVBSOUhqYWtoUDVvQUN5Q3NRWTFUdFJESVZISWdCakhZWm5vWGJYZThabHpUQU5pYjd2SEtJQUJzZDR6X0xfWk15MUZQMk94Y2NpU3ljSjdfMlI4Y2ZUQjllemZUZ3JNalp1RS10ZTFNdTdiU2UyR2RpTHRIYm5UWUx5d0pEV0lzRW43MlZwdU5FVTk2ZS1XWHUwVjRXbGl2OTBnTVVYWkM5ZjE1R0ZzS01Dclc2ajdLM2VrVzhFdjZhaFlxeVE?oc=5",
+   "source": "أهل مصر",
+   "published": "2026-12-25T19:30:23Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "السكة الحديد تواصل أعمال الفحص والصيانة الدورية للشبكة",
+   "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxPYWUzRzJwb0VEX3g3U2M3bnRNUDh0cEQ2NW9IWGFlb280WTRuWDFIMER3czFVX09UTFBtNkRXakwwbWR3ME13c2tUNXRpRDh6b3AySnJMNHhvcnh2dGFIMFVTNVdPRlFocms1T053dGpBVy1Ka0VGSGhqaHNtTGxVWks0eExEYkJRbVlQWC0wQ2FkbG51aHo0NllUT1dvN3VJX2p1MWZ3Qm5GckVsQWJWNm5QZ0JQdXBvWnVEeURkakdfSlhWMlpWWkRUM0Q1eEdjR1htc2FMaGQ0QXVnWFBZQjJzdU12bW0zdUp1ak9WTE5kOERseFh2VFNoU0pVU3YyTUYzaWh0SXFGdnZqLTB2WVBrdTFuVzRPRjBUdEUzSlpMYmRYOFlGN0w2ZFdqVWRkVm13TkxvdVM3UmZneFg3eGVrcHhfWXBnWS03Tnkzd2NwN0NYTTVwczNOT2h0eUpnMnlWTEk0VE5LeG5JZHE5VnphNWJBNUplazFhTEc4S183LUxZQ3dHR2NURVV1bnNJaFlKQXBn?oc=5",
+   "source": "جريدة المال",
+   "published": "2026-12-25T17:00:33Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "السكة الحديد تعلن تعديل مواعيد عدد من القطارات بالوجهين القبلي والبحري",
+   "url": "https://news.google.com/rss/articles/CBMi4wRBVV95cUxQdGwzVDlOVURVTDVhSTd3NjNPckh3czdIYWRaY0RBSFUtZHBJTWppaENmdVh3RHA2dUtuM1JheXFsQlh2aEpWOUV5bFJSNXB3andKaU4tU1B5dmNBcldHX1phLUNsU1R2enUxSTdSRnhlWnd0Z25kcXMtUTJKblk4cXExSUlZMVhINXdKWHNHNm5aTzYzSXJKVTVyOE1Ddzg4WW9NMjVSSUVnVkN4RVdBdlYwdWxZTzZlUlp6czh2cklEWHM1VDNQeFhPazF4eDhsWW1PZ1NDbEEzR2lSWHBVTlF2WDF1WUc1QWw5QTdDR0pOYUY3Zkhva3Nka2R3V2VrY1lDVS1BLWtpUndZQXFLc1h0bHZWVUJPRTlWaE1TVTZZWGxoUGg4YURtdzhvUTRFMk1oYk9TX19SdlJCSldNbktwZmxGNEZScm5LSWVBSl9vbmtud3RWVUxqQTh4UWpXd2xPdUg5TllMcTZsWmRpbVdQVUZXMm0teFRaWENkUEJ5QWhxX3puaGlScXhBWEs0QmVCNlZraE15TlREQVBuemRuNlpwWHpSeGhnRWZxSGd2RFFyZkVrajNjNUpsNThCV0E1dHdGdDVUU0RTSDhuWEYzbVdMZ28tb05VMThPTjd1UWtDUU8yeXptS0Q3TXpZbjFfeUdUVlR6clBocE1CV2g4aVI0Yk5oOTNoYWF5UVdEa05mTjQwRW9DVmF4YTViSkgxZm43XzhnNVdmQzhuUmNTM1hUdThodmFHVWJyaHZQS2lQR0JUaUFNUVRYRmRuR050VUNjWnpNM3BhaXN2ZElTQdIB6ARBVV95cUxQZEpSMEZYUVhPSTZPaWlWamExdmtXRWd3SXJzeUduemV3N2xzV21XLXdsd0Q4dnl1ZURzX2N2R1lRa2lFbk9HVXFhbDJEVHBiWk9maXlmUG9pWVgtOHNFNTJrSlNTOV9fT01COWRTeUVUV2NEVy01R2RXMU13STRUaW1vZTZFNG1oVldhZkJ5TS1ucGdjX3QxaERybnRlNHNPZHdtaVdBV19fUGo1UWhfQTlTMDNwclZvcUNKLU5XekJERV95R3p5OG9sdnhOTUR3bnJYVVNGS3BJY09XRGl1WG5CNmxkMHJNLW9hMy1GODhUUHk2Rk5yZi04dFhubDNjR3BOZ0NNVWdNQlNHNW8xd1pTc3ZWSUJMdWl0WF9zYjhsejEwWHp4dGxZNWtfSkIzTERXajd2T04wRlBjaVN5ZzFpZ2RlYmhqVUJGNEdRVExHZktIWXo2d3V2SnJ6d09ESVpUN1l3UzF3WmVfbVdnT2dzRHl4SG13Ty1zODFwSkJ3QXFZakhiXzhPdHJRdUQ2ay02ZlcxRTB4SF9iVkpTdWVSY1VMaGcwbWN6MWVWd01TZXQxS1g2b0E2RU1QVW1TWTJHZmh6WElDOWlXVFVUT2xYQUF6Z21aU0FQUXBfQThwTXdwOUlrNEozQXQtRG9oMDNBV3pERG9jSEc0NjZ2VkxnYXJjS1RKV1FjNFB2NG53dkhzUzB1QTBDWFRBZGJ1bGNSOGhTWFF6RXJ5OWV6NGdvNDJGcnllUTdvX2NKMUdjNmRsdFNPOURkTE14N2NDeFdySU1GcDlqWEVVX0Q1enRKRnlGRDRR?oc=5",
+   "source": "Masrawy",
+   "published": "2026-12-25T16:31:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "«السكك الحديدية» تكثف الفحص والصيانة الدورية للشبكة للتأكد من سلامتها",
+   "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxQUjZORGFxS21RNjg5akd0Y0ZVNmEwUG55RWtmQ3lKRXBoazlwZDJLZ3lqanFwbVNnOUtoYkhZamk5aHBGd0REVFg1TzRwcWVRVVNaLXRFRjRGQkthclphU3didkRXX1dLZkJOX2JJV2NGVWh4Q1ktSnZ4ZWVnd0FnWkdIb1NrWmlxdk4xT3h2ZFpFLW5oNXlKa01xa1NFdmF0S0ZEQWhDLVZzM0YxZE0zS1J1amlnNjhTelZKNGhiWUUtU0RCQjVGMTJaVllhWDg3dVVubDVFWGJNUUNsclp4S2wzTkFNVDJNZ0wzS3dQMFJhRFFtWTc3Uk9CVUJUYU9nVEZQaUJncDhUNDRzdDRXZGRnZllzRTRxUDFMQ2g5TVN5UXM2WTBYWW9HNlFfWkpmZUUxcUNSUi1WZ2wzRjdTdGNMcENUY1NwaHBUcmY5Z0F2ZHdscWdGZE11TlQ2MjNtTkVqVHJtQVZicTJ4ZHU4VWJELVI0eHFmOVprN25BVVI1MEFYOHpzQ2ZqQ1loQTVxSTZmTGI0bnlCa0F4cEQtaElTd3k3SFg2LUw3Skk4MnB1SnJBUzUyaHJ1ajMwRFpLc1ZtZThDa3plSXRKa3BaZ09HRHFaSl8wellSdlhNb3JqN3FFMUxsaW5kU082WEVVSEx1Vko4SDROclhUMzkwOEt3WFJ1c243UlN5czJfZngxV2cyQWpqaWw3RTg0ZDhSUkRtcFNSblkxVDRHRDE2cnZyZDduQXBuV2xYdFFPMlhSSmt2UUh30gHCBEFVX3lxTE1Bb0dMcHMya0hEOFpLeXdJVmU0N2NHR0c4LThfV2lsX1lkdVJsMnpOUlVTMTNaQ1NmYkI5TDNzZlJGYnY1SmdvbTMzYmwtRjR1VFdTNkJyTjY1b053VldjbXhhTkxKMXRfOHpIR0JWYmU3Y3NaMVhuLXV6MXJPN0h0TC1JclFBRWZhbmIyYWpTUFFMMFh0cEg5QjlIN1pxMldhV1ZJRTN0NjFVLWl2SzM5bG5sTHJwem5FN3JrYlY4VUc3MEdQZGNUcVR3RGxpVnBCOFphMVZKR0RiaEtac2ltdjkya3AxVDFnVVBfem9JaXhoYWhlUUVqQXdkUUM3aU4wZEpiMVYtS0ZJenR6WGN5THZqZ2xPaXBNMEsxT3l3NW80aGxSak5ReEkycUJOVHZHX2dhMkpqeUkxd3JoU1dWenNndmdyd3FYTUxvSU1Nd2Q3anRhOE5PY2JfT1QtZG1QbW9QSWM4TmxMVno2aVdUdUxuTkZER3pLUkJNbnY3OG9RLVQxbi1oZk1xOHRVbDhBS0VkajZRckNrNG1QMXhUVlJOaUswXzAzOHBoQ28zZjhfTW1URU1EM2VScHZuYXZHR1JWN3pjc3JJX0tXUjc1OUlqMWl5SmR2ZWxqaG8yWDlHYVo5T3gzTU53NEt2aXlJSFBUcHlONGZIOFo0Q1VLVmNNTjkyRzBiSE5qazBUa1ljNERpUGM1WDM1RmVFeUtCT2Ywa0FzVmx2UWk1RGRSMmJyV18zY2VReGRlYWdUaG1n?oc=5",
+   "source": "اليوم السابع",
+   "published": "2026-12-25T16:17:00Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "السكة الحديد: تكثيف أعمال الفحص والمعاينة الفنية والدورية لضمان سلامة التشغيل على امتداد الشبكة",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9SN2NKUnNuQXJSVG84MFJqOEFVU2dzNEhyd0UxWk9LcDVvT0t3akhKTzRGb2lRZm5GRmVvUGN1bTdVODRnNkE?oc=5",
+   "source": "القاهرة 24",
+   "published": "2026-12-25T16:13:19Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "السكة الحديد تكثف أعمال الفحص والصيانة الدورية للتأكد من سلامة خطوط الشبكة| صور",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEd0gyS01QVUJZMDRld0VqazRqWTg2cVdpUlpseGJYd3MwNnJpWktSQkF4Tkd1emFXUTg4RlN0dzRycDFEU2RFX3R5MEVwaDBTdXN5bG9B?oc=5",
+   "source": "بوابة الأهرام",
+   "published": "2026-12-25T15:53:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "السكة الحديد تكثف الفحص والصيانة الدورية للخطوط ومكوناتها لتعزيز سلامة القطارات",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UOWhUTDZnLUVoOXB5V2FZYnpyUzhQQS16N3lsVk9UOGNrUTVwa1dlRC1XSEw1cXRVVFVqczRtZ1p0eGc3aG9TWXp3cFdwOUZnSGlSazExdDlobVotSDhN?oc=5",
+   "source": "المصري اليوم",
+   "published": "2026-12-25T13:48:00Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "قطارات تتوقف وأخرى تتغير مواعيدها اليوم.. خريطة تعديلات السكة الحديد على خطوط الصعيد والدلتا",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95b2pGY3IyclJCbDFKbDNZb2cyLURqenh0OFIyZFdjR01lU3RyaDNDdmR4TXVXMWJvUWZqTU5fbnVDN09nTUpqWlVIN1ktRldOS09hZFVn?oc=5",
+   "source": "بوابة الأهرام",
+   "published": "2026-12-25T13:22:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "وظائف السكة الحديد والأنفاق 2026.. رابط الاستعلام عن موعد الاختبارات بالرقم القومي",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9tR3pndXBfTkg4Rnpnb3JEZm1oTllXOXhhYzlyandYdjRCM1hEcVRuY0lSbHd5NEd3bHJ3RDNVaWpfZER1Wk9TTQ?oc=5",
+   "source": "https://www.elzmannews.com/",
+   "published": "2026-12-25T11:58:36Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "مباراة السكة الحديد ضد فاركو : اهداف المباراة مع تشكيلة الفريقين والنتائج : مباشر على Winwin",
+   "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNMWw2Q2lRendYdEx6TThQSzMwYTVkWlJJOHQ1N0NabUg4czJCd2NTNzE2ZTM4TWp6bTdDeGZybTVDYWdXUjNoXzF0NzBOSWdqa0VWZUc2MThjbEVHSWVUOXJ6SUhIYkZTSzdGalh6UURkTFk0VDRYQjIzeUR4bk5WdG83RklISjNpQUdBcjFWV0RKRDlla2tYUmwyV2NISjJyalFVdG9GdWRscFJ5UUNyZXpYNFJJUlp0djI2VnROUUtydGtBSW5wSWU5ZHVOVGNpT0ZnX1Vvc1hJV0J1cFl6enpldWNYMVhudl80bnA4bGw3OTlfMWFpcmdCYlFxOGtIeUpVYk4xUmI3bHJTR3ROV2JjTTdiUENZMl94V1Ftc25hOEJmd24teG9jc2k0Tm9UOEN6cVA5a1VNRkJUekNjdzZB?oc=5",
+   "source": "winwin.com",
+   "published": "2026-12-25T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "نادي السكة الحديد"
+   ]
+  },
+  {
+   "title": "تعديلات جديدة بمواعيد قطارات الأقصر وإدفو ونجع حمادي من اليوم",
+   "url": "https://news.google.com/rss/articles/CBMiogRBVV95cUxNenBUR3NVZ05XbWVYT3NCOVVtQ293OXRZMmV6RnlOQ0x1NFZ4QkVnb1piRnBtZm40MmpsZjE4SGM0M1hTZlp4bmF0aWdFU3ZSV0R0TlBDSW5qdTFKTzl3UjJKS3g1MlhPc0x0U0ZxODdkd2hCUnFmRXlXajh0M0xsblZzS05NckxjRXNJZXB6SVNEZ2daWmJjYUs4ZTZNeUM3STZJUUw3QjBnX2p4TzRjZXkwOTlRaFdoZS1DT3hsN2NWLVp2VkpmRUxkRk9zOGxPaVY4aTlkbkJ2VXZNSVAwMy1yRDhueG5wcVlaS2REczg2Q192Z3NybXJJSXdwRmtVaGM0WEQ4ZnJWbUlJYTdQMmROcm9WMjRaVkVwQnRtRWhYbTB4NEVoWExNVWRTc3lLT3dUWHJyWUxyeGgybjkzNjBQU293ZnJvRklPUVFSa0czblIwVHpnWTJncXFwRWxEMU1wQkNhVVpRZXlWRFlYRUZPb1BEM08xZDFRTEw4b05aRHNCU3pmR1d4NjdmeGg2SDczUG0tZ2ttTWxfeW82YlVGVTJkaFFIMEx5TVRCell0Sk0wMTNKUmR4dlBXdmg0S1o4Uk9tNnRteVNFam1hd0NvUkF4VDMydERvbTMtRTRvcm1fQUtiTVFuYTZlMmdrTHZjeGN0QjNPV3FBeExnMHJUbmYzcDNUdWZBYjB3VGQxLThiVVNEbFhUaTduOG5zOEHSAacEQVVfeXFMTlJoWDB0MkZZRzkzblVxRjJfeUgzV0wtRHNXUmdJbUpSVXB5RHJmbzV2cVZzcWJZNVV2QUFtVWt3T3VqMTlOelI2cmppT0lPTmloT2o5RjdCMkp2TU5mZzQ0TjlSNWZUOTNvdGM1UlFlaGRiekZHRUY2RDg0cVR3Tk1vbzBJUTJoNk5QdFlXQ2J4QWxDbkNaS19ZNkh0RUduVTdoMVNOem1PR0htNmVnR0NLZF9vRUdqMnVaRkUwSkxueVdOWENPSlU1QW1BMEUwQURkNjI1aFZzSmc0aGJtWUN5TUczRFF1djVscEw4eUcxT25oME5PZERaZWNRaHRIZ3NNZW1tQ2RmbzN3QndlYy1aS0g3eFpsdy01RE45bTRSSmZ4LTZIZjlDSFZVUDVveXhCS2lEYW5VbldLYzJxMnk5eFFyNXYxWW9taW8xaFVGYU9VSHRJMjBVQTU3Q29YZDcyQkx1bHhkWlJBR1hENXNnM1psUUQ1WUhuYUNqaXlaNzF5d1V1dFdqUUk0OG1DdVhwRW8ydTlOdVNQczI5dktwLVFlSDZEbm5jamt4cWpPRFUyRXdzSUJYanBLczQtWGpUdFBHS2ZkR0ZkUjR0S241YmlxbzIxTDFQX1pUamVQZmtSNGJhLWxja0hkcmludUJENGx6aUxmanREN1RiRWs4eWs3b0VDbHprc3pOOU11TVZYQW9Dd1hKODQ4OWNQMlpqeGVTdFE?oc=5",
+   "source": "Masrawy",
+   "published": "2026-12-25T05:30:00Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "وظائف السكة الحديد والأنفاق.. رابط وخطوات الاستعلام عن الاختبارات",
+   "url": "https://news.google.com/rss/articles/CBMiuARBVV95cUxQVHNNalRFbXU5SXFqWEFFVUh1RWNaT1h2cnJzRzlsOFFJbGd1Q1VSczAzLXpRWXdkb3dzRGt6dEFydTBmMkdjVjBVVENuZzFHU0NDRmtmUkxhUFJ5V05GSFcyZXQ2VGZxdTlJc1pSdEphUXl6bFJ1aVphUHNXdkx3NEloc21xd3hRSGQyZ2pfYnBaYmlBSjRVV1Z4ak53Y3ZHNnVfemNjT21HUTd3ME9oVHdPSU1Qejd3Q2JKZHVTcE1VNUlnVWljZEVDZGtPUjFtMFdwb2huZjNVZzBwNEtDSEY5SC1ySVoya0k0SGJzbDRhQ3N4dW9lcjlnMHdTNS1MV3pKckZfbkJEMFFXbFFtN0VQZUNWSUhiTlFaT2JjelhxMnQ4WFRyZFNvOWd1Ni15NG9acXBsUEp6aERNeHVtVGkxUEdHdV93dlhrU0VBMUlZMVlGMlpqV3BMREhMZm9zaHF0RkxsRVdqZHJaNzFWam5iMm5PaGVjWjJ5UUtxQW9yQlhhS2liSEhsRHlYM2I4el9GZjZ4RGpTSVhTbktUT205el9rTC1mbmlMbmNMSW1fVVFaaUs5czU4emtQUzhiVk41eHEtN2xyQ09QMGdiQzcwOEppUG1fdDl4aDFGQVFMbENXbkZ1bFNLdm9ULUR5UzJ6THZaeTNSU3drUTNDdHg4NHJtMnhMSGUteVgyMTNSUXdaTUUxT21sSWRtZGZVM0ZCU2RKZlVFQXpsRFREb0pfY3l1ai1T0gG-BEFVX3lxTE44SUVieWk2bzhyMjdHRVRHbTd5UUtQYWZMSVZPM1Zrb3hwazkzUUJTYUVDSUdJTG9XV19Ia0JLZVlnTkZwdThiTzktWUdkRG5OVzc0eTB4SDBzVl81SHJZOURTZUY0VEJWUHRMTGF1REcxbTBlRDlIZmVnejd5NTVNZ2tYWUktLTNDcEdiNkZlME5qUGtaWm1KQkFCR0k5aEhDV0p4b1pzcUp3akVJdFdpQlRVcGlBbzZFTDRpSUxqVXo3Y0VoU1ZqR051aWhpclVacjV3VWhUb0ZDZmZhemk4RzhIb3h6Q0RJTnlyX0M0eVMyd2R2Tkc1d0JOcHkyVDkzOWV3U1JLcUxuR2ZrcW9IS0o3NjYybmY0THkxa2lSSHBXYUFnWkFuektQR1JZX0ZveDR1VzRxMm53T2FIUTNZbzhScE9SaW1wRHZTZzYyd0lFU0l3dWtfWl9qUWVPZllwLUxIOVNIZ1h0cW5kZUQ3YVlNc2RiYktJM3pvaGVTRXkwVVB6V0Jidkp3TVJfMTdTUEFsWVlOWHdMS2dHZzZBbzBuWHVOamMyU1daTF9Ud1dfcG13VGRnMGNFa052V3NIT0VuWnUyOTNIYW5XWnU0ZllqUlFremhEdkRrdVJGaWNFUlhzSE1lSEFCeWxpbDIyNUZfMVJ2aXpGOWxPRFljMnF5bjljd1ptbE5sUW1HVHBDLTdqM0N0emc4dVJXZUszdkQ1cUVVX2VpSXlRR2haRHNXUmIyZzdrMnh3OEE?oc=5",
+   "source": "Masrawy",
+   "published": "2026-12-25T05:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "«السكة الحديد» تجري تعديلات بمواعيد تشغيل قطارات وإيقاف أخرى بالوجه القبلي",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5GVy02OXJlWkhFMmlrY1NjX0FuSnpWUHdlT3FkX3RRZzBpSFJYLU9Qc3AwXzU2dmNWQjdrbEUzS3lJMGFRVFhDMVFpVXdRTjIzODU3N3k5VUZFQm9H?oc=5",
+   "source": "الوطن",
+   "published": "2026-12-25T03:42:21Z",
+   "via": "Google News",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "بسبب عطل بالجرار.. ساعة تأخير في موعد قطارات خط «القاهرة - منوف - طنطا»",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3WS03Qm1SU1NXc0pkQ0R0Y0g4UVNkbkJhVVZqby1YblNwV2dmUENfT2VKUWhVbWJFT3Zja0p3T0VOY3FiVnowSnJ2YzQ0U2F3UjdSWk5iTWk0RE90dkx3?oc=5",
+   "source": "المصري اليوم",
+   "published": "2026-12-24T17:46:00Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "«السكة الحديد» تعلن إلغاء عدد من القطارات بالوجهين البحري والقبلي بدءا من الغد",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2U0dMMFJUSXphdVdOczNSUGxjcW5XM0d0UVAyMGZnejlvcGItRWZjakI0TlNSNWo5VHlGZXptTUljQktKbnNpUHZCZVM5MG9KenE3QzE0VXZPeWZw?oc=5",
+   "source": "الوطن",
+   "published": "2026-12-24T13:52:47Z",
+   "via": "Google News",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "بداية من الغد.. «السكة الحديد» تعلن تعديل مواعيد وإيقاف 47 قطارا بالوجهين القبلي والبحري",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YQVlHUDU2SW5lRmtKWFFaS1FURkhFb053VjBuYVQ5Z0NlckFncmRackF2WnpuaHRSaTVFcTFfcEFGNzFJYzRmZTlJQzJ2Y0ZmdV9TYnFVVzhjUHlSRkk0?oc=5",
+   "source": "المصري اليوم",
+   "published": "2026-12-24T11:37:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "السكة الحديد تعلن تعديل مواعيد قطارات بالصعيد والدلتا والقاهرة اعتبارا من الجمعة",
+   "url": "https://news.google.com/rss/articles/CBMizwRBVV95cUxNblVFWjVObzJlZXhWWWFWSDVxNWIxdk1zdFRWT2d1V2VQRmZPSGl3bVViOE9VVGM0ZjRXd1F6M3pzdG1WeV94NXVuYS1jQWoxeTd6bmd2dFZvVGtHRkZua1VZVlZUbXhXVy13VVBOWWhkSTVWMkZfMGYwdFpzRkpLbjRXSVhqZWlDdlBnRll1eUVDM0dtRktEdkd0c0RDYWJsOGZOYW85Uk42RWdKOVVXUEJRRVE4SERNX1JJWWZQZzFWX01hZGpZOFp5S1pGZUxYVXpqVzRGMllPcExOMEpYQTBTa2hFX3h2VzhJLWY5TFFFbWZleWRuNndwQnNNU0RvMlU2TzlxQ05lTzQ5Und4M1V4dXNvakdHNmVUaVd5bUZKZ1IwVW9pWlNNMC0xbXpmY2FHS2VlbDY2c29Nd05Mc0NhblhQb1FfaGttcHJ3TFdoZXd1c2dETG5oQy1ZVUJ0UFhQcTRScHlFei1kLVRxOC1hZmRiOE1mMzdNWEs2TlpaalFobUZYVml1Y3hIeDB2YUIwOFdReUlfWGEtcXdFRE53NW9OYUNubF9qQm84dEM5VUF1QW80UHN5NGZkN2h3V053VXM3M3FCckttNmRBaWdOMlc2d0dGZ3pIeC05S3BFcy16ODgzdnRUZmYwLWczUHdsRmp6OGIxa21fRzJWbDB4UEZhT2w1SENoOF8tSTN6UlBYNGc4a2ZISkRsY2tUeVk0WkRnTUozQW1qQjl2VUhfTVhNeGhTY21pTlBaRVFGM2RsTVd6WUY3Z2VkRVXSAcoEQVVfeXFMT3huQ3NuajdTRXduRkJmY21fZmN3ZVNqNVp3Z2dvOFZ0WXdrYkRfSFA1ZmJ6QkM0X24zOTRZeDRfdUh2c1NLa3l3U0hKNjlqdEkxMFFsYW1Tb3BmOEwtanNDQ1F2NEV5WmoyYWZlVFlSSTc4UVVNOWViZ2tEdFNuSXJ5QWprMXlhNFZpc2lKVVVBR3JPR1lwcXZiS2pWUDVvbEZGWlNURGhzcG5Nbmd2bHFXVEdKanJIdGpzakd6UFhpYjJBanhFY21JSmRQNTZXbjZUdjdyV0dDbVc1OExONi1KUGdGWDJyem04M1FJZWZzclBKU1hnR3pEUGViZnJwOUx1WUNkZUxFdGpYTnZiX1lfZ2JaWFJSdWZ5cm5TdTVJQ09XOFhXakZUdGtPMUxBdm8xemxVNllRUHBhTlBaWlF0M0dMUDl1OURhdmFoajJSRUIxbWVNb1plMGIzX09IWHZfLW0ycUp5WExZT1RzMnNualBWdWp6cWFRN0JvaVpYVWx6Y2otR2tFQmdOSWJHZEhwYnhVclhZcWxFNmlLeVZBRXZUX2pPQWp5QWhFazhFYTZwcEJzeDBYM0I0NlVaZ0hZS2Y2TjJ6TUFXRFNWS2NKN1BRNFFWQmo5QUVQZThXX3JTRk5DZDJjSmhTaXVEUXFicldKNExFTW9GT0g0Rmdxck5IWl80a0t5emhja3VVczVkQTdpdTQ0Tmc4NmR6X3RoaE1ONFRRWXlaSjdMUFdyME5zNi1YdV8zMDBIQ21PVldWM0Rac0ZhUQ?oc=5",
+   "source": "اليوم السابع",
+   "published": "2026-12-23T13:53:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "السكة الحديد: تعديل مواعيد عدد من القطارات وإيقاف أخرى بالوجه القبلي",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU3JobU95clBwZVpZTzE0TXNCa0FxMERibnB5STB5ZFdsSHVJN3lJTUlHNnRnWE1mR1QzZ0Uza2RVWmM4eF9TQ1RDencxaTh0NFZ0YU5YcjRkdnFsY2x3ZDlmNjFOLTBlNHRSNWtqVDVvWVUtZzhqUmVhS3dvbGpmNjV4UkhzQWU2WktSVnNWTm50blJ2a1ZxUUVDOEt4b1BtM3RPUlVoNA?oc=5",
+   "source": "بوابة الشروق",
+   "published": "2026-12-23T11:18:33Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "السكة الحديد تعلن تعديل مواعيد تشغيل وإيقاف قطارات بالوجه القبلي اعتبارًا من الجمعة",
+   "url": "https://news.google.com/rss/articles/CBMinwRBVV95cUxNOUdmMGhiMGdyNUxzeU5QMzk3UF8zTUtfV2dLVmlKWldpdzQ3RWhwVUxiX1diLU4xckZxY0xLYVNnT3FLX2w1RDdaYTQ1SlBHUE9lazV3SUQtZTY0b184SERBYXlXcVMybThfWjhBOF9Fejk0RC1RSlF2VGt6Y3JCb0Fka2tpdnJkSDMtNVpJN2RFTDYxSDlwdWw2VW5MNTAyNTM5Z3JsSld0dExFbUVQYklzSE5KZGZ3N3U2eFFHQmswUXZlV1ZCRXhOWDlFbzhwRkpMWkFVSUZpTlA2Y3hpM3NGbkV0WGN5SDZlWkxWY040czZXUXlsNE1wZHlTSjY1WUhXS1NmclFicG1XZFg1UTVIa3FDVUxkc3NYOHA1SC1WZjFmZC1OOV9yaUduU0RENFp0eDBpbGFlbWhqOTR6aTZFNlB2VWFjQ2tBY0g3c2c3Uk9vSUZ3Sl82c0RYM3hPc2FpcTU4UW1zS1Zybm0zVDd2WEN1aXM5XzF6Y0pFdy1ndlcyV2JvOEJIR1BSMnRWZWlmOHUxX08waTBFTHpDWFVQUGpXQ3FTMlVNVzNTRGswS2R3WHRISDdJVmptYjNJeUk1cnJneTMteC1WZDItTGpPUERkQWFJV2QxeVR2eGZsNUs5Wjlla09kN3FFOWJlejk1WFF4bHk2TV9UXzVjV0VHX2FyS2oxbVdSUGtyMjkxOHdad180dGF0SWVMRVXSAZoEQVVfeXFMUFAzMEZzUWRWYVVNZGVkcnVTYm5Kd05laVBBSmZwMENYM2NObDEwaTZla08wMFlBNHNMQ1lpZUJKb1Q4WDVVV1B2NkJIb0ZXdDRZSHJyai1sT00zclNkYzBOSE02MFJDWGpBM1NxNWdPZm5rSVJOc3c2WlViN19kcEtIQmZPcEh4blR6a19OOGhUQXpRR1lvVm5mQlJ3RkljX1RHYldrRHVSaWFycU0weHRNZ2h0MW9nRE42MzlWZzFfNEpINzJBdkpUbGpodHlSakQ2Q1V4LUt5NE9VaXZHS054eWR2bUw5RnJVNUdUdjNNdG43M1pTeG9QcmFhVm1HUHB6elBKZzJQY2ZabkgxaDhwQXc4ZXFWSTRUY01STFozN1J5N0gtekVGX0YyMlo4RzN5YTMxcldPUm1kWjh5d1NEWk1oREVSblRrbVctZzk3MUNpX2ZSNlRaODRURDZKRTBKM19Ka3NCYzE1M1pFWG1fSGhTaFZVdlFLNmtJenhUUXBCWFNyTjE2eUMxbS13dzBfS0hERHdsc0NOb2U1Sy05T09vTFJUOHJMbnBQWnlHVG0tVGd1Yk1oUjJEYWxJSUphTVI1VEFERWFONVcyV2h0bXNQOUxrZC13UHVUY2doeU9Ec0lnTzN4cDNXdnc2azhFUXM2VEdid0NFZUNnaEhCUk84X0tTRFJLQ2lPcTBkWUdPOWlXT2Q2UQ?oc=5",
+   "source": "اليوم السابع",
+   "published": "2026-12-23T11:06:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "السكة الحديد تكشف تفاصيل إيقاف عدد من القطارات وتعديل مواعيد أخرى| تفاصيل",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FaUZVV2hUSnM5NHpidkpCTWRGTE0zTjYtRnBIdDVXZHV5cjRMV0ZzcXNkOE9IdjBOVjBhc3hwWGpDd2wzdWpsaTlYOFBpYzN1VFhpZFV3?oc=5",
+   "source": "بوابة الأهرام",
+   "published": "2026-12-22T11:11:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "تغييرات جديدة في مواعيد القطارات بدءًا من 25 ديسمبر.. السكة الحديد توقف تشغيل 18 قطارًا وتعدل مواعيد أخرى",
+   "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxPSWtOVzBpWHpaTl8wSllNMnJrUFF5QXI5UjBUYXM5SFdlM2diWUQtT1BuaFRZYm4zTGt6cGI1QlF6Zy00NlZLRFFQSnd5WDRjdUlqNEJOZzBleVVRaS1Wa0FzV1NnZ0IxUGZlN19QRlJ6VWJUSVo5MERKOTU0aXNNV0oySmlQWkxQcU45VFFWTHVtdFF2cEJDNUxGTGEwYmlabTFObGlnLVp0ckNHVEhoRkJnTHBJQkx2QURWZHNPRThEaFJPYV9ROWFQSnRVYUtPRjNKYzE1SHdlWUFUMkhkLVl5bE5qODRIWk9wYk1VaVNodWhDdXcxVzZwRFhTRXpzdm5TdElKRmVFTGlDRlVmZEN3THU1WFlFTUZmSmJydmlyUG1oQS1GeE1qQzdzdnltVnNWX3VFekM3ZWlDUVZ6T1YwNVhyNnZOcXlEd0w0SDM2MlIxbHdfYVRCT0tkcnN4V2M0Y3dXaDFJakRfQXNSNUFJUl91TkRuVUVPaExCR2M2aGV2elgtQk9PTzh5WEgxWkFWYTFheEZhMHhnZldTSERIem5pRGhEb3hTTEtmLXpGZVdEUHRxQ2E5OVFxc005LVBvZjJaWDdraGw4U0xIOTQ4T0Y?oc=5",
+   "source": "صوت الأمة",
+   "published": "2026-12-22T10:54:00Z",
+   "via": "Google News",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "السكة الحديد تعلن تعديل مواعيد وإيقاف تشغيل بعض القطارات من 25 ديسمبر",
+   "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxQamJoMkQ3OTFxdGtjOHgwb3pwTWRYaHFZRzVpdGtnM2lld1Z5N0J5bEpGU2g4b3BPWjNDSDhpQ3RvZkNSZEhPOHphdmZwVndBd05rREhyTEFhN0hqZUpUM1FYVUF2T1FNN0xBZjJ1RjB1N1RHcWdGM2h0THNlOFNSSlZkQ3NPX0ZLS1kyRFdkQXIxLUM0ZHdOY2o4bFk4T0dfY2Ffb3dfeDRwMDVVMk5uX2lEWHRSekR6WDhYWTlpWUNXeU1DRENUejNORmZTU1lwZTBiVXRlUmZSemotdV9iU2tUX21oeUVQajN6bjhQTzdnQmZndlF0S3B6R0lxSEEzaGhDUl9PV21URi1yelV2ak1sc3JFdzlfc2xQWEtLS2RheUhySm92VVNZOXAyX19KbDI4dlA5dGd2RzZ2MVMxUm1NTnc1LU80SGk0S3VVWmVjdERNZFlkZjdPaG5NNEdDcDBRd3NkY25QbFN4V1pJbzZXX0pXVHBvNm5yX0FpVThndmEwUTMtNGN3MHh0aXRoVTBSbjVHZ1JZbjhkZ2VGdERSRHp5aTJZTlhQZVZjaGJIaG1zZmFjNTh6LUZOdTJDaHBHb3JWcjRmTlB0S1hpZk5ScURuOFU4Rkd5aVF0RTdlaVZoZGVWclN2T0NTMFpNS1hEX24ta9IB8gNBVV95cUxPQnhDSmtIVU5VT1Nqa1RfVmdmNTRUS084ckUtMnZwcjVLNGdabUx2ZE9MS1dZRkp1c3N6UlZsdGltSnNGU3E4RGVOQmNUVy1rSmljdHFLNEE0cWNvZ3V3QnNkY0ZTMmwzMG1NWG9QazZRcHhWc3NZd0ZuaVFmeEQyejR0VzRJYWhpenVjalR0NFh0eXRkTFJGd3hnTzVRQW9pRXhvQkllVWdQZTJHNFE5ZmRwZXpzckJnZWplc3hFMTE3Y0s4YUdLSUM1UlNRWEpnZExtVENDOWtsSzZxNGx1VUZCVF82X2xxU19PazdKN2M1cGtGeXZiVDlxemVaUDJiZ3BvanZFZmEwZ1daa1VTZVI2ZktISFUxaGtzeWFvdTVqRmVLNnowV25WblJRdmpjeTBwNjZrc196X0VtYnI0eDY2X0NaeUhzYm9QMWFiSzJOTnJtUEdWUHVmQVNuM3liVnZXN1FvbmNQeElpV01GbWxlTUhhckdSZzdyTmtnWl9VZmNvLTFlYXlDdHpud3hqNjJKeGRJZnRwb0lCOVh6bE9EV2F2bW1vd25DMUg5bTg5ZVpiZlNxcHRKOV8tYTBrWlJ0Y3R3cjJpX3lQZzRrbHhiQ1dwRzc1OURPNzJHSmN5aUd0VEFDMi1DTjNuR3Z0THc?oc=5",
+   "source": "اليوم السابع",
+   "published": "2026-12-22T10:38:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "بعد إتاحة حجز تذاكر السفر لذوي الهمم إلكترونيا.. تحذير من هيئة السكة الحديد للمخالفين",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCck9BckFCN3dyazRuVUZqdHc1NGUxbU5QZHJvejk4cTM3eFFtekVMdzg4NkY1SjF6bGFzQW43MWsxQ3lSVUVtVWpaU3p4djg5aVlDcE1na2g1cnRs?oc=5",
+   "source": "الوطن",
+   "published": "2026-12-22T06:52:28Z",
+   "via": "Google News",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "السكة الحديد تعلن تعديل مواعيد وإيقاف تشغيل عدد من القطارات اعتبارًا من 25 ديسمبر.. تفاصيل",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrNkZNc1gtQk9BUjBBd2w3VC0ydnl1ZDhzV2VNNFRJbkl4OUh3eGVtV2pYdTlnbC1tSXpLOHQ2bnFHTzNrVm95N1NzcEY0dFZrTmFjMzdB?oc=5",
+   "source": "بوابة الأهرام",
+   "published": "2026-12-21T16:56:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "السكة الحديد: اجراء تعديلات في جداول تشغيل بعض خطوط وسط الدلتا اعتباراً من الجمعة 25 ديسمبر 2026",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5iaFkyTW1uRnItdlRrMkhiWUhVQjVYQ2F6Njl1emN1T1g5ZGV5TGJGdFZYc2J4aWgtNGtwZjFYNFJ2YjY5YVNtSk16bzVHTjROd1E?oc=5",
+   "source": "بوابة دار الهلال",
+   "published": "2026-12-21T16:55:08Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "السكة الحديد: تعديلات في جداول تشغيل بعض خطوط وسط الدلتا اعتبارا من الجمعة المقبلة",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRXp1TlNNc0Z4WGRvZ2lRd3FjMk9iVHVGNUZiZUlqbU5Jem4yVmN2Y1ppaERIOUZGazZrSkpzN0hOTlFRZkhkSUNVc3h0MWtKVlFSQUtHOTRNb09aNFdIMWZjSDJTc0lnRzUtNEhyTkp5cnlnendRWlhFaW9MWHpJRHBrSS1xeUVRVGpmNFN5czZUellDNm4wMFFRU2Zadk1HVy1OcEJsMA?oc=5",
+   "source": "بوابة الشروق",
+   "published": "2026-12-21T16:52:20Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "\"السكة الحديد\": إجراء تعديل في تشغيل بعض خطوط وسط الدلتا من يوم الجمعة المقبل",
+   "url": "https://news.google.com/rss/articles/CBMi1gRBVV95cUxNUXE5NmVGWnE3cjk0Unh1aUFkSnJnaDM4V0VNUV8yc1I5cjU1V1ZPdVlaRV9lOTNPbW5hb19Pc0ZZc3ZqeENTemZSSkhHczQ5WVoxRTF2Mml6ekhkVk1pTkJlQXVoMVFnbXo2SVhudGUwTkhTcVJFcnJoTlJ1LXRwSDFjazE4bnJCTEp0d0R0YTgyUFF6TWM2bXBZOXlVbFk3dG44MmNMQU1TSlBKT202Q0hkeWhqSm1RUFVHTFVRbVNLNGw4SDNnZ2pLaV9HVlJNR3dVZVJic1RPRnh1U2ZLZmNnalBDOWhkc0FCNEtwT01jMG1GQUhFajFPZUhhWW9nd2R1VVpsdW1hbnJ2NFhnMDJWdU51MmRIMUVyaTczM05HaXVnYjExOHE1c0VabG4zaWgtbEw2d3lLZkFoYk1FVzdBbGlWOFRHX2R6X19TMzdFd3liVU9EU0RQd050TkhIYjBFUXFjdEk4T3ZTSWZ1WF85OWNVYnZubm1WckJER21NbmNzQjdNUXk2UUtoVU9qdDRkbDNrSHd5OUpUUTZIblZFX1FrWlNia29PV3dVRldLRkFmVEw4aHlQc3hYY2M3UDI5NUFJMGNiNzNFR2l2VzhGcW1MV2tneXBCOXVuOS1HOG5OdXRkWnNobTllb1lVY0RSU2Iway1pODNvWUpCZ294SThMb1Q3V1JjVUNhUjZ0WmRGWEV5YzFrZl9vUFJXYmdER0lERW13dzExSFM4LUdvMlNWR2JJTEc3cl9jbjFuNTdHWDB3MkFDTkJGX2Zaa2FXWEhB?oc=5",
+   "source": "الهيئة الوطنية للإعلام",
+   "published": "2026-12-21T16:39:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "بداية من 25 ديسمبر.. السكة الحديد تجري تعديلات في جداول تشغيل بعض خطوط وسط الدلتا",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xT3lJTFRqSmhJNjBzb3dzeW5tbDRHVnNJSGdDNlpBa0MyalVpYzZ3aWJyaGx5d0dZQnBOWmI5SFEzdEg4bDRfeGVEck9OWlBFRWs2enYwRG5EVGcycTR3?oc=5",
+   "source": "المصري اليوم",
+   "published": "2026-12-21T16:30:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "السكة الحديد: تعديل مواعيد وإيقاف تشغيل بعض القطارات على عدد من الخطوط بمنطقة وسط الدلتا",
+   "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNQTc5TmVZbHFxSXFpcV9jN2dHV3ViNTRUWTVJSmpQR0RZWWZlS2xoS1pZZFhsTGY0OTY5NGYwNjJCUnJGV1VfdlM4SW5KcTNUYk1MRXppMG41TjZDd1RsX0dkTkhzcV9EeGxhZy04UFdhQ29TUERVMU93VjlpWHpLR1RaaXUtZUp1bXJYYnkxSEI0VDliXzg4Rzkzd3Z2d2d6aFctUVNyZzJmaUdJemU1SGZJRWlKeTVidFF1VWsxLV9QeWZpWWl5b3VZV0RDSTlZTXhrSFFDVFBQbWJCdGEwaGJ1NnYxb3VKbjZFZjhUT3pQMDJZVEU1cWt1Q01QWU43VnBGLUVkN3lWRmgtOC1PQjR1WW1hNjNkNnRzVUMzNzQ4SXc0MHBTWnNQd0hlSy0teXBMTVhObnozOWpBUmFtSW5XcS1tRXdlR0FxVTVubnZ2MEtYUEdjZElWclBlajFoOVVUSUJqcFUyTkVocUE?oc=5",
+   "source": "جريدة المال",
+   "published": "2026-12-21T15:59:40Z",
+   "via": "Google News",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "السكة الحديد تكشف حقيقة الجدل حول العربات الروسية: لا عيوب هندسية والتطوير مستمر",
+   "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxOakdzb2pYbXZRVUtFRnhlZm1LeFQ3NS0zRmNNUTNnN2doMDhLU3ByZ2Z1NVdzOUgwaFFJaTYxTXRhMExFODlYX3RSb1lLOTBUcGdjc3BUaVhkeGpXS2JPVU9KN1NfQ0R1clE1c2V4SzU5Xzl1VUYwMjNGNjBiZTVHdS10M1k2Nm40bWFjWHNaMnNjVlFPVURYTnBiMEZXTUlWRERGanMzSF9abzVSdDlSRGw1VXNqODV3MkthYkZxSzgwV0FyX3BtS29tWDBrWlEzdXl5OGNfWFR3dm9BNDFXQVNYaUVnMml4Z3FFOEsyd1N6UENITk5kNXBFdmlxNGJ0bWhyQzhGc1hxVmFoeGxRNzB3VXd2MHpFN1QxQzJIR0Rjc25wOERONEVZZ09tUE5td1Zoc0xVZUtNNDY3MnRuc3Y4UGpobWFxZFhhc2pfa0FaX0FNd0NwSFUtNXFnXzJRQW42ZHdUX1l3QnpDaDI5STdZaGNMZkEzbDZkR19icXdHejFwbDhibGZwYjVDTVFrZWZ5ZmtrTml6U0JySkRKc1NFMHV0OUEwekU2LWNYamxaUUstWHBtQ3dOM3Rud25xV3lXSVR1VFRjWGJyNjl1blFHakh0d1JFOUI2VjFxSWdZMGdHamEw0gHiA0FVX3lxTFBUVW5qdHZxVEJQSlFnelhRWF9zazd5aVY3YldEZDJnbU9xNlpxOFR4c0pKVmVZSkJnZXBQMGdVaXhnck5XQldIVVE1VHpXZmNGQ0lxdGhWNmxmTGJ6Wno1R01qWVVZSklsRXFPblB4d0Z3NndTTktaRUhHV2hILXdPZTllaGZRQ2VwRnppcnJUU2djODg1aW5MWEdySUFuOFZ6WTlVOVZGVWZ6cTY0b1VKSEZ5eGpOYmFGZ3ZubjlGVFVEaUUyRkRQTmdCbzN5NXNPQjdMQnNTbHBkc253TWkyX3dFNjhwMXNkeUdFX2dGY1hqVks3TWZZeWlXVWhkU3VYSGhDUGRyZHpCaC1SdmJ2ekhqZnNiUFE0Q0QzbVY1M19CYWRWcWgtMXRMaDVNaVljZV9YY01vWUF0UHR3cmoyenNUUnFsN0xCUzhBMTFuWHNNQTBZVy1xTXF2emFqZDYtdXdUTXBheFFmYVJmcDdNRUlPc0FyMThGVVc3cE5SVldTUFQzV3R0SWtHa2RfZkIxTzFlSVJUcks0WEs1eUxiRXZOQ29rSWVUUEFyMkxHalU4WUdrbHdpajZlUnNrZW1yVFJ0SGd3N3NHbjVGNng1QjZ0TEdhYkNxaXNfTGlJdkNn?oc=5",
+   "source": "اليوم السابع",
+   "published": "2026-12-21T09:05:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "السكة الحديد تعدل مواعيد بعض الخطوط وإيقاف تشغيل قطارات أخرى اعتبارا من الجمعة",
+   "url": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxPTG1JYnNEQ2ludHMwQUhMbnFyQnl1ZEN3TlJfRXp5d3BLdENsNzVXN1ZKQXJpNG05S2VYVFdoQkJNOWFZbzZROGtJRVYyd1pnanIzMHdGQk1wYVhGa0V5andNcnNVZTBza2lkcVg5bGZPQ24tOEVWWHIzZHJEczY0MXExSGFpTHMzY1NheGxkQjNVVzE2dThlZWdpaW1oeUQyeXY2UHBsZF9NaDYtRlNDanVvbmRpNVJBWkx2YTFkSGtmRzVpUDRWVVlrV0x3N1p2c29mdFUzZklnUmltbUtKRHVwaWhwUmV2UXctejJPZmgyZTFUVXBoeENWcm5qazk2QmtGNlU3MmVhTWxYN0JTWGQ3cmE0RHlTMnRRbkNua09Qa3JqZFpKejd2VjlJRkMtNEE2UXF1al9ybnhfQ003VGprUFpENll1NW4ta1UtWXNTT1d3cmJ5T21wWjNyVDVaall1SVhVTHAxdlZtVVpGMHIzY3FPV3UwYmEtcEZETGQ0YjhHc1ZWaG9HSjA4aURNa05oa0NsdmlPbVd1RjlSY1hSSmtZMmhpaG1SNElsQWNDakVVamJkN1EwR0lrUEFVbkkxLXJITmk3WHU3WEY2Ylh3ZTJWN25YVUFrdEJDMlFuQ051SFEwbk9RS0lXdE81aUxYOUN6NHh2U3hMWmtB0gH6A0FVX3lxTE0ybmFWTkp1MldYZFAtWmktZVNnSktHM1dKcGhybEJIaURmQUpIcWF2SDRxalVVSG1MR3VuMjVLOUc0LTJUZnUwMkNvQUJfY1FEM3hoVmhiN3VrcnF0TlhaR1pFYU1CVllNR0JuQ0tHSU5CR3BxMUlpVi05elpXVXRiQmNQbkxIRUlJTmgzWXVNdkNkXzR6bkVXUEl6ZnlVNHFvVjdwdDdmcUZDRHlkU3VyQXdWckdyX3ViaFNURkdRak9pUkQtdXhjUFJHTkd0UHNKS3hIZUF6TVZVRTVMSmRtX2xmUDBkdGNTeFVwZ2pmOC1hV0w2R1kxYzBLMkRQcXgxMGdxdXI3U2RGNk1XUmVQVjgzUTY2SFB5SzRhcVZ6Zl9UeHFRb1RJcnZxZFhIbTJXR1ZPSFJqQ2hWWjQ0aFhJNm9xNzhOd3F4MWJ0V0VDSHluNGp3cFZqVFlZUGRkWGsydmQxYldXZDBxckVLbWlVTUJ5QTJOS2JJMm8wS1M4NFpoX3JfOUhIaFg2M0ZrVG9oMFJScENYLVJnakt0dkJIcGpaMXlQTDZMV2ZQdDlUZU1YdXdBQkpXcDhZeE9RUUFWZzZiTG5wOXRDaWcyRU8zMGhiaW9ZcEFvM0RmZXBBbWl0TEJHMGpoMENfT0pSUkJESXlsM2ZGeHNR?oc=5",
+   "source": "اليوم السابع",
+   "published": "2026-12-21T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "وزير النقل يتفقد محطة مصر للسكة الحديد ويتابع تنفيذ الخطة العاجلة للصيانة",
+   "url": "https://news.google.com/rss/articles/CBMi2wRBVV95cUxNM0NtLXNaMEtWb21GVnk0WVR3dkRJeUVvZ3M3clIzMGdEcTQ5NzFRT0dQX3E4OFRZaXpsWFJfNW5ZaHBManZ5TG1tbGp4QUktVHBfcnhIMzhWaXFVWTV2TmV2UGJGOFB2clZPYVNXaWRaZ01yWE53b0EzMTFuaU5DOWZsb1lSU1FZTzlpdUY1Z1JFQjc4OWxpeExtY1ZYbm1scV94ZkFHX0w3M2FmX2dCdVkzNGRiQTdXeHoxQUFsVzQydmtmY09zdGdfNTNUX05PbUNhU2ZadFBSemZGVU5McTh6d2V0TExGeXY3eU1KTmJWVE9LbXZ5NlFwc0duVVR4bkpPdFhEbDhjMWZmS3dkSnFOcEc1ZndIMlgtQm53bmsyVF96YnZaM25XNmFDQjh2MjZiRHNkX3NTYllrRTNORTZJSm5JQU1uMkM1dWktSDVtaXl5Y2RGcDdvY3N3czRQbV93Mld2S3JYald3TW9QZzF5d0poQ01fSkMxUG56SVBnaHJzVVJFMU85UnJuMDhpb1BzNzRuYWFXRVBvc3o5T2VxTkg1WHR3WU5YdlE2UWlRVXJJZWNUNkhveTdLaGZIUjdWaU1jMW5NbWtXdkMtMHREQllVZGkwbkxpcjRscm5ZckdtRFZTTmNQX0tEOEZfLW53SjZVS01VbTZlNk9fei1pNUs2R05oWm1ldFFjOGJ2UzNQR21PLUpSZmlMdXZySzZzQTgtVU11TDdicEVVMjJyYWdPVDZfUkVoeHhkbEt2WDhpZGw3MERDdHFJOTIzd1FPYURZTGJacXM?oc=5",
+   "source": "الهيئة الوطنية للإعلام",
+   "published": "2026-12-20T09:18:00Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "سكك حديد مصر أمام معادلة صعبة.. ثبات أسعار التذاكر في مواجهة قفزة تكلفة التمويل",
+   "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOUTVhdEtTMHpaMl9aNmJMay1rczM2ZDgtajZoOVBPenVqclNwd3pQYTFGdElMNTJHVVNoOWlyazlhVGxPRWNVOWloVXNWcUJLcEQ3dWtDVE4xVGo2TWgtV1g0cFNFTGx6YW9Za0VXc1V3SXdEdFh5dFJNLXRmYTYtdkxZbmRnTWpfMGhON1I1SnlOTVFRQnI3WEd4VzlNMDR1Z0h1ekRPWFVSbWMtWlpySWxlZDZCMmNkZnItRk9qVUlYSXd4d3JQSzRzRm9aOC1FYkdZeDlBMnE0SGdLS2FZS3RlS0ZSRVVJRWpCWGZOZUhlaloxVWs4bFVXTjUtY25xWEU2MG1Pa1VhRnl2RHNWVU1CZkc4WjFxaDNiek41SngwTzlNZU55UlFheUkzUQ?oc=5",
+   "source": "جريدة المال",
+   "published": "2026-12-20T08:18:06Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "توجيهات جديدة من وزير النقل لقيادات السكة الحديد.. ماذا حدث في جولة محطة مصر؟",
+   "url": "https://news.google.com/rss/articles/CBMi8ARBVV95cUxQZ0JudTFCYndCMXhzMGlIN2QtS0swV0VQSlpER2RTYTYzWlVBQkQ5QUVGVkZDbkJyVS1haEhBckxidzNBS3pjNVhsTWJRVU5jc24zVHBucVhPWU9LeTFLMVdLU1FKM0xlLUQtRTI3b0I2NXZVLW9RQV9BZUZTT256QVZkd3VybG5kRXhiZmlZMllyc1NGb1B6UDFydDYtakZYeG1fVjBLNzJ2QnhLTjBZRmN3UDVvb3dJMDhZaEwyWjJ6LTUwZEd1N2p6Ti00TFpFbm1ibml0UkY1TTdtZ1lDdW1pXzJ0N1Rqa2FyUGo1alpuYm5XaDVtYzNKVG0tOTJMempoLU93Mmw0YkE2dXVGZUkxWjVWUzBQc0l5R29fY0VidFhIb1B0MmRDY1pzNkUtdTVYelFDdUVFS0NTQUtUUDZtTWM5QmhFMEltOG56NzEyQzZxeDZhYkg3S21FcEZGNU15T2hlSXo2S3F0a3dkaTQ4SDRtQ1JCakNfekVPSkdqa0lCSVBGME5lUVpNRlpabXd6WkZNaHJSM1hvM1dUX1JIdGxIelJESEJ0SkdJd3VJZEdoS1lPb3hhRnp2dXZ4UHVZc01idUV5R2dNVmVndzFFTVpsVlpwU0UyZE9qcjdobUxhWGJzWE40Rkw2VWZXRUJpZUJoMWpMRW4zcU5ra01JX2FyZklqN3J0Z3NzX2h3YTAtOFk4X2dmRGhZMnJMUHp1Z3NBbXNNS2FvZXRSWUowREJNTzJoTllxRl9ZcmVlQzJFRXFhbVJ3ZERnRUJ3MVFmNnEyel9Ib1pob0lKVUhtZDg4b0VNWGFsSlRBOUrSAfYEQVVfeXFMTVVYTVRJSW14d2N2b0JWRzdvbzkySWVKZkk5eGRpRWVrdy1qejJmaFl2RVVqZ1VveUk1RVVOZHd6Z1E5RG5Ycm8yQnZsRDJwdWo5STNmWDlQeTJyeVVpOTgyTUg4dENxQmU1TS1QTXNrNllFN3E0MDl2dG9sVWVQejJMYUlrY3BCZnRlSmJ5S01zaXg1czVjTDlFOGNNT2xBd1prM2c5WGZqbUJUM0NrRmhIcVdLSFFvYjRwX1E0cTZlUEJCbHdDMlhiTFpKSHd3ekpUSEZEV00xWjVrNzgxaHRnNXdyNGZSb3BKWm1kb19OcE9VczF2b0dUek0yY0xmZ3VVaXlHeEpBVkRxTHBoY1FaZXVoQXAwOXVpMXkzRk54VVd5WFZnMkRWUHBObk5MMWVoTGxZXzN6YTctbUlLT0UzXzBlaG5zYmhldms3YmFudFRwX0k1X2NjcjdGQnhVN3I2QnFlLVFnc1NESHZFd21QNWtGRXdDQkRLQmtFdHVjS2RuVzh5cnRXcjdNZS1qNGxVeDhvRmEtcXVnT3FhY01PYlhnTkJlS1ZOVTBITkJaUE5BYlVJeUpfQVM0ZzRKQjZFdFJuX1J1a1FncnpxcWx1OUpzVmFjTk5TcjA2WDdzNWZSYWtKVV8tU1drckFLVnFEMkI5RzlVdDlxYzNrZHNueTZuTTZUeXQ3UDItOUJ0c01QSnFmd01ycWx5QVVPOHd4bkRWN2hxVFhyUlc1NWlzRkkzcUdFekt4REYyUXhXaHZZQ2tDRjNDanhoeHI0MWNHc3NMYjl1T01KZi16N3N6c1RrT3lfamx1a0Y1TkJhWWdaWmxn?oc=5",
+   "source": "Masrawy",
+   "published": "2026-12-20T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "\"السكة الحديد\" تعلن مواعيد رحلات قطار \"تالجو\" على خطوطها اليوم",
+   "url": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxPNVloTm01ZXpGUS1Ra3NycEI2RWxjaFJtLTdVYjVrSmduX2FQeGF4bHpmNXpFOUtEQWhzc3puNGx5T01OY2MzSm4xLWQ5WTMtNmMzZTE1TEtmNWdla2tRS19UZWNTTUNZRkd1bFp4aWRBdmZLZW5XSHVnQlo4MEZsN1FhX1dwMGpwWFZ0V2k2eGszRlp4LThIcGlQMzJYem05SzRpaVNlMXltYnJvME1Zdkh6cDF4WXlzbEtTSmZMSHBTLThpN2tXTGp0cHRyd2xmc0RvSEg1RzhqcXptZGNneWgyOWtvMzFkcDJyZWpMTGt0U1JIZnFjVVR0RkNURFhoakdWU1NfMWlmM2NjLW5mZG80bVcyM1plRlhiOHVlZV9SX2JwRUhVc01oczNwc2lVWmZ3ZlBjcUppTHJ3aDh2bkdKT1ozYkFydUZ5aU5jVXVvRXV1bmhZZkVWTjBqa0xtN3Rya3U4Nk8wSHZzazdxTjgxSVZsalREZDJkX3pMT1ZTNXozTE50Tll0Q1hOblFpQ0xjRFF6YVBlYTBKQjR6ekU1VGc4UHpvWnBjdDY0Y3pWTExZNmUxLTFqY2NCWGhyUURsSDlwQzVwbEZkbHk3dTk4OHhvVFNHREhnMzYzS2c4MURkZUhTMTh3ZERiZ25o?oc=5",
+   "source": "الهيئة الوطنية للإعلام",
+   "published": "2026-12-19T06:48:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "خط جديد يربط العاشر من رمضان بشبكة السكة الحديد.. 9 معلومات تعرف عليها",
+   "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxPZXp3S2hTNVdURXlmcWE3bzk1TGZyZk14RlJMdjN5TWpiTUg5Z2ZNajEwaGlBbmpfRU1xNGszNUVfeUZfbEFPZjlrdFJTaU01V3lnOW04bXFtZDYzY1VOUUFJZkowai1YSUVqenlYWWxCOG16dHZKT29YNlZueW9wWHEtcjB0bjNtdWo5S2NIUnA3Q04wQnlTX0ZpdTVWdzM3RGhtYVlla1paRnJwTGF2TkxLOGt5MFNFSmNjRk9ULWdNUUplQTBJWDB1WjM5M0t3VEpiRlpJZlQ4OWFEUmFIRFhQQkk0UEpVRmlvT0xTZ2p5b3A1SlRTa19YVWVMcTM0Wm8wbU4yNi1PV1pYRVhtNERMV1JUOGVzMEFIYl9uNjhETkR6QmVQcDEyRHNkdW5XWXUtVzNNX2o5OTJIdzBwb01SVkhGTlRja1VYTnZ3R2hrMjk5cTk2LWpSV3hyUExyalhtQlg1ajRoQTlMUW9TeQ?oc=5",
+   "source": "بوابة أخبار اليوم الإلكترونية",
+   "published": "2026-12-18T18:26:06Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "محافظ أسيوط يبحث إنشاء نفق للسكة الحديد بقرية أولاد إلياس",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0taGh2SVlSX2U1MERzMFl3UWRLcC1xaEpTZUJXM1VSR2JmblRSQmtadVZkN3dRUUtwUDgzSFUyRy1IMk1VS0MyWmt4V3RpTEFPQ3c?oc=5",
+   "source": "بوابة دار المعارف",
+   "published": "2026-12-18T08:50:16Z",
+   "via": "Google News",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "السكة الحديد: حرق القمامة بجوار القضبان يهدد سلامة المواطنين والقطارات",
+   "url": "https://news.google.com/rss/articles/CBMi4gRBVV95cUxQVnNwTGdQMHpSd2RsR2ZLdWduWGtDNl9mZTR5M01ZeEt6TDZnS2hoX3k4WTluRWJBazY3c3hSMkFQZlktRGZURDZOUThYblFwS2ExNlRiRTN3N29YV1gyUUpPN3BwUFVWenc3ZTNYOERMUEdsN0dVcGtaTjNvd0FiRmxLMkN2YnZueVNUb1JqYUs5RzNQN3hXSXNTWWgxY0lWdlBKOTlvY19ta01NZDViWWh4dE14YjB6dGRGcEhlVkxVTnlqaVVJbTg4RGNtNXJYNnhvNm9YeVlncEhFQjFOcTJTTmp5WVd2MTJERTFTOEZfU2Y4Q200OFVSZ2xMLVptYk5jMVNtVkl0TWtLT2I1LUdNRGZRN2hTNG91OUxrOTd6UFEzSTJMcExFbjZuVnFfeUx6Tk51YmF0NTBYSllFQ1ZSWjJRVXUwYjVtcXN1eGdmdFhuUXlSWE51eHJ6M1ZfekFiZlkydEtyX1FjQnAyLWJzVERZSnh1OWJBN0ZYTlZVajQ3U3ZPMl9IM1BzMnROY3F4TUt5eDZDWUlWSkZyZ0J1UEtCZUNuVjg2ZXlhMzZrVmlwa3VoV1o1VjNWTDZCY09mcTBVc09xMW9oczg2dC03SHBBM2ZjaHE4bjNhcEdCOXhZMmE4LVZtdzFXeUdxM1pDVFpXTkVRZXlGVVJJc2xGeUxBeG5WQVRuazhCaGN4T0pMNDB5NTBBVnRjOWVSN3Q4ZnJBX0JtOFVuaWFsRkNHQWtFQXFMZFF0SVVrNnRwNGZkd1hxNU5INUgwSkxIcFdsX2JCSVBhXzU2WmZWWVhn0gHnBEFVX3lxTE1Mc3VDOHhzUS1QYWFzVExoMTdLaC1OZjBKRVQxTEU5dVE3dG1EZWlBQ2Y4RHhBTUNsNlYteUo1TXhPaUNXZjYwZkM4YUpIclc4VC1US19kei1DV2ZDRnJ6aEdZblgyOXVhWllseHltRlY0Wjh3bk5hcUVsZ1dlYnYyVjBtMHZuZkhFWWNQYXBwRUN0eV9MN2JKTGVoMFhUcm9GT3VXSlJGNzhTU2hYbDF5TUJ0aTlFLW5Mb1k0emJObEgyQjJPWE9xc1NJQjR0V1N6SDZNMm9LaEQ2aWp1U241Yno3bUI0UVI2ZmtKRF9PSEhIdWc1RkZteVlZMUVDTFV0aS1SY182Y3Y0WTVnX1p0NWd2c2dVMzc3VlNLZk14aVdORE1UeE9FNFhEWkg4ZjQtZk1Mc29aUnRpa0tlSWRWR1c1T2JxVjZQWVRWMmJwVTI2MzlacHNrUmNZZlhUNDc1ZWtSSUJWekRRejVGWkt5SmtKMHBJQVVpa2xDNFB2S0o0dnZheVBiXzhKRk1uUDZTeUpld2QxTlBFVEh0S2JvazMwdU5GQ19JVEdTSlIxaTNUcHgwQWRiaUV6X2dqWWhMRGNkOEZYU3BxUlZpYzl3M1oxVU1HcGJaWGxJcU1TMDNXRVAyZjFzNndyUGRYNDFqN21IR0lmbERRMEFmeWI5VTdCRTM5LWphYk5HdUNNVHVlWHNOeFNzYWRwQ3lSbXduZWRVYjBxdFFEcFV6NlVxMWwyLUNJYTh5VDV4X0pmd1ZKaVpWQl9ESHd0YmxsYnA3Zk1oblp6QkhZeWJpRXB5UFZfMG1PRQ?oc=5",
+   "source": "Masrawy",
+   "published": "2026-12-18T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "«السكة الحديد» توضح أسباب تأخيرات القطارات على خطوط الوجهين القبلي والبحري",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CSnVIaGFKTm5zZzRXbnN2Y0EtM3FmdmRaY18tMDRFbnpDVXJhNWkxTHowbGJfRjRHLVFGQnhVVDh6SkFCWjdPY3Bwd1RMYXFXUFFwa09JeHI2YlZv?oc=5",
+   "source": "الوطن",
+   "published": "2026-12-18T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "السكة الحديد تُطبق إجراءات احترازية لمواجهة التقلبات الجوية وتعتذر عن تأخيرات قطارات القاهرة ـ أسوان",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzelpTV2VJV01walRKVXZvdGhGd3Z6YkJoM0NYLWJabUozbi1ucmFveE8tQnBZUDR4dzZuckhNQ2VCYldnVDFHNVcyX2w3TFRmNlkwYVlB?oc=5",
+   "source": "بوابة الأهرام",
+   "published": "2026-12-17T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "بسبب التقلبات الجوية.. السكة الحديد تعلن تأخيرات بقطارات الوجه القبلي",
+   "url": "https://news.google.com/rss/articles/CBMi0gRBVV95cUxOUHdGcGk4dHRqclFEUmN5NVNKTG1mMDRBb1RVSFg0QkFQNFh0eUhMay1qWXNGOTB4OHRKNDVKTHJhaDEwcVp2aW9XQTZZZW5HYW1vVTFDMUV6RURHdHdqdzVLRUp4c1NtWTJWWkY0OGpIbkZGaVJ5bkxobTZMaW44NHdyNWFaemcxM2p5anctV0owY2N6UEdUcVNRVnVZWXRUd0M4OVVCNW9TR0l4THl3MjRVeV9TbmJKV3JqWldlSXJzV3RkVnBadFE2Z21ZaElJZjRpaDUyamdYb24xMlhPQngzRGhZakxoQlA4bGh0d3RmX1hrZUhfNWUwWTEtd3pXYXNkcTBOSng3a2wxZUNqUUtaWG5pb1FZQjBHZ1p1SjlsYlB4UEVQOExpaVBmWjVOUU5wNy1PWTJjM1VFamVfb2ZnVVpwNVJldmd2andXaUZ5NHQ2Q0FZcEZpODRYVnFnV2NQSHY3UUcxTXcwdDM0UE1Ub1A1MDNDdWpFRmQ2ejEtdEhDR0hxaS1jQTY1VkduV2ZmT3R2cDlWUzFWaGNMVHIweE8yR0NBbVJVQmVROWV6WWMxTnlGNU1EcE9KMlBkeU52dVVwSERURXpPaW9lSk1uRV9iclk5WUE2U3FPeVZYcFdFNDNtal84bVU3bXBQQVk1X2s1Smo3SF9mbURIT194UGdudi1udk95bzhIMF84TTkyX0NrNlJSRmUxeE9rUEo4RWhQMDc3QUZZT25LMFpnQ1pWS2pYU2p5bllyR21pLVl3Y3NLY3dRdTlUaFlYd3fSAdcEQVVfeXFMUERwaVJMVU5UZEdzajBjbVZPcWZRbVd5c0toVHZJdm4ycjNxZXBiekdmbFlpdzFNWGFrMW5vVk5ycnlzZ1dzWWdvNUVfbFFfazZnRDRtZk1XamQzSU03NGpJZVhkblFLOUx2QkE1Q0w1dl9VbUljOHRiTlk2dVIyOGdvam5Zem9ISy1abDhUX0loVUx4SWE0QjdYZGROSVlyQTJUdDkxampUZm9NbUxqeDdwYzhla21qengtUHBOdF9KbTVIcjFUM3V3a2l6VHhSVlI0YmQ0ZzFMZnNvS29OX2dBQ3ZXQjdCd2o1NkNiNnZnX09JNVRkTjNFTDdnT3NISElZem16UTJBTGtXOWtzYkFvdDYtSXhobEhrWkZpTTJpUThaalcyUzRQbkdkVVBwOFc5dk96WEtkVHFQeDkzblplbEcxTWJxeUloeE1PNm5jVGlfU1J0bFZLVW0yaWVhc0NPRjliNmo5NUNEU1pVNEtld2U5SzdpcmgwM1d3NFViSE9UTFNoTjMxT1AySm80SDdEUVJKSGhEcV9pY0tQdmlxTlRhWjlNZHJvRGJKNC1LcWtoTzhpbHNxcTFic0JNLUpKQWs1TjBtcXNQVm9Cb3hPWnpOWEdpQ0JIRlc1ejJrdXBHLVNZVmt0anVoakQxNWZ0MG9pU1RIVEtkaWQzZzE0dzZhSkpTVTY5VHJKQ2htUFF0dWRLUDFaRE85S3dvZmlqWnFBa3pxRF9lZ1VvdWxPTkE3dC1BcDFUcWRzWVkxN0JkUjc5dHZvc0MtUTVuZ3hhUEFlOUE?oc=5",
+   "source": "Masrawy",
+   "published": "2026-12-17T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "هيئة السكة الحديد تطبق الإجراءات التشغيلية الاحترازية لمواجهة التقلبات الجوية على خط القاهرة أسوان",
+   "url": "https://news.google.com/rss/articles/CBMixgNBVV95cUxPd3Ntci1MNlJoOGJ4MkZpVXdxVjNQUWY4cHBnM1d2RjRqdzdoWkt6QlkyOEpKdzlJQmpzQVBzUHRPUG9mUWIwbUd0Z2lwR0xCVzZTRXRSYl9uY0tFRVZKV0pFTkF0VG0xM0JlVTJBQjhaLU5JUjFSYWswb19GRGloVjdkQldvd0JuTmtOZkthaG42NDliM0h2WFhQRFR6SHhYbnlpT2RUUTk0TWJ3NDVQcDJpeXp4eXp3MlZNanFBbW9kNDZqQVdxdjdfZXlFXzVHcVRHdWpkTXItTmNIRUdBUmlSS2lZb0ZKd2Y1UHZ3X0RzeVZlQ3ZWTVFtUW0tQVNLSExEUHp5VV9sSkliMmpWOTVmaWJGLWxubnM0cS1jZEFhVmJacWZPZXIwaERTVnkzOS16SUJCSFljSHRKMWJyLVlKS0pCdG1ubjZZUDVzX1ZYOE5SZkdLb0pZSTlicFB3Q3MtbHMtZUE2UDhRYUlDNk5Za19xZnJRbmJIeWkybUdVUGRQZ29KTHIyZzNwSDZMTTVGZW85T090dE5LY1FsYTY0MVBndFpDYTNROS14cC1sTU00S0hHMjFkN1VTV09lVUV4SGRB?oc=5",
+   "source": "جريدة المال",
+   "published": "2026-12-17T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "مواعيد القطارات المتجهة من القاهرة إلى المحافظات اليوم الخميس 17-12-2026",
+   "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxOVkxyWkFmbHJkYUNoSU9hb0NmODZRMHdPWGtUZ1NvdGtQODFsSU9ucGZEeXBNcDN6a0RHNkp5eVkybG1jX2VHQVpfQjdNSVZEZmJHNUdHWVkycTBWcU0yMjM2cXN3ejFadkl6YXVFOVFOX2FkSlJYSUZIUEJzTmk0N2stTjV6eHViTVBCakx2Y0xGWDR1aTlFdWFiWldvZXVjSG5sdVRiaFV5T3VyalVVSE5GS0pfNHkwYUFuZmk5X0xKbkFzWklsVGczZkwyTTBSVHpUQnhGdzh0TFFObjl6VFZ1R3d0bDd5WUFINUUxNWQ3dnVZNTF2MkhNbDN0M1M0cTVGR1NuQmdOSlRKNVJmejRQeVlBUjM0WjRWWFg3SEVuc2xrbXZvNEdrM3Y1YTlXc21ibktYTGYxU21ySE9uZmxNaXJBMlRaemJWNm5Mc0Z3WW54U1Z5UllHclhyMGpGS3M4RW9VbGhFSzlKRFRkT1hLbW05dHpfQ3l3NDRSQjVQQU5va0ptcFA0RXRzbVVXMDBOOVhyX0VQeGNROWc?oc=5",
+   "source": "جريدة المال",
+   "published": "2026-12-17T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "السكة الحديد: إجراءات تنظيمية لدخول المواطنين إلى محطة رمسيس تزامنا مع أعمال توسعة كوبري ٦ أكتوبر",
+   "url": "https://news.google.com/rss/articles/CBMixgdBVV95cUxQcHhHZ2FlTmlfdWZIVzJRUWtRZ0VmcWdfM2F6Tl81MnRVVy1lckVaNFhWSGVIZzZDQV9GSTk2aU9uOXNoem9OOHdMbWMwNTQ2ZWNjWGtwa2JHZmxNTVhiLWx2aGFyVHNRZlk2WTB6eEFnNVlFQU9JQjc1emxXZ3JUcGY1MHkwQW5JZlRvellLejhCUlpteWFjSUE2TFNRY0ZBTlE2TlhoVlNIdVJTSDJtOXFmeDZSSEk2dTBvX0pPcGZXMHd0QlFHMmRRazlleFB6SDFhWmZJbXRaTlN3Q04zUmxvdFl6d3pmUlhiTHQ0U3hnajhydFN1SXNXd3Q2U1hJUFp1YmlMOGRkal9yXzFNWWhwT3hzYkhPR3h1NWZzeVlKckZ5blVNVGgzVm9VZjQ3b0VsRENpM2l0UEllajNOMWR4dUthWmFRSUlEQXVFZW5kTVpfYTZGOWJZaGd2b0tsT25wcnJablZZdHZHTXFVaWpGd2RjcjBiNGR1U2VlVU4wa3JsbzFSWW4wdnlkUTVYTk5wN0NPdVdELXVld3VSTGE5UXc5ZjYtSGN4bzZIOF96RjF0ZXUzdnZXYlhaQWpvbUFxdTJ4Yk9JUWx5Y3YxaWJrS3RNSm5obnhFVlIzWTNtMTF1ZlMwQThqNHBWeGZEMTBxRjBfaGxlR0lQLTFXWm4xNV9FMEhZejIyVEM0Qk1rU2E2NVFmRXJ1dFdUY3BrZThNdkFRTzZPVFRQb2dzSXVMWmZPRDBxNnN6WG13bUxTRmd6YW9oZXZZUEYycW9naUNXdzgybWN5eFpQRjI0UW5jMnpPT2tyUE1EUThqZ3lCYmswdnFzLU5VTDVCT3FqRUZJNjhKU3BGQTVXcF93M1AwYTlLdHpTR3YyTjJKLTRaZC1KYWxTc1NEY0stMVNVUzZsa0xsMGtNem42VjNQVk10VUxIYThLMll5QjY1bG5vZTNsWHkyeVFLQkNkT3VjaEhLMnpBNllZYmNyMy1nbnVYTmdVRlF6SzFLREFSR25SNmJpOEJtcko3elgxSExSMjhHQ2pnc2k0WUcxTVlWdkZJWEI5a1JLVThfcUEzM3RhSklHWnZTal91MmNzZzBITEFyZld1V29DWkgyd0picVlZSGxodk50ZU51a050WUtiS1dMTEZ1UHN0aFFmZUg0WHR5VkRQQ0o5X3JFR2djenNSU3RJczlESVZUeUpfX3hyQXZJQUJpQ2RaeFFUMVFhaGRDVDN2NTFOYUFvM3ZHZGZ1QVE5anFqVDB1VDNMbUhKSmZQOWc?oc=5",
+   "source": "الهيئة العامة للاستعلامات",
+   "published": "2026-12-16T10:43:21Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "«الحكومة» توافق على طلب «سكك حديد مصر» بشأن عربات الركاب المكيفة (تفاصيل)",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tQ2hRdGJHdWFWNVdXZUw5OHo1MkRPVjd5RVFxOFhhMWZFSlJIR2xfUi1FZDE3aGtZQ2pZUTd2R2wzdVlLdnZhMUpyODRPVWNFZkdEYmFibzZYU1pwSC1Z?oc=5",
+   "source": "المصري اليوم",
+   "published": "2026-12-16T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "نتيجة مسابقة وظائف سكك حديد مصر: موعد إعلانها ورابط الاستعلام",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56Ulp5VnRfRGFyU21wdU10TDREaHo2aVhKWGFjWDR2YjlubmNOVUJoa3ZvQ1NVZnZRTERubWNvbWV2R1lhUWlsMUhfUmdaRHhPSl9NRkw4cHRTVGl4NlAtcjBLZ2hYTXZTX1NCUg?oc=5",
+   "source": "صحيفة اخبارنا",
+   "published": "2026-12-16T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "إبراهيم نور الدين يكشف سر ابتعاده عن نادي السكة الحديد",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkYVZQQ2dMZVk0WVJHVmNCYjFwcU5SM2FSSjV6NjAwbDVWcGVxNHRsNk5YMGVNUmRIUnp5dXB1eDhHQzJ4TG5BdFc4ZndBcG1FRXVKRG1pWjJ0aDFrOEZZ?oc=5",
+   "source": "المصري اليوم",
+   "published": "2026-12-16T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "نادي السكة الحديد"
+   ]
+  },
+  {
+   "title": "طرق التواصل مع «سكك حديد مصر» للاستفسار عن الخدمات وتقديم مقترح أو شكوى",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1leFppZU91YTRkdFVBTjdCOTlmVTlMZndnSVpoSEJSUGNNbWQteTRxMXU2MDR0STgtMDlVWDNBTXhvRDBRZ3RWWmtpTW9CbE1nWmVnaFpLVlRQdHNI?oc=5",
+   "source": "الوطن",
+   "published": "2026-12-16T03:37:43Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "طرق التواصل مع السكة الحديد للاستفسار عن الخدمات وتقديم مقترح أو شكوى",
+   "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxNWUNpSmNjV25CaHBOU29DaVdJVmtPd0RmeHg4dDZPUWs4UjJJZi05emZlLUpMdXEwemV4LUt5M3p0enZxLWI0VVRiWjZOY2VtWjFqM2NUejYwUGpqTUZqS0EyN0REWEswTHNqWTNjNXdKSTFYTHFOWHUzYlJjMnFzMFRpYWFDRDNYQ2ZKRVNXeFdoa2xWdmpoWTJGVUhIcVI2LVhucDVvejFIal93c2pUbG1qWWV2dUh6bVN3NUkxLVlqUXdic0d1Mnp1VUVQWUV3WFppVFFCNV9mME9RdmN0U1dFSXNPQzhQbF9UVE5yU0Rrcnh4aU0wVnA3SFpQVk9ucWVuNVQxQ3lINlZlczhDRWdsUEl4VWliQmxOcVRaTy1NbWU3WlVzVDB3MHJTc3lCckpMeHRORS1XN3J1VG5YQnlXamhuVWVCV3Qzb01Oc1pQdDJrR0cwNGxvRkVpdUlQcVZKTlNlRnNrcHFKVWlYWnlTWVUtdVRvSGUzaHZLdFNFaTVRdDRlbmVSSGFVQ3Y5OWRPLThsYTU1TlBGUFhYOG5USGlYaE9FVmJ5eW1fNXhRZTdqc2tYbXQzb2lRUXJxLTFOVUNianJrYjAtUDJMa1BvX0RkYUg4T240aVdNMFpXSEl2WmpfN21XcXlSZGJCQUgwM1BUQTFiQlRxVGkwVDBXVzNBc1XSAYIEQVVfeXFMUE1TRDhPbXJSYXpPZ0pHcWdGRG9BYVMtMmlrVWxHQTVsaTRZNlhKU1NkNmx3ckhGdXRIRDFuNXdGbnpQb0l6VnhFcDk1WlUzX0JMY3VyWWlxOHh3WHJWOGJNRUNEcFhZNk9qTjdTYzFFcVFXOGc2dVFvYzJtY3hLTmNPUExYSTZ3OTVxUHJfeWtYTXBMSUpOOUlXZG5qUDYwYjVhY2tMSGxWTm53RVBfX2xoSlFMb2ZvUHNCZ2RSQ1A2NDk1SkhmdG9DX0JVcUQ4NDF6eTNTWGxsc05oTHItVGxocEJHTE1fUjdCYUk1dnZQRHR5U25SeF96RmdRQzVWRmhIczlBWFgzZGw2U2JBSkR4RW50d3RPM1NlNmRvazF5c1h4TWhJeGpwUm4zVGhwem1KNF96eUVMOXR3eVB3djNlMmFLN2stUlQ4TjZuVXE4ano0NmphclUzYTg1NEhoVmFnb2w3YkRqUUV1VENocVd1RFdXb0tfZE5mWWYwb3c3U3lPemJSMjlxbjNaN1hHR3Z3MjR0d0J0UklGX1NyOVZNb0Rod3Bhcy1HdzRpZS11VlhGVDl2SnBPd2g5TUcwSzhnaG1ubDZPd0NIamxoay16WjUwVEwwWWFfcnJqdmJ6VTNXYlR2ZHQ2Yk12SGNibEdCMDMtUUx0Wm9hak9ldmVxUQ?oc=5",
+   "source": "اليوم السابع",
+   "published": "2026-12-15T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "موعد إعلان نتيجة مسابقة وظائف السكة الحديد.. ورابط الاستعلام للمتقدمين",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4wTkMwZEkxYi1FaTdjbEZmMlFPUzc3VFdGM0NKT2JINlFmSDJnLTBEZzJUd2lubThrcmZ0a28wMTdnNlFsWFVn?oc=5",
+   "source": "صدى البلد",
+   "published": "2026-12-15T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "سوء الأحوال الجوية يربك حركة القطارات.. السكة الحديد تكشف موقف التشغيل على الخطوط",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jS0xvSEpELXdha0VRZGZnWVRTWWpaSXJYYTVGOVhjTUVfa3czS2tDQ1JqVVhsdlZyYnBZLThtQzBveVFWR3hkNU93UzYxd1VJaFdndDh6d0h5VFdiRlBF?oc=5",
+   "source": "المصري اليوم",
+   "published": "2026-12-15T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "السكة الحديد تعلن عن طرق التواصل مع الهيئة للاستفسار عن الخدمات وتقديم مقترح أو شكوى",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBETUpISVAtNEx1U04xYUNRWnlMX3g3N3dHZVdJZVlyVDd3eXF2eHg0YWpZYXBFdXd2TmRONkNTVWhLSXI2LUp5SXBuY1FzMUZ4bkc1b1IzejA4YTNVQkFn?oc=5",
+   "source": "المصري اليوم",
+   "published": "2026-12-15T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "السكك الحديد تعدل مواعيد عدد من القطارات على خط القاهرة – بني سويف",
+   "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQd0RadTl6bzdFRjhqaG56VE56UmEwd2hnc1FoZEcwSURueE9WblpyZkNCek9uRFJqUXVlVzRZaVRYazdhNVp3SC1DN1JyNGRQbFdteFZkVzVSUmxIWVE4X2NtNXZNREdQdHgzVVlrUHJ5X0xkSGhmN05sYTNRc2p5UElvSHhyYVZGMlZza1pKUGJPUFZ2X3hqZmpoMEkwc2N1ams2VjVLVjJ2ejRDUFVCb3BoMDYxWlQwWDdQZjF5Q1VyQVpUZWRCMGR1dGJsazl1Sk5ZM3RBaHZzdDZ6OTd5aXhJaEdHU3lFNGZLTTNCZUM4b0pTckU0UXgxZndvWDBjU25GelFMN0FuV3NsSE5UV212ZzBjV2pvcDgzaVVGTVh6dUJqT2pNRnFMNTNyNFluNGt4ZXlYZ1JTQlNfYXZFVkt6QkliVVdzS0JoalE3WF9iVjN3SFkwNEdiWEF2Zw?oc=5",
+   "source": "جريدة المال",
+   "published": "2026-12-15T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "هيئة السكك الحديدية تعلن مجموعة من الإجراءات للحد من تأخيرات القطارات",
+   "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOYnNuLUhJYVJad1pfNnZMYUJQTkljTU1mX0xaMUpFc1ljMmlrbXZhYUl4T2plVmVMVUp0WDd0VWFvdTZSNldpYzgxdVU4cjVnOEpfWlJKNnl6bE15TmtoSkIzZkJ4OThzQ1QxS1VsNGpvcUMtWDV4bmo3c3JSYWxQdFFPY2RMQmhrMXNNblo0U3c3UWdjSk01TXNfUHVGc0V1b092ZTN2aEhhOXBpMlZJblRmcTQ4WU85djRvcjlMbjRxSXZuVS00ekhnSWY3QWh6dm5EeUQ0MndWVjgxR0lzdG4wc1paYkpaZlpULUNBZ2h2eDVhbGNza29FQ0d3UVZnWmFiMDZuRkpkc3ZVSGo1eWFwekFWekE3cEtjOVI2RGdtcWI1SzlQNGt1NXVSQ0t5YVVDNDhnaTFRRzVuNFlhRVRvNGJHVzZpSEdER0FETmFlX2pPV0VLSUN5Y2tvX0lPbnFYMm1pc19GTEtQLTZFVl9EMV94YlZham43LUVB?oc=5",
+   "source": "جريدة المال",
+   "published": "2026-12-15T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "اليوم آخر موعد للتقديم على وظائف السكة الحديد.. تفاصيل",
+   "url": "https://news.google.com/rss/articles/CBMixgNBVV95cUxPLXNOQS1hS2U4eEpXRWZWRDgwbHItbnJDVF9COUdMUGNmZnAzVWFySTl3MGVoY3hSbWh3aU0ybWNieUlIWHdicFBDU1Nib2ZNampNZTA5NmIzdWd0VzRKT0ZkOTJCeFJFQ1hOMk41NjF2cXBwWHplLThzYWc0dzRDSERjQ21sN2VfSDFUdi1QYl9tdFMwTk5wRVNwNnowWmVEX3FkY3IwcEc0cGxYc0RuSUxHSlluTkQwTExBd3lWaURLdEliOF9XS3FHRVBucWFLblp2aWh3VGkyYThVNmk5ZU5iajhqejlGRFh0U09JSnZUYVB0V3NMMHZOVUlSYk16UXdMZlBPV3g0WVVqYnJyQW9oVkpkVkJzSjczTFV2U3lxM1FfaHgyenpYX0xraU4zS3QzSnEtZEtlOFpOT2ZxVUlZQzUydWtsaU5qTXI5YzFTdTM3ZlgtY2hBLUF6d1N2b2dEUFYzbXJuOFVCWFYySV9INkotY2ljUm13VTVPcjRSQ05BQ3FEZmtfQnB2dEhoWnVzWWVZdzFuclJJSjZFOXVVVHM5TUduRDRuMzR5M2IySVJ2T2RkVUQzZmhfUXF4LVJEaTZ30gHAA0FVX3lxTFAtV3BRdU95M3ZqLW5lLWlZY2dlVE1LODNlQWpVZ3pmR1I3Qmg2M0VIUS1OTjV3X3pqOVQzbTVMZlhFbXctcXRsV2tnSEQzanBvUmVIVFhuS1o3bUgxRFV0cUMxZDRsWnVJWkVEa0xwNGg0YXFGMmdxR0N6dEdlUEFkeWZjMlJxb3c2MGItQUVReWQ3TFd6a2JxQ25tdHBvRV92LTBEd1NyVDIwaEZxY2l6T2RxbWxuZU9JWktVcEVkLWZMWUZQWWE0RkY5SlJQV0VQemNFYXNReGt6OTQ5cUJaV1Rhb2RzU0llTlBiN3RxRXdUcExNVDFqd3c0VTgzMWlzUU5BTDA0SFBHZmg1UmluSU45VUxwZkJjMUhXV1k0M2tCM05QWTlhQU5veF9HZURDOXVqSm9rTWlJaFNKZDU4N18zVVZYMmlobG1WZUU1VEswSGRDRk1EeTBkSC1US1NmMkRWbjdxSFBGOFRISVExQW1xT1NldFZJdk5rVWVzY1JoaThEREU2ZnBXellEc2VsOVJHc2kzTEtHbHBzSTgtbnh2dW42NU1ZT2czRnFGNWc4amNZNm1uSDQ5Z3VNRGc?oc=5",
+   "source": "اليوم السابع",
+   "published": "2026-12-13T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "لماذا تتأخر رحلات قطارات السكة الحديد عن مواعيدها؟",
+   "url": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxPUmhUYkRIQXdMNlZoVTZHQzB6bTk1eEVvYUVLQmwxTjRoT3FEc1FtbFhBS3UyTVFVcmpPcGRqM3dkNjZjNDJlV2pJdHBMam9aLXRTZXA2aGduU2JYXzZOV3JNcUYyckxrbWRwM3VycWZXRTNCcnRfMVBRZ3ZVUjhLX3V4dmJibXQ5STZmOTYzM1h3VENIOWw5dThvcTdQZWw2WFBKN21GSVZFSE1mb2h2b0RmSHhOVDhfVXltWkhxVWtqT09qc05ObURFbFlqRDJkS2JKdmI5c2dxTHlZYTg4MDR1dGhhS0hYU2lfVXA0bjdFU1ZWV3ItREhkM2h2TU80em0xZ3ZXcW9jQmJfUFlDWmNHWTVIb3BYLXYtNzJTOVZ4RUJHT1g1LUJsTWZ4d1l6ZU83bERUVTh3UzBEWGpaUzlvWEZMdmt5eFA3cHRKMnFzWldIY19uXzc3Zjg3WGpFZ3VBaU42VlJObXY3Wk9DRjFoTUFiOXNFTFdhSDhaYXowN25KY0FSYmRUbncwOFh5bmpTQ0xDeU5YOXg0aV8tWjdsMmdVMXM3Y21tRjNlTi1mbVktODVjNjczTndMRllQdzZPODhtQXZxZjR6bGh6QdIB1gNBVV95cUxNNTRFZ1VXdWpKSU5wLXp3V3ZleHc4YmQzcS1qOFZqZjNjZ0Q2ZU5waTVMWVVjbWFHRmdZaFVaSkdRUG1Ybm43U1lSYk5DQ1prZGdzQzZzRld6MlJLell1RXRhU005RHFWR3hiZllTdUdZbEZwc3lOd3lnX1Z6SjFnakxBeUQxY2IxS2ZTYll5d3lGeF94T1ZjaTlzM2VKQkJ3UFlxYUVJS1BUdE8yTlNOeVJzWFlVMWJXeHdydlhGUVRWdVVJQzBDVHJubFZSN3haSllHWEZtQ0lfRHBtTEtxelY0Wl9rR0FzZmR3RUJMcjJTS1hJZEtUZXk3WUJiRXFvVkE1enBoR2RrQVZTSkNBak0yNXVNRDNEZGRkVWpRRERwdVctWGhNTENoaFM3NVpTS0ZEbmFpR1h4QVNrM2tfb1dlak4tWnUxWXRzNk5GRlFldnplNTlLOGRvOTlUdjlfeXF2MkUtYWM1WURjRFJHdzExTWdZd3l0cXd2UTIyTmtxUFRtNVJNanNkZGNrMWJZclF3UnJ4WGwtWlJoeDJFV29vdUlpWGx5dG51dDRLTlgtZVhtWThUQW1UejdJWm9hR212S0xvWld4RkdDZEpjR2FHNlVpUQ?oc=5",
+   "source": "Masrawy",
+   "published": "2026-12-13T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "الهيئة القومية لسكك حديد مصر تتيح حجز تذاكر السفر لذوي الهمم إلكترونيًا",
+   "url": "https://news.google.com/rss/articles/CBMitARBVV95cUxNVnhKNGQwVW5WLTl3MklqWWVqQXdudTlEVF84T1RVRjRQUGdRMzh3a0NSbDdndEo1VWJCb1ZRQWRfTFhuS2tWbDcyVHhpSmJmOXhXVDFwSl9XaFdVclFRSU9wR2FQa0Z4dEdnZnR1NVZ3N1JSVTUxRXFxY25sejl6RXYtaV9hZnZwYzZqdklFOXZ3UDIxRTJMZTltV0FsSEZWN2JFM0xWbFFyRXU5VG5GT28tWHNZNXg5RElkdk5NX1NIanc5bDYwTDFkN2R3RTlHaXNSS3VKUzVpbUMtQWZZVHQ5dDNJTE0tWkNpU2Y1emRIMWhJV3JVVVVyLXhocS1BU1MwaC14NjZBS1hHSXVBel81U0Nzd2NYcU5pNVVMdThLNEk4MFF0MnlLVExOSlFEbWg4SHVKQjhoRldUa2N3WG1tRi15ZDdHWmpkQWNtOGthT0xnWERtcHlGQUgyWFZ5VjNERUVmWVpYR2l0QXlVZVQ3eDdpUjM0dWVsRUVOWHdHZXhvbW5aaDFnSjhHWlBBVUdfTWVNR1FQOTJCWHNKcm1jdDdYZ1NWM2hiaENwZWZIZ0pJeUxpY3ltTzZEeHlwaXI3VTd4cXR4Y3VmUW9tN2J0VDRmSGItNzNlNk5zQlVGN01BNGtFM0ZIRVF4dGw4VHFhNWRvWDh4X0Vpckc3LTUteDBiaGJadG9pOGFoSWtpZ1lCZ29PX0NkWURzNFRXOTExeDY1aEtka3FuUU1VVEJxcHU?oc=5",
+   "source": "autozone-mag.com",
+   "published": "2026-12-13T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "\"السكة الحديد\" : إتاحة حجز تذاكر السفر لذوي الهمم إلكترونيا",
+   "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxQUG9TbDgzaElHUThaQWdQcjVtMmNyTkNJWUxMNnJ6QnNvNWxfNUJiVE9rSVBka3NUVkpjb1ZFYjhnVVYydGhQZF9oTk0weG16YkpjVjI3cDBIWXhidkZORWZEcFNPV0sxS1NIOWZtbzhJMmJrbGh3eVVWa3RnR0YxWWtIWFVZNnR1WlQtVGFlbDFPZVZiQjMxNUdzMm0tLUFjV0M4c2Y2TmVSdHQxSzBLMkJVYjNZaG1rSU5YSlEzdC1rczRqeGt1dGNuSDlBRGNLXzRpVGhsdUhEXzlwRWpkQjNsamZHbm1mVXowaDF0X3dqdm40bHUzTkZ2U01GcEpGcml4QUhQMWtja1ZxaHBIOGtYYzdORnJrMi1ZWkFFR1RweHNwdlpTb0tuaVVpNGszUzhLczJLbkstVnRYTkJsVEJuTS11Sk4wZnFGSzRnOXpHSFU5WDg1ZDhUUmlXcXZQcVhfV3hrWkFKQ0MxYUliUWlaV0VqTmNXc0ZxZmVsSFJTVlFBRmZMWjFLQS1aNk9PYjdDWW1pemVTVmZWTkdiejV4VHFOaDctcTdteldTS1JPZHJ4MTlpaVdhT2JwTGw2b1ltYXMxT0JYRGdFa0JaYnA0d0xUb2JaTmVPVGtpZw?oc=5",
+   "source": "الهيئة الوطنية للإعلام",
+   "published": "2026-12-12T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "من شبابيك مخصصة إلى تخفيضات 50%| تعرف على خدمات السكة الحديد لكبار السن وذوي الهمم| إنفوجراف",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sZ1JEVHlzZVk2alZpTFpvVVFUWnE4a0JtVV9GdzBuN2w2eG1GMlEtbXpKYVRBdGpzUXM0YXZvQ0ZkM2JvbzBnOFEzbS16ZW5YTUZBSHFB?oc=5",
+   "source": "بوابة الأهرام",
+   "published": "2026-12-12T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "السكة الحديد تختصر 6 قطارات بين الجيزة والفيوم وتوقف تشغيل قطارين مؤقتًا اعتبارًا من 15 ديسمبر| جداول التشغيل",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YYzlwWk1CekJVTGxBbDNaUF9Mdl9RLUk3VURaa3hJVEhnelZpakVCMDNhLVo0T0pXZmhqS2xfNDYxRThwYlhzVkdMSmNic1I3SWFNUm5B?oc=5",
+   "source": "بوابة الأهرام",
+   "published": "2026-12-12T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "السكة الحديد: ايقاف مؤقت لقطاري ( 156 – 135 ) ركاب الجيزة / الواسطى والعكس",
+   "url": "https://news.google.com/rss/articles/CBMijwRBVV95cUxPY2d6VVRsQjR0Vm1kNGdGZWg0QWliZ3JDZEV5UWk4bkZNVG5USGZ6WEcxLXNyYXJvUV91WmJJTXc3MFRya2VmanpPMk5rcGpaOTdCUzRMTUk2TzREdGV5dkdBc3V4anNlWGxWMHdwTkVIN2xSX0puT1FOWEUwQzBiVzVDbEYwZ2xsaXQwUTV3NW9OcXF3cHJvTzhJX1Zsa3NBYVhCdEJDUENQMTRfYVFmTFM3bm9EUlNjYVlmOFFWUmY4UTVKVGhWWWVQWFVDX1RjVldxVGFVMWVwV0RrS0FHMmRoM1laREd3TzkyLTlrQWp3OEpGNEpFLUlMSGc4SUExcW92NGlEMDNUTFlGdnhZbnp2MnZOMy0wRDZuVm1LS0NGeWZvY29pelVYbkZrWEo3a2VyenRWZ3liR3VXTmZCTURkT0JtQy1VdUhWeHJsTUJqcXU5NXFYb2hJUnh6MDd6QXZHYW9fWHB1RUNCUWN4UFA4LTFWN0tvaFhiQmpPbUE4LXVpX1l1WFNkTkR6RGgyOTRMXzlYZlBPLXJucElmbms5cldkU0hWRVN2QTByNENPZGVpQjczaG8tYm83ZURZaFcyVFVVMmVHLTc2QVpIa1h6N1lWUnkzQ0RmdEcyV3J6TG4wNWRUTUNseHcwRUxVTGdKeEFpUER0Sl9KZFhjajc5NEFUNExSaGdIUG55SQ?oc=5",
+   "source": "الهيئة الوطنية للإعلام",
+   "published": "2026-12-12T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "إضافة عربات جديدة وتعديل المواعيد.. قرارات عاجلة من «السكة الحديد» على خطوط الصعيد والإسكندرية",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UR0QzMkptcjN3eVM4QmFBV0ZoalJ2UVpVMGc5R3hfMXpQWlFBVHJxanFqVXc2T2NpSlBCNWRxQmFMWlplaURYX2pYNjA4M2VOdWZUd3ZGZERSRG5nWHlZ?oc=5",
+   "source": "المصري اليوم",
+   "published": "2026-12-12T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "سكك حديد مصر تتيح حجز تذاكر السفر لذوي الهمم ومرافقيهم إلكترونيًا",
+   "url": "https://news.google.com/rss/articles/CBMizwNBVV95cUxQVkpyVVRjUVhJOU1SSVRsQWdwUzJuMlNVa2tIU01QeS02bF9WYV9nWnlqbmNiWDV6V2t6U1J2dmZUMkRnVVJNUk5ZY2RzT2lEd1Rtb251S05USUZoWXJpODBnVXdtSm9xSGItcDhBS3lwaDNLLVdadlhSUjBsNGx4VU1mQWZISlZNSUhMYWxhLVRHRGlfd1FvQzZqMktJYm5WZWtaTTdLSUttV1J0ZHJZQzNCX3Q2dlBMTVY0TEdFVzZiWTlfdjhOVzFOcVpVajhsWndfUUpBUnJpU1lmWWN5ekE1LWNIb25KVGE5d1lVLUc0QVROT2NSLWFISjlvTUQ5dFZ2bk5xWlA4dmNDZ0pMVFBudENvaGpySEFFeUpOOS12a3ZaTVBDR2FZTnNjajFtRjZvanJjWmRCSmVaVlJ2RVRJNjdCTkNGWHlYeEduUUNqUUF2Rk1oNUV6WEtHSGY5Y3VaeWNMcU5GYkpjT2c2Tl9ubXlRMGhQbXAxd3VyZUdnc09VdXR2Y3FZaVZJeFBEX3Zuc0tYb2R6cUtMbVFObmpRS29MSGxJdjJSX2c0dDhZaGpvcG1PS3lZdHJrdldNZWNnbS1xb2RYOEdGZDNJ0gHKA0FVX3lxTE5TbjNhT2FXRDhmczJfa1lrSHhVMVRITnNvVFpLN0xaNThKMDlpNVJHLVNVZ1dhRWx6Xzloa2FXV3JrWmlSWURUaUlfRGZGNXRWRnJFcmlzcDUzU3JDaUNlTE1jS21YMHJBS202ZkhoejAwZFNMNFlpSFhBZzA4N3NqTFpGSzhGUTBVMkliZ3dCZ09sMy1KMEl3Zk9QMmltekt4TXhudUpsUlotX0hpUWNOZUFjMlNDaGlzdWJGdUsyUXBhb01Jdk9SWHl2MXhwR2VaRkhtSnJTamNqOEtFcjJIUlJBd083bWFnV0RRZEhUaWROdTEzN3drUEk4WDhCWnN0RWJLUVMzRGVmZFJyUGZLc3BwTHhQVGJQTm8td2JjQVRSM1B2RU5Rc2xYczNfa2d6OVF3Ty1ENXM4X2F4eEZxYUt6eUU1OFN2NzJ5T0lwWWc2VWkyU25oeTdwY3pWb2xwN1JjWFUtQWxJNl9rWFNta2dXVjR1SmZqSWVnTWFJd201YzE1dGE0M1dBWnpVVnBfakFmNkdZQV9lZnFqNWVPTVkzX3FIdGM3RWIwakl5bkZPdWNNdTFIZW03SzZCTml2WjZQbW04SUFR?oc=5",
+   "source": "اليوم السابع",
+   "published": "2026-12-12T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "خصومات تصل إلى 50%.. السكة الحديد تعلن تفاصيل اشتراكات الركاب",
+   "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOOXVqSFAzcUtyWVlrOGR1LW1BcERlT2hTWkV4U2hXNkM1TzdxSGpDdVY0UzVVcDlrYnlXbG5taTFjTnpVYWxiM1o5YkpaZFZvWmk0OVZlYTZ1amtlSVlHRTFCeUZ1X0J2Y243SVo4UzU0OEEtSVdEemVzZFJ3V2w5Y2stNVptVW84YUs1N0NocW82LU45VmR4cWJzTkc5ajJSaGtWNDRmd183SThBZ09EMDdkVVc1ZThvSTRFZ2tHSWlldmo1SnFxcTZwclQxN2F1YXA1aU9MYmlSbksxYXpfSEdSb3VPY0V2U0Vfangwby1HdDMtOFh4TDlTNHAtSnZpUWdycFd3UU5faFROM1M1dFYzelJVVFVybS1UMXdzQzI5c0dKbFp2TDNmRnp5dWc1TW1QRUxOWTR1ZnA2Zi1iRmwzTUtHckZpYmJBdEVwOThyTG82dkFMTE5ubmo?oc=5",
+   "source": "بوابة أخبار اليوم الإلكترونية",
+   "published": "2026-12-12T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "السكك الحديدية توضح تخفيضات كبار السن وتيسيرات الحركة في المحطات",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE91VlBFSGtoVjVRczBuS0hUMHNFcVVyOEdMRzgzaHBTWXFkelhsSTBOVENlalVBUmhKWi1nZHFtVDM2NXZTUUF4RHV6T2htWlpHT1dxbFRENWRxeGJzSWZQamNIWEJmanBFUkItWmxQMHgyZ3hy?oc=5",
+   "source": "صحيفة اخبارنا",
+   "published": "2026-12-12T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "الأحد المقبل.. غلق باب التقديم لوظائف السكة الحديد عبر بوابة الوظائف الحكومية",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9LZUowYXRTN2gzbjhzdGNIeXhxTzk3RDBaY05ObnJDV0RBYzVmRFhLcGU5cDB0UzF6RHFmS29YMFhpeEHSAeoDQVVfeXFMTkpxSjBPQ19qZUlkUGdpaXoxMXVoQTBfR3ltSll4UEwzdGRKYWp2T3ZxMkw5Y0V4RllLNnUyTnA1SkpuWGhOc3RmMGdTWDRSaVFnZGZJZi1rdmdWaWcyY2JoeUhjejFtbnl2Wk5zc2FYcE41cTFBVUZGLVJ6d0c4ZTBQTVhsSWVHOERXVTkzTlRaSVlsM29pZFQxZmhScllfaVVBal9KR09KdTNHUWZqZGFNcXNkOHpwMDdXZ1BGUl9HcFRBMVBmbjZpb3hQSzV0YV9OTFRPOE9LUk9SVDYwMXNDT0J2Y0U1Z3M3Qkl2ekVlblZOQlM2NmpEdUkzaHY0enJPUXZhSWpFVzduZWxKYk5IVzVIa25xcklPcXp5dGdkdGRWWDRYQzA0Q2E1RkhESTJ5dUkxRkdYT1M0S1R5Uk9VYVc3SlBEd0dzdUI2SFJqSkt3RXJ3bDRQZFdDQTM1VUkzTHc3UmRDamlibmpDY3g4bml3dG16cWZTOVFHSmEzcGZldzBNSW1iWlMyM3lsZ0dfVmVYcEVJUjkzTWtaV1RlLXFBX3kwMnFFTFJtTk05bllKT2FyODBfYjZQTFNVakZKYV90SEZzWVRiSDQwSHgxTTl4U19Ra2F2WHZqM1FJdmZmYjdmaHItUQ?oc=5",
+   "source": "اليوم السابع",
+   "published": "2026-12-11T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "«سلامتك تهمنا».. السكة الحديد تناشد المواطنين عدم عبور شريط القطارات من الأماكن غير المخصصة |إنفوجراف",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE40MFFyV29aQXVzWkJ2Q0xWSHlBbVFDLV83aGhGTmFfcXNYODlfb2ZLaEZDUW91aXF6ZTczWUpqTHlva1VLeGRYUkpFZkRNUjlVaC1ndTlB?oc=5",
+   "source": "بوابة الأهرام",
+   "published": "2026-12-11T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "شروط ورابط التقديم على وظائف السكة الحديد 2026.. فرصة أخيرة قبل غلق الباب",
+   "url": "https://news.google.com/rss/articles/CBMiwwRBVV95cUxNSnZpaUpKS1dNLUN4T2tSYk4wREJYRXR1b21PNlZ6ZlhCS2ZsUFM5andTa2o1QWFOU04zdzFNWEVUREphNHo0VHNweUR1VzNYS0FQNGd0Z0pTa1dHamViMnJSTVI1WllheF9mdGRtbktEaUVWSmg0bkpfQmEyS0hlWHdiNWthUHpzQ2tLTFdZSmJLYXFFd1lhQU01M05OdjBZNlRWY1ByNjZHMnhYOS1zUG5xbTdndzY1RC1MV0kzM3M2SEpFX25majV5Z0UwWEgyV1BfVGRhT25HX05TbjlnUjcxWDZHZzVPY01QSGNQdFdzUHVVeG9wNUlvb0Nta29JQjJWYkpOaFA3YVJQbndDTGdaSC1wcHVfVmNPcUFsLXZUUkdOTzYxZkxRVkFRRGYxSS1fM3VEcTdpYzU3Y3lHbm5WTXVzcGNqQkFiUVRKOW9vOHFUVWxiV2NNT1l3bFVKdDZSWjBBVmhEUUlGZ1hCOW5ueWpmLTczYWkxLWJUWjFOVl9lSXd1RXRubDgta3JqX3lfdkhDWldjbzVzTXZMdExVWGs5TFpEeHc3YmZzWkllNl9rY3RpRC1YYjRkQlFReUxVbktoMy04SVBndW90QS0tdTFXQTktODdkdXFMQUttazFMS09reWI0azViR2V2NGstcUthelc4Yy1tdzZGeGtOYzhsVng2YUdiNjRtcGFiQ042ZV9JaE1kQ0hVaU82QWJmOVJxVThieWlXbHQ3UFliUmdnRUFveGFyTTlucVVYYlnSAcgEQVVfeXFMT3J2T2xHYkN3MFRGSWpQRHZWY1FrdXk1VmhIUHEzYnpWQk1ZSDYxUUtBZEpyem1LV2JnVnlsdm1XemlYb3NkenRNaGRLWkZUcy1odHdIdk9UU0NLQ0xkYUhfckhfTHNHNE43a2E4QnAxS3BVMU5GUXViS0FFQl9jM1B1RTkyc0tiMzJmU2J0YmZLYUV5Y2ZkNnRYTkdRTHI0bHdTV1BQcUx4bENfVUZyTm9JbHAxbjF5Q2RQdVVfSUx3b0lnRndhQ19UcU9jZDJ6WGxXdXAxcFJMRGltcUJIU3liNENicVdQeTNzZWRLOExyU19ha0dlMkJaOUJoOFR0VHpnZG5IVGl4VWk2aEZMdnNlV0tyNmVLTTNkNjZ2TTBXMTZ4LTZHNjZqMnNuRzQwN2Q0ckhpNVIzZ1VIS3Y3NTNfQzVYdXJlM2lLZWk5b3FvXzVIY3ZKUVpaVDVOcnJnZ0VwbXlOd0ZENlVYSjRxZDE1RF90dHRGVFNtSTUtSUhGM29yRFZ6RzZQakxHVlZNY2VvZUc2S3ZmcjlVbVRDMTBDM251UXJ4YlkwaUJzSlU1LU1XU1BWeWNBcjBqZTRCa0pWQzV5Z3NJSnNJTklmanVacldYdWkzSmdyN3ZKRm8zRElXeWlGdDctM3hnbTNGZE5zbXRkaXlzMWZoOFZmRFBpU2hZZ1BXNWZwUnVad1FHSHpvSVlnTFFQQVVjR2hFclR5S21EUTZ1YlFtSDVEMVlyNmtoVTJoUGVYSjFSRlBUQzNKQ1VDOUg?oc=5",
+   "source": "Masrawy",
+   "published": "2026-12-11T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "آخر موعد للتقديم في وظائف السكة الحديد 2026",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5MUjNMZDM2cllHQ2JPUnpzd1NUb3BmY0EwSnJLckR6Z2tNcllCeXplLWNUMDF6N2dGM2VHTF9oN3h4T1AxUnpn?oc=5",
+   "source": "صدى البلد",
+   "published": "2026-12-11T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "السكة الحديد تقدم تخفيضات تصل إلى 100% لكبار السن.. وتيسيرات للحركة داخل المحطات",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQU5ENFZZWnl4cmVnZms5ZGV1SXFxd0JFTXY1djFBWlRDUXBWWGRwcTFScDd6SWdjOF9JT2RTSzdvWTBZR0tSeE9naDExd04wVGF2VVJnd3NqdC1qZDNXUVdHZ092dFRyVm5zMmdjaEtmbkpENkRRcTczTEFaNFBkTDVFbTlyLWNtYXFiSUlmaXR5YU9IUmtZYTUyMW5US3RjRVU3YVFVWQ?oc=5",
+   "source": "بوابة الشروق",
+   "published": "2026-12-11T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "السكة الحديد تسير الرحلة الثانية من قطار الشباب «اعرف بلدك»/صور",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GSWdrT1JPSjRXWHVXU09LMUNsUy0xakkwWE1OdEczSmtnQlBOTHZCcFkzWkpjdm9LZFZ0NUNBR1ktcVJYaE95Rnd1YTZTSml5V3JOOVBR?oc=5",
+   "source": "بوابة الأهرام",
+   "published": "2026-12-11T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "نتائج دوري المحترفين: السكة الحديد يهزم الداخلية.. والمنصورة يسقط أمام لافيينا",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZMXN5ZTRfLVU5QkFMWXl0cXdLM0V2NmNSQzdlS3FKY1loX21YNTM0dFZ2REYxR3ppbUM2YmYwVWhzWHNMQTBfaWNOdzZ1cGpBTXUwWXNvbGVDTmZHNFhz?oc=5",
+   "source": "المصري اليوم",
+   "published": "2026-12-11T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "آخر فرصة.. الأحد المقبل آخر موعد للتقديم لوظائف السكة الحديد الجديدة",
+   "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxQT2dIOEdMSGVvRGQ2X3BvR2JyMzhNendKT2o4dWtZdE5Ma2lWczBYWlhwYloxaW90b2VkYWZTbkdHaWNJSHZqckZTR01ZWTl4Q1FySVA0b0RHODNURFd4MmlsQlltSVNZM2tzNDZPdk1XZXBhVlVuNV85Y0t2MW8wc3I4X2R4anlWSmtlWWQzQ0RvNnlpdXhHUnhaMFMwbUk2SkZRNUVRNHF3cVZ5by1fOUFLcTJwSVRFWlpsNkxZRElVUzVtY1BTV2xNRUh2ZFRIaEJuLWlpMFhET3JOZkNacHIwYVVJNTlPbkU5Ry05MGpySksxdFlvRzFleEtIMUNPNjhjbDFNa2pqaF9EVXdfZ19KZVdMeUhPN0R0OVJXR1ZMZnBnYjEyTnluUjVRQ2JDbWtLcDlYWXRqdXl0YVUzRjhmdUFwazF4Snd3WjFINHFFMFd2b05xOE5KMHFMSTdDY090bzdQMzNMR2N3VWFrRg?oc=5",
+   "source": "بوابة أخبار اليوم الإلكترونية",
+   "published": "2026-12-11T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "الهيئة القومية لسكك حديد مصر تسير الرحلة الثانية لقطار الشباب.. صور",
+   "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxOYTVRdWVJUWc5Wm10R1lZX01IWExJNFB1c3gtZVhfOTFLZFpnMTVENDdqTEtrcDBzakpZcUFRSl84MUxRR2hyTmhDM1VhQ0psS3F0SWwwSmZ3aUFOQkYySjBpSTk4eHhHWHNXMFNZajlSa3k5Y193a3pkRWlZdGRra1pPT1dINDNyT1FFZ1JjTzVoOUdTaWJsRFRlUkNwdnA2bWhtQ0tRMFM4aU1zdlJCZnRuYWJ5ZEJiLW5VZmRDWUt1b0lVN1N2TTRIYnN6cmZINlc0elZRY0pSUzJqNW42SEYwSkwwZFE5OUcyR1ZLVW0ySGtjOU9FdTFOcUxvZHVpc2VzYU0yMGdGNjBDVEEzQjdqRlhaTXVMMWpnWEVLM3dQZV9nWXZrWks2dWRhSjhhc3oxSkZmVFYxRG1MUTVwWWxVd3JXQTdZVUVXb3d3QlM1NEVnZGU1NDVPcHYzMm01Z2RIdjI5bm91RXFNNlNMSnI3WFcwSnZ6X2pqQzVsVEpzeTVYenJaVW5OSVExdURuTnlsV096eEpzNldyUTFRdWxyTktuM0ZZbEZzWU1GMzl3VUVUVEpmNC16QjFvWXZIT1JKT1M5NnJSbFd3TGQ0YXFmQzdnVVF6YUFNY096RVRhRHJ2X0NfVEstazlReGZpNTdPXzNxVWRpWkR6M2Ewejg0MmRWanfSAYIEQVVfeXFMUHpSZGM4SWREc3BzVVpmS0t2NndFRTkxNVd0QXF4UzNZR25XQi1ieDVjYkgyVGlmZlVuV3BibDV3ODc0YWRmLW9xSGtESHJHYTlKTTk4MDFPd1k1N0lxZkNrM3FOdXhuWk9WZkNFdlZXb0ZtYzNwXzVCenU0cHBrd2ZmNFByOHZCMkdhelNOWmYyQTh5bXgwcU5VbHptSTFuekxmU3JiRGcyNllVVFE3VkpfWjBLa2tvZDVPcHVJX0xZdTU5ZjNQREFqaGF4NFMwY2M4cUk0X0J0TjZ2ZHl1dnV5Y2xsRDJjTEtqMWl3UGlFQnQwRnM2d0tUbTNRbjRMaXV5TWlEd0JnTTdQcm9HeXFhUmFCWHFIQWVBZHlUanI3Vndka0phWk9Ib0JzUEJPSm8wYnVpdEt0ckRFQmZyV2c2R0l3cGVBRkxiMVg5c2N1VGZBcVllblYyUEZLTGFuUGVzaFhKZHUwY2RXckJGNmVjWktJZHZlaFdvUlZiVjlHWW1hNVBiZXZVWW14OWRVckYyUTM1d0RxLUtTcV83V0ZCMTB1dEFILXZVdFlMNnNrVDhMQktBSmszTEp3TjRnbmxOcWJwZExLa1B5VmZ3UFF0a0NuQl9rUTJSUFN2OEdWazR4V0xjcEpJZVl1ZHpDYS1MUmdQTmJpSVRJRnI0WHhiUQ?oc=5",
+   "source": "اليوم السابع",
+   "published": "2026-12-11T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "مواعيد قطارات الإسكندرية والقاهرة اليوم الجمعة 11 ديسمبر 2026",
+   "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxPN2kxbExocThuWElSLThvTFdXQ0ZiRnZhV3h0ZzFiTlVxYVd2OHl3eU03Y2VIQzh2NzZ5RW9hM2tSZjk0YmI2WklBQ1pjU1ZCYUFueVdjMkZaYzNUM0dEOW5LRmMyX0xkV25GVThuU29IRHo1MkZQWVB0U3RuaDZGYU90aW1jN19DTkdEMVBmMVZtQnU1a20zV3RDLXhNUnZjbG5OTTB1UVVxRjJraUs1dTF4TnRsLXMzd2N6enJJeGg0RFZwZVdUUU45c3BIR05QMWhuUHJ1cHVDa3FJOFNidFBTOFZIQ0RhcEQtUW9ZTEpFTVNzM0tER3lRUW5laE9IOUx0WWN3dGdaV0VwTFBMZ0RrR2tzTTcwckllQzk2YXZ3LXRqRHQtWnhxaGhZT1ZlbTVJWGtvZUVNZng4bmpFcDhTcHQ3S19QSW9KRDR6ZU1ka3RJSERRUzJvM1VwWjhxZ0VWUWlLR1kybTFpNnVQeFJkNmJPNmVESWFqRTh3OUh3bXNkN3c3MUYtaC0tMl84Ry1zM0EzUnA?oc=5",
+   "source": "جريدة المال",
+   "published": "2026-12-11T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "مباراة السكة الحديد ضد الداخلية : اهداف المباراة مع تشكيلة الفريقين والنتائج : مباشر على Winwin",
+   "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxONkhqUlVrYUtmQ0NMRHFraktOaE1QeDBxbk55WmlKSzZlWnBmZGlzMmZHZUhZN1J4d296S25xWE1MZzJnekgwUkdlUmtjMkEwUTZtSkxkT1kxV3RtSm0zdFh3dk05aTIzMG9FMFhfLUJrRU9UaGE5bjZpTVdwVXlsLUswNW1RYVc1QkFpTnZ4X2ZRa0syNDFQM04zVzY1ZHdjZUMwLUlucWJMV2pteUFHQ1ZId1cwQjVfY3dPMlRvQTZNWTNPRlZvTXpmQWM4VXdkaXVYN2M3Mm9wU3o0dm5UcXVOMWJ1Q0xxQTJrSUNkVWUySjNYeWptV3lzcDREdmNlYUN5cmE3MWtEYXhuczNHU0hTNllvMWRaRlhiN3h3RFRTS1dGcHk2ZTFWbmFQTFV1d214a1pfQUtBREYtbFJlUlIzNFhMVnZWUDViWW90MmtiOE9yS1pKUTZn?oc=5",
+   "source": "winwin.com",
+   "published": "2026-12-11T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "نادي السكة الحديد"
+   ]
+  },
+  {
+   "title": "بعد زيادة أسعار البنزين.. رسميًا أسعار تذاكر قطارات السكة الحديد من القاهرة إلى محافظات الصعيد وأسوان",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuc1pwc1c3YTBKZjZmTWJHOVp1ZUduTnVJZVdWc0YtZHFyc0xacnhzZ1lrRWdpUmpSYTZKQ2c1ek5WY20ya0VrZ0JnS01zSHphTjZiZXdER3JITld3NXg0?oc=5",
+   "source": "المصري اليوم",
+   "published": "2026-12-10T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "هيئة السكة الحديد تقرر عدم وقوف القطارات بمحطة الكنج مريوط لهذا السبب",
+   "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOTlZ2MHlyQkNOLXlkb0xScjllS29GNk1aX1NDeElDVU9MUFliTTNwSlhGUkY0ZzBRa2EzMWtCNUxhTW5ZZWlHX3g5b0Y5Y1JyR0NYcHBaY0JqZjZ3Q1NIMjkza213OHRSLWxOeDJ0MkhzOVcxSlhPTzNlQmNqREQwamlqRUhVX1A3NUROeWU1aHRJcGVacC1feXRIbFpRVnNiQnJoeDB4RmplUW9WUkJudFRkSWlKcktQNS1DZ1hUNDM5S21ualNtbXo4SC0zdFVCWERndEd6QjJNQWRaek5BNXV4ZkRscWlaY3ZZU0Q3bmEyWWY2NHpEVFBnc3FWY05iYnJUTlJORGRCRzNnUGV0ZHZjaEl0SkFjWW95RGl6Vzk1MFVWTzkzelJYaEx4cDE3cDcxcGFlRVVMOHZBNDJaOFhDWk44Qjg4ZUFHQ1pJb1Y4X1p3c3RudXhKVDVrdw?oc=5",
+   "source": "جريدة المال",
+   "published": "2026-12-10T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "تكنولوجيا تحكم آلي وخطوط كهربائية.. أبرز 5 مشروعات تنفذها «السكة الحديد»",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBoTkJteElYWFh1UFpzMDNhcDJpbG5IZHVvb19kbnUtcnpmSU5fbm0tekdrdXpKa0d3R0FFWGVhcFpJb1lVZUZYaFNrTGlla1lZd0tIZnpjWkhVS0Jk?oc=5",
+   "source": "الوطن",
+   "published": "2026-12-10T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "«السكة الحديد» تعلن تشغيل 136 مزلقانا أوتوماتيكيا و34 برج إشارة جديدا على خط بني سويف",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1PdnZtaXdBNUFCMGlZcXJmbEh0dzlJbkQzUFFLdkY1Zjh2THV1SG8wd0dPQi1CeTlIcG1oVG1xaWpTaHdzWG9OSG8wZVEzbDI1UkpUV3lYLU1mRW9I?oc=5",
+   "source": "الوطن",
+   "published": "2026-12-10T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "السكة الحديد: من الغد عدم وقوف القطارت بمحطة الكنج مريوط علي خط القباري/ مطروح",
+   "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxOdlI3cHlEUW0wcHI0UDZuYkF4RUtHekVkTEJ5S0JabjN3TG9kOFNIYWo3cmxRakRUcTNjUFZFNkpNalowZ0txVUxaZTlYQWdsYzJjWWpKR2tNQjd6Tl84Y2hrT1V0NDZ2VWRPUmJ4allhSFpnZWcwYUlRMlBtLVJsLWZxVWVwb0U5NkRoeWM2VWNpR3lvSEg3RUdTckVyMlVRRl9RV3Bad1hzanBmbnJMVUtpVGtBQUEwZHpJWTlRRFlNaVBzOTVVUHF3VXhSUkI3SkJsc2YwX3V1YVBCbW5qWUNmWVc3R2k0TkZ0eWp2SVNDM0lYOEh3MUp6clBEM2Uyb0FBYzFLWFBNQjdteEx4ZWZtRDc1RUIybjZMQUExdTZqZzZtNm45Qi1sTjFGSXJBd0lGZmFhcHo3cTFwVHJLTEZncHNrV2dnRld5QTd2Y01JT0N3YzJINDlmVzBlUzlkaXpqcGN5aDFEZE43aHZKaEtOR0dfMzRBZjN1Z2F3S00xUGt0OHZQQ3d1S1RlT0hSY2Zfa3k0Qi1JTXlBS1JMWlhwTFNRanlGVEVWNF9hSFR0TWI5ZG9rQnhOZTJkbmdTZ2hMaEdOSXdhc0xCLVF3SVBqTlNRQzFTaUx3bXZmVTYxQjNrU1hMQWlDWEYtcGdYSUlrdmJnTDhfekN3YUM4eE9UQzNZSk1pOGZacHBrTVlzaU1QZ05kMlBMempyTmo3dXZPSmctQkl0QTBnZ3o4bmFOZmoyeTVvTTZneHFMY0JqSWRNdWxTQUF6SDBIS2xtM2htakM1QURIdGw0eE8tTDZHVXZKam8?oc=5",
+   "source": "الهيئة الوطنية للإعلام",
+   "published": "2026-12-09T18:49:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "قبل غلق باب التقديم.. تفاصيل وظائف السكة الحديد ورابط التسجيل",
+   "url": "https://news.google.com/rss/articles/CBMikARBVV95cUxPVkFPR0pMMkE2ODVISHJRTnpkMW1heDA1OGdLTWI0Sm50b3lacUZDd0hIaGlxQ2MtcllPeHBVWnl0bXE5M2U1RnpaUjhlZjlNWXJ5UkhTQUQyaUF0NVdaTlJ5c2lPRkt2RWdLbEZwNDZ0bkJSNFNtSmFtbld1Q2h5Y3JYY3d4S1RZNTRKVEd5VmZ3T1BwTE1HOVJMY1Y5dmdtQjlMMExSeXNQZ2t5ekF5c0lqSVg4UEJZeWpaaFZidVJDb1lXdkU1U2x2UV8wN3ExeVFra3NFOGM2ZDh3d3ZYQUFKOUdZWDZIck5rWS1wQnpQRG1Bb09pUDU4WDFuYVBxSUwtMnd5U0RxRjAtLUhleF9PS3VnTVNKYi1ieGtreENfRW14eVdEbGV2ZngwNVFPQU5OalJNM2MybjhKd3ZVVUxkNm5lalMxTTlUZ3hCa2NsM21abUprZEExX0Rrb2JBNndyR1ZDb2g0cXRXTmZseTItTHRZTmhpVUZXOG42dDh3eUFEZEVvNTZRUHpTRGFjU2xpOTNRUHlNbTBqSVMzdlFlYVFYUVlnVVJ3LW9ubjBEYl9qWjdiZ0lDMGpfVlNaQWI2UFpJNEc1QThoWHJJMTRHY0duRWc1SWd6bHR1LUgyeERmOEMxY01ueHduenhVajNab0U5X1o3Zy1jMzM1Q1lvTDNIRTZHWktTNnIzQzDSAZYEQVVfeXFMTmcyMkVmUklVUUhXelNpQVpfV3JyRV9RYm5kbkdOc0pTUDRScl82dlNISUhvQ0VCSm94Tm1LNWotYTFWeWF4SmNRMDd5OWhZRWRCbFBndnV2NXlhb1FGUWJsOGY4dmx6QkFIN0xLS2NvTHNVd1FBanpjSDZ3N2pVZ0h6WFM3NHQwRk1zTGJhMWJHNzlEUFhJSzM2UFEtMGJ4QlY3Vk9lMVpXdTBVRWthRk0wNUlJUHJKTW04NUU4cFpfZ093YlBnMFczNUhaTlNNbXRxamZFSFFGQ1BVSVFrQVN4d3VFMkJjREFfY0dwb0dyMXh0N2RGV2dweDNwU19tMFFDRWRMMmdwUHpuSzNWelBXWW56dG4zb2o1QWMwN2pPV2RPOEtiTmpuZGt4VjdVdjN5RHdFR0hSNXZKQ2FBZUp0OUdac1FISkVDQ19hRTR0RUV1bVhLX0RFWTMxbUNiaGJBWjdRaW9tR211bnNEb0FnNjFsY29DRlR6ajJYZVh0QlUtX2prbVdtLW5XdDlTUkF1UU5EazdXNkk3U3dfX001V2czbVhlalByaUJZZ3VENzZuNVVlOHRZTTBBRzlSSXBqekR3ZzE0eDM3MVVBSGFSbUdlUERpckxJQ0tNd2p6c3dGM28wMFlyQ2RneHh0M05RNlVfTFhRV2VYak04d1NUVzM4WnVfN2dLaFlSeEFTVlZ3dTd3?oc=5",
+   "source": "Masrawy",
+   "published": "2026-12-09T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "السكة الحديد: عدم وقوف 18 قطارًا بمحطة الكنج مريوط اعتبارًا من غد الخميس",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBOSzhoazA5SEFWLWM1c1dxRHBMRWVrbW1yWmtSTl9CNkJGbmdjcFliWThUY3g4dXQzeGk5MmlZRHc1WWNOVXU0WUZTR3VOMEQ4YlBpUHln?oc=5",
+   "source": "بوابة الأهرام",
+   "published": "2026-12-09T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "آخر موعد للتقديم على وظائف سكك حديد مصر الأحد المقبل",
+   "url": "https://news.google.com/rss/articles/CBMivgNBVV95cUxPeDhwVjVHRFdvbFNXbFVrZ2JyUmVqVlBWekJidjVaYTNqX3p2OE45azVTb3lGWl90NGJXN3NHR0NlOS1OQTV3N1hNX1dfYmE3OG15UlBNa0dBMGdob0JIZDhIREI4NGlKbFhJZmxNZGM5dERzdU9BRGV5Yk1HTEEwc0VXbmZoY2duVC13amlHVmFSaFdmeWpVTlowZUNKb1RWYWpRNHdtYXpFM2NRNzBTN2J2QVNjT1FEbjAwUGl6NmptZkdjV3NmRjQ4Y1lROWtCanJVV3Q5QUZxZ3RVN0pvc3Y3OUkxdEw5WDEzUHE4dVVmVDNGZk9ZOVlGNGFRWmVMR2hPVG40RGNxU2hYbTdGTTZFbkE4UjZaZUprWDhBTWF4QVd1dHdudElUd2JGNnY2Qm1taFpTaVBadWl4alJEcTltbTdscWZkZk12RENpZVRDSmV3VjZNRTRQcUpTcllmYnJCM0x5LVh2cmwtc0tlRTdsajJldk16dkV3ZU5lS3BkeDlYRnlTZENqbDhCM0ZpRHhHb2JlV2JMZkFmMWFPUVk1eFRLWVRUT2d3SlRlR1dWTGVUdHd3QUFuQ2Nxd9IBuANBVV95cUxQNFhDUzlJc2dIR3FLZEpFdjhkUF94eWktZVlLYm1FT3RTdkVJRGNDT1cyODVXell3SzBfbkdEU2paQUFpb1hab0dybzJEQXN5ZVc0WmFBYWZEaGlqdlkybWVlODQzQVBuclVsazQwR1RyRGZOVkZ6TlFuc21HcmplS1k3Ums0d0xKTzNBVFpSRm1SQ0pGN2JzbHRYMTIyZ1lPOEwzMzJIUExEOGRvazVybUlkZ1hELWtQSFJfVUc5dHh0VDJOY3ZqNEFGUTJROU02YkZUVDBGNzczTkZzRnJIemwzZDJTRlNITFNUSjIySmpoYWZNSTF1dC1qUXYyWWM5bVY1bEpoTG54cHNpdjhaRGZqcFpsOFIzTmZrNURqWnlnZXdNOVF3emg5MG1DQmlEdHJBalhOSUw4c21WbjVCRGdmUUxqc3JMMndFdXJXbUFIVUk1X3o0cDFpeUI0WGN6emhFTzNRSUF2elpoT1dxQnRBeWl5aW4tYjFXd1B0Q1dEbHoxZDZydTcySUhPWV9UTzl0bWRYSVN0N0JIRFFHRk9mSnNMN2lMemhTZm1VaGQ3TGM5MHYtMw?oc=5",
+   "source": "اليوم السابع",
+   "published": "2026-12-09T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "3421 وظيفة في السكك الحديد.. قدم الآن",
+   "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPSDI5RHozTmFBX1VKSTE2cXZNSGFWcDM5UmJqb0l1R3J3dWl2ZDZidkgweHp2LUE2eDd1ZDlxckFvRHd6dmlHVkhzNXpXVU9TMWw0S2NMZ3YtQlA5NjNScnFnczNLRnhUbkJGbzhWcG5BMGhqNE1ibURUVXJYQUw0WTkyaVZtUUo2UERnOUdqSGMyVEZnZU5TMXRYU01FZE0tbVpqNmNSUVhuQ2VneXV3TEVVN0pUTUh3VU9JMlVFZjF5bURpRi1FcXo4eTNaNXFNT2xBTnJuQVd6UUFDZUZ4NjNSX3dlRFQ4NHMzdEZfcXFtOHc1aVVmWmZ0R1g3Vi02and2dEtUeEtoNjJCaEdVVUtWM1UyVS1faVdfTTkyb0ZuWXNRMnlDbmxWVnk2U2ZDdHVWMg?oc=5",
+   "source": "بوابة أخبار اليوم الإلكترونية",
+   "published": "2026-12-09T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "السكة الحديد تعلن تعديل وقوف القطارات على خط القباري مرسى مطروح",
+   "url": "https://news.google.com/rss/articles/CBMiqgRBVV95cUxPbG4tRXgyNEtnNlE2cGpua2h6cGFXM2c3SG9samxSWHVYNWN0VnFnVjBOcXp2cy1pOVhZa25qem1FTFlKaXRtdVY0eGZDTERmSGhoNFFqcWQ2WFhldmJUM1hPYWh6UXdndDZ6ZnZnMXhnYU1TT2RRUlQ3d0VGVjRmekVhYlhwU1VlYTlJLXg5RFB3QUlqR1NtcndnZnJKYXhUeUdDT0EtWmFYS2hTa3VzR3JnVTduZWNfVU1CeVdlWUdLNjVEZG5fN2VfbTVGNzJXZXFPbzhuLTFzZWhtaEk1ZXd5Sm02MGNyazR6SnlvaXVpRDhGLU5DVGlHT1RhNnR2YzRhZGg2ajh0M0R4bVhGUEllbUtKRUFoQTl4a2RyOFRKbnVvV05xYVQxR1ItUFI2bUJEVnBPcVRUaFFJRmVGeXFld3VQYnpOWkNsUEl0MWctS0JkQi1Dc1ZlX2p0ZVVickh5WnJRRkgtLUl1STk0Z1V0Xzlqa1dta0tBUXJtMUliOVZlN2ZQS0VtQk8tbmdwNEFPUTZUeU1lSWs4eE90MzBqWm9GdzVNM3U5Q0dkdzZpVnZ5RVh6bUxzQUJNNk5wS0tKMldlME1jdzExbDZzU2lsbUFhenlGaV9GU0Q2c19WY2tiZFR1c1JBT1VBWm9zYkNmdjA4aElGUXRWV2RHeFROdHZtQVowT3JmQVItMWxTZTZ4LXNwYmtYTElkYTlSN0g2T3lYUDlHUdIBrwRBVV95cUxQYzdtYUFZdXN3VF9uaGZuajJWYTFJajFHNlNCMmNzUV9PZ3gwdVNCUTFXWVI2a2I1SE1qbDhVak9taHQ3WGk0cXJsMzR1Z2c2SjVuSWMzeDIyRjVUWG9jUzZaempmejJPWTJ1QWlEUG16eElxRE1CNVBPRHFUUnM0cmNFUDlKaEV6NXNwR0tIRlJOb1RRdlFTem9uTDg3Sjl6dXVDaXc4amNZbGZaNVdGMUIyTkRiMi16Zm1PaGdUWDdfdWd1aEdfSVppZENLZzVxM2RaSUFIamdvQkJ6TklXWXQ2Tkp4VFIyUGZZblF3WXhHSk9pR2tES0hmOGpIQ3NaVU04Vm5IUkRFRTA4THMxUW1fVFZ6N2Z2YnlyTmhWSUdFS2FIbTdCaWd0SmNPc0RacVNjbEdhbG5nNF9pSzhseUNTczcxWVJoeHg3QWQtQ1ZIbDVldjlvOFJXMzRyODVWMndQWnJLaERreWJaRDBtN2RvZGY4NWJZRnNrUGpLVEpSVDFHZVlSeHBpa3JzS2JRaXQ5bFRleVQ0TnpKSm9iZTBvUE5lWkRaX2Z5QmYyb0FnMFVJTkI1WWVSZ0x5X3pUN3lGZ0d4anNKSFp3U2t5YXBWVXBxYVhFZmJWUW45OXhmSENvektsZzhrT09pc0w3NDl2dllEZmpILTFVRm5kWWYxRFYzaGJKalNKaGhvVTFhY00yVExvUnJSZUV1MjVyOWdHMzIwUmxhejdhOGJz?oc=5",
+   "source": "Masrawy",
+   "published": "2026-12-09T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "«سكك حديد مصر» تفتح باب التوظيف لـ 3421 كادراً جديداً.. تعرف على التخصصات ومواعيد التقديم",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4yV2s2OG15VzRVS1R3QTNkLTZvWlRQYVZuRnAtM3FDb0gtbk0wNDdoODAtYXVBclNwRThEcjdNZk04WnRTZE1r?oc=5",
+   "source": "صدى البلد",
+   "published": "2026-12-09T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "وظائف السكة الحديد 2026.. آخر موعد للتقديم على 3421 فرصة عمل والتخصصات المطلوبة",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5Ld1EzbEs3RUpZVU5XY2tPUjNwTFR5Q0hnUndHeFJFcUFHYkZUY25rcTNJVV9vcVpUVTFJMlVESU9hM0R3T0Jn?oc=5",
+   "source": "صدى البلد",
+   "published": "2026-12-08T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "التقديم ينتهي 13 ديسمبر.. بوابة الوظائف الحكومية تواصل استقبال طلبات الالتحاق بوظائف السكة الحديد",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SRzRrdXZySjU3cHZHbGJCbk1OczhNMlBTcDlPalVTY3BrVmdWbHVZZFFoMFp3cTBaSWVnaUdDVWIyYkRCa1dsYzZDY2x5bkR4dmJucjlaMU9Mdm9kRGEw?oc=5",
+   "source": "المصري اليوم",
+   "published": "2026-12-08T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "فرصة أخيرة للتقديم في 3421 وظيفة بسكك حديد مصر.. اعرف الموعد والتخصصات",
+   "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxQR0Q4Z2Z0cEJYU1RtSDlfOUhVd3FFMEJlWUpvTGliMXFoSm9OeGpLYVVFSl9ITWIwMkxoU2ZCYWpYUURHNjRSMlVaVjM0RUZ0WFVORXVJQ0FWOEFvVWtWZnBhcERmdGx1MFNqVVQwYWE1Q0Fabmp5UDNFOG9ZWG1nbm9ac0g2a3Z0el9MRUlZYmJTcHpyZTRQbW9XUmF6TW5ZQWR4LVZUSkZzOFZFeEdGWXpGWnJIRWoyQlhBelV1OVVIUVVUc08wWWEtY3ZHdHpDb29jaE5DTGtDdW0tTTV4SkpaYU9Hd0MzYVJhVkMwVzZoSVVEVjEwel9wbm1OV2t4ek8tU25uaFZrckhVMEU3QTZWbFFUTnVNenVJUm9iT183eG1Cc3pieVlPT2FGU21yTWxKc3NESjZ0ZnRmWTF3MXkzQ0YwRjRLaFhQTnUxMjVjTlNoQnJYb1pHZW5fTXRMdlZfeEpGUnVXZVZxN29pVk1zRFBtRGdhNEd0SWdtQ2NaYV8ySkQxWGx2NWEyd0RackJOXy0yX0EtR3fSAZYDQVVfeXFMTXhVQ2ZxS0V0OWZ4SG1YcG5UeFRFa2hWQ0dCUVV2M3pwS1pBSWd0TW1yMXZuRldJNDBkNC1vNGJqdllBeGo1U25ORmRfMnJCSk9GWDdXUlZocjZueDZyeHJwRUxBam9tbUxwU1J5QnZ2c2dydjd5UGs2dERLWDBxa1JpZEhaMmdPRFg2eEdfYWxjNUpLaXFVMkFpNWJaWld1czhyaHBlRXpHeW9GREpINTVzRVhqSjhVUGFtQmM2Zm5GVGZXZnltbGU0Um1ubUQ3M3h1MndwX2lIUGRFYl8wWEYzT3R5RDhjVzB3eGtubFNCbzcybjl3QVQ0NFVoazZSYW9SZ0FqcEFxWkVvZ1dDc3YwZDd6R1N1U3d3NWtFM0JoVDVLbGE2ZExyRmE1TFhfN3diM00wVEdTZTVxdV9pVUhlVlVyWUtRdFN6Y3dXV0VUNkRWR3BwdDJGYnlfazF2Smxwc1VIaGlsSFNGaW9hZGVjaUtOVWtLTnJPdDRMRldCeFIyVWoyVEtRZ1YtZTRGVkRqR3BCQQ?oc=5",
+   "source": "اليوم السابع",
+   "published": "2026-12-08T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "وظائف السكة الحديد 2026.. رابط التقديم وآخر موعد للتسجيل",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9mTFZmZEIyOG1KOTdYdFp1ZWVvNUZxNkhLemZyMWpUbUc2WTZxTGxHc0t3ZWN2U0RkS3dVZkE0bm1ibVZZckVsMw?oc=5",
+   "source": "https://www.elzmannews.com/",
+   "published": "2026-12-08T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "وظائف السكة الحديد.. آخر موعد للتقديم الإلكتروني",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMcGVnZi0zdFRBTUpIcVdHRTkyaXdGYWFzaGYtdlprZXN1QzV2b19lWXdDMGRyMkdMdWlRRjZTVTRsc0F2Q3RTUVF5OVRwVTlJTWlLOHpUa3F4R255?oc=5",
+   "source": "الوطن",
+   "published": "2026-12-08T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "30 دقيقة تأخر في حركة القطارات على خط «القاهرة - الإسكندرية».. الاثنين 7 ديسمبر 2026",
+   "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPeWNqOGt0cy00SE0zWEdldEJqZjQ0S2dGZnFwN195VWFuQkhTaUFoZVZKOTR0UUFaR3hTWFNOaEtxc0t1dFNISTJWc200QkQ2X0ljOG5XQ2l6VmpCVlBkQXdjeUtmLVN1bzAyVjE5NzFWTnRubmdkM2Y0dUV5dGxhNGx0TmJ1QThtXy1Pdklrc2RnazItMndqby1xZzlsX3BiQmx6TFpoZHZJRktuTjRjOElNOC1MT3ZRdUMwaFdoX3NEckU2UFpJdl9XMGFyd2lPZENlS1ZFdmxMX3ljNWtEdUpPcC1iQU1tanRwWjhLMTUzM2l1SS1SWDhWbVB3cG1KYkg1eFJIVnd5ekpZMlZLd2dncDdGaGxodEtUQkY4X3dLd09vcVU1dnRJUzRPRnlEOTJsZ0kzajhfbFlCSDFqcFdfVzFlVXFBay1iX01tbzdJUUltRVhtWktSSUE?oc=5",
+   "source": "بوابة أخبار اليوم الإلكترونية",
+   "published": "2026-12-07T03:35:49Z",
+   "via": "Google News",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "السكة الحديد تتيح استخراج اشتراكات مجانية فورية لمرضى الأورام.. تفاصيل",
+   "url": "https://news.google.com/rss/articles/CBMivgRBVV95cUxPYkpmVjhtZFJrX2ZfekpFUXpRWWVCbWRrVVRRQW5Zb3JKeWhWNWROYmhiQmFCZmdOTVR4aTRyZjFsQ2NBaEpQSk1jMF9WQ2JVU0pSUTJDSFh5Nk5PaTNWcFkwcDc4OUwyM0MtTDRUM3NJMzVfRTk0N29LZ0l0bi03bl8xUkp0U1YyWWhVaWExMnowYnI3OFpmU0ZGd1BIM3NOVWlERW1Sc1cxMUllUWg3MHpncy1mX2Viak9ZdzVZN3BuYnd6SEgwQ0RNWm5jS3B2N0ZYYXZvb0xGYzdvc3lQYU9sM2RjQnNpckZlb0tUUG9ZSHJuRnpNbHp6ajNUbXRZa2lHM2hmNHBIeUFVQVZaVllScXlZYWtPNUV0b0FFRmNGWURYV185X2R4U1IwQlBFU1pnT2Nyd0FwY1liZjN4eExHdGZmUVY2dlNWMjgyQXBVcFBnOXRqclp2NnNLbFplM21VSWk2N005Q0tBZ0tvM1pXMTdPNzJGcTEwVGJKMk1ZcERnMzlmdmdLMXE2TWxPalMwM20tWWJMNzFwekItcHU4ckxWMWdTSmZlTlhNWnVyOTlnNDJLVE1aYTBKc1p5NmQ3LWFiaXd5RGJmVV80ejh4R2ZpLW9HcEJLSkJKLXdnMmtycHhRdEdZdHVXZV85STFDZlgyT3BxM2puZG5Ja2YtajAxS29CcXpSZFNISVBQR1R6MUlKVEVlZ1BIbnQ5MEZYRVlPbjVvSjcxb3k4Q3licFFBdk1yNkdzQ2RR0gG4BEFVX3lxTE50dzJFemU2NWJZcWdVMEtSVmFDMms0QnBfY2hLQzdjRUZrV3BTX25DcklQUzlwOVk1LTlvZDl5SEh3ejZySHpMQTkxYTVNTWlrSWU4cG9TRkIxQWZnYjIwbWtGQTNXa3o1aHU3NkhaeEVNakg1cExrT2o3SUNaRjZ4WnN5WUlFVkYzcVExMFo5VVAzTlRYMWVnVWRSZENiOUUzODBGLVZyc0hqcDVmNDVGLXJCSEE1eG5JbnZha1RLUkw5Q3V3U1pNU3FVaUYwNkxFYVpqWUZpNTk3b1N6WnY0R3dmNXJMakNoUDRfR1BoMUUyaEFSU3dtbmxLTzFmYUp0cFVVZDNmVHFoTGhnNkhmSFNNYWVMcUF5STZleERxVzAxSG56aDNsVW53eVdfNHVnUko5UkxZRWQzMVVxQ1RZeHZ0YTZlcEZEVXR3SkpBSlRyMVcyZFZzTElGMHB3SmFWMDA0VWE4UXE0OWJWTEJ6eXdCTnNyOXlRU1phQWYtNWhTSU93UlBzeC10LWRRcDdrUjVmd1dYakl4RXR1VG9waEM0VkpXWlJocXVodWMtT1lnWC1Ud1Y3NDl5TV9TR0dOcW56NjcwMGliRFZlU0tPN2Z6OWo1dVlCc2twZ0tzaGE2cHcyUlBqLXpkS1FoYk1qSW11YlJ5MkFFbTNrUDZxNDJpRmVHY1ZLNklXVGtHdTB6SnhabHhWcjhoVVFGYWdNN1NELTV4SzFuZ2Z5dDJXdkRmUTMwTjg?oc=5",
+   "source": "اليوم السابع",
+   "published": "2026-12-05T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "تعرف على اختصاصات هيئة السكة الحديد في نقل الركاب والبضائع وتطوير منظومة القطارات",
+   "url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxPY29QVzJWWkFIUlhUbEZRX3pMWndPUnJZM3QxR0hSb1otaVlrZ0FCVXhGTnRGNG1vQ1Vpdmp2MWNUZ2FiZ2pPcGFWN1FuMDhuWVFoWVlRTWJPeEVyTlAzWHZISk4yVWE5VmpBNVJDUUF3WXdJRVg0dGhTR1RjYnc0ZERtUmVZYUpVQU0tTXBuRlBRR051SW9tS0pwbFhReGpOLVF0TzhSSEpkd0p3WHBfZE1uSVBpV1U0cnlHc2NMM3p3NlJtaEJ6emp3b0xMZEVuVEVPWFMxS3lvN2FzVlgtSS1TVVdDbVVnTXFNRld4cmEwZjdiYkxZT1JLLXFTT2U2NGVDQU1HcTB3NzRTbFQzOFMwZDljWGtqTWxTclpySVZSRG82TnYydGJRdmFsRS05eDBCTXFBQWl0aUtLWWNpWkkwcHZrTzJzVk9OQnFlYWh4c3Z0MXBmVHF6bUp6Tm5uYUJ5c2NVamtRNGlacXVfcURlZVUxTEUzck5HMzNzeXliY21VeU1YNTVWOERoRDZ3Z0FOLXZNOXEzZFpmNWVTVXZoTmNXalNMRlotS0dmM2Q3a0gzUTV3M2NnbUdNbEhJdjZCUERMMGYzYWNENkhiYXpJVjc0cFlqSkJsV0hETzFTb3g3RUxfZ2QtZ19Bd9IB6ANBVV95cUxOQXQ4X3hHeWxmNFhVQVBsQUF5cnZ3OVA2WXBnWnVIRFdyN2g5cDRIcHRGVnEwS1lzdGNtU3ZzbHpMcldteGhEaEd3Z3ZZMk9taFhvT3R1RkVLY3ZpV3NRSzJtblNCYzBFVG8zWnA4VVphRk16RzBmYmxOYmF0Mmh2cU5ja1MzdXZzOWNaUk1sOUJ5VDdWVjNFc0pGVXpvQUhmTFVfRVhVSVA4QzdWb285TzFSdmZTS2NZSVotaENtZ2JOY1RIeEdQUF9fdWlwNkxJNmNHbE5GeHVjZ0R0blJWeVRTTXdqZ0Rrc0RQZUpiUFc5WFUxVUROLW10UzdfNmNFOXI2QkhweTVYYTBLdjgzZG9WR0pFUG5laFV4QlAwMzhnaFpiZ05Gd0owS1UxRWpFOXR5UnNEMkhYMEVIMTRQNlZidjlsYXJsakZoNGhMNEZjTUx6a2R2aUg4Y0dQTnZaOC1IQzE3VFhsQ2VMZVVRckNzWFRGX1Zvd3FrenEyLWZRZDRNVlNqNFUxQTcyNWtQNFFWYkhla0NrRVlIOGNrYXh5VGZwT2Q0Nk91OWhOVTIyZldIM2wyd0loWDJfaDd4LTVCaGwwaExQbXZkUmp6d2NDQUk4cTJJUnNTNThBLXg3Wlk2N3Yzdw?oc=5",
+   "source": "اليوم السابع",
+   "published": "2026-12-05T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "هيئة السكة الحديد: تخفيض سرعات القطارات حال حدوث تغيرات في الأحوال الجوية",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1ZMjNvZUI4U2hnNHFNSWltNHluNW0ybTF5NVZlZUIwMnhjWWlmQnEtQnE3YnUxXzh2c2V1TmY3TXU4dUVMbVE?oc=5",
+   "source": "القاهرة 24",
+   "published": "2026-12-05T04:51:43Z",
+   "via": "Google News",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "وظائف السكة الحديد 2026.. شروط ورابط التقديم على 593 وظيفة",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9qTFFKMWtSS1F6aVo0QjNNRGttTUtVU2RfNnJPaERhOG5tU1BncDFhNFYwanl4NE5ESF9LUlN1bVZWbkt1NXhB?oc=5",
+   "source": "صدى البلد",
+   "published": "2026-12-03T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "تخفيض 50% على التذاكر وعربات كهربائية مجانية.. خدمات «السكة الحديد» لذوي الهمم",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE00dHlYM1NUSjVacUdNS292VmcwWXpleDNrLUptT2tMVThrS1RnaDA5UWx1WnptdUhyOG9CcndtZUozeTk1T3ZHOFJTQkM1RzVhYkcwSnIwOEE5T2tN?oc=5",
+   "source": "الوطن",
+   "published": "2026-12-03T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "المنصورة يمنع لاعب السكة الحديد وشقيقه من دخول النادي ويحيلهما للتحقيق",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zMGFMOWxZbDVEd196aTVpMUpCMUhidjBrSlJ4YkNwa0N0b2tGdjV6NW03NXJmaHJza2xYTWVLZkNhUkM4Q1lNRXk5XzNHNW1Sc3JtZHhLZjFpVkFtU3VZ?oc=5",
+   "source": "المصري اليوم",
+   "published": "2026-12-03T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "نادي السكة الحديد"
+   ]
+  },
+  {
+   "title": "قبل انتهاء التقديم.. هل يناسبك أحد تخصصات وظائف السكة الحديد الـ2666؟ اعرف المؤهل المطلوب ورابط التسجيل",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaYjRQTnFURGtubUZuWWVIblcxMURCeGRpSTBCdVdTRXZlWTlZMnVGUVZNWEVTRGtJcjNwUmZYZGFnY3haOXhtaW5vbms4Q2hCUnM1cER5a1hYc29SQUdN?oc=5",
+   "source": "المصري اليوم",
+   "published": "2026-12-02T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "​سكك حديد مصر تطبق إجراءات السلامة وتنوه بتأخيرات في القطارات لسوء الطقس",
+   "url": "https://news.google.com/rss/articles/CBMiwARBVV95cUxNVHY1UXZiNFB1bEY4Z2sxVmlhZ25pU0dtLTVkRnBPeFdfTXI5Xzc1NG1vVnl2encyM2Zpa1dVWEJrRGg2V0ljSU1sSmxjZXk3SjREX3FiWjhJaDNOSHpBZFl0aExqYjRMX2pnYmRnSzlaVFh1VmFRSVRlQ2xQOUtSS2c4MlJzblpQZmtCNHFNVnk2UmE5RGN3cFd5dWQ3cTRuZjViNzNpcjVyWVpld1N2MF9xRGFZUXpqd2JlYm5QQ2wyYUE5OHJqS3dpVDAwa19pcllrLXp0bXBIQ3Q2Z0M3dXMzWG5ialR2aXdDNWE0RGg3b2dQQndFSThkejFLNHo5TlhwYk5vcnppRWZDUzJ2RmoxbFBIVjVZdG5UUGR2djF0SjJwRnp4ODMwWm9RaGdiVUJ5V01pbGl5N3JqU3I0ZklsZEhzbEpCNlliVkpaQ2VsdkIyWmlOUm91aTNQTTl1TWRKcGxiY09ZVDJ4QkNXSnVmNzBKSF9fdXZZazRGRWF4RVlybk90NC1ydWRvT0ktZnV0M1pRb1RPelp5aVhGenBYcllQUUF2Vzdsbm8xajlZTFFEb2IzX29MR0F4LXFONzhQSEdhd1NUMkZqSjF4LXM0VzFTbTRscG9maWNNbEhrSzB0SUExQzJCcUhpeTI3bWZBX2tqUlZIZks3b1pBZ2lIaXFzUG9wLWstbWFKdlhJd2l0am5mVHp5dkxXOC1pYV9LX2x1NDVuRUp6ajFRd0dGVmZWQW9KTFRCa2FOMG8?oc=5",
+   "source": "مباشر",
+   "published": "2026-12-02T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "مواعيد قطارات الصعيد اليوم الأربعاء 2 ديسمبر 2026",
+   "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPODBMWFpibWZRc0hUM0toYi0tWDFjS2xLb082bXFGU2pYYmtTSWxVaWJnUE9TY2FTa0gtQXVrT1RISGFGRHhNS1FFNW5Jd01FdHlKb2tHUVZ4TW9oZ2h6c256Mnp0YXIxRGtieVgyVGtXMkRvdllJY2diLVQzMUtoWjJFcnhRYXd5U01oQXFXcnNwb2Zfdld6VlZMNXl4czBFbmVSMjJRM3JTN1h3Q092R05Ub0ZZakFQOWY1UVNoRzIzTzJUcnMwdjRBNmN1MGh1WU1HczJaWTNBbTN2ekJ3ODBJNXlCQW9PRVkzQU4xQWFaRXUtdW5BcGdvSWMtUkJuRDYzWFlLOHpnYndDOFd6ZHVaNExjN1NkUEE0Mld3c195Smp0eVN5ZlA1OV9UREFqZkJhS01nMlRDWGlmWEVOQWNZZThiWTJwZTJodXVock05VEhLY0U3U2ZnXzJoeV9TM2NQNDNXbk5kNUo2WmFSdHVVdXJXWms?oc=5",
+   "source": "جريدة المال",
+   "published": "2026-12-02T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "تخفيض سرعات القطارات.. «السكة الحديد» تطبق إجراءات السلامة بسببب الطقس",
+   "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQeEU3OS1yNkFFM0dzWHZpbTBseGRZV3daTFVGUnFsREs2U3FtaE9kQmRpQ1ZOTlZrTmhheVZiOXh5NnBaZnh0SXdwZTVsNUMtOFJtdTBSX21XMFR4S1AxY2N4X2Z4bERhR3MyN1NLNWJBNlNNSXZFS0FHcDg5Y0N1eTRGUG5heVUtdHhuT05MZGdLTWUtajlNdkJkakN2ZWxSYzlxOXlPaU9USEx5SlcxczNJZDJYcEE2b0NTTmp5N3ZmbUdGLW10NDdzRmJ6V1hEQ2NELTAtSWVLUk00YkFZbmhDa1daZ0dINUI4elI5Tld3ZU5uemd5TlBSaTcwVXpRbFFNaGt0d3ljb3hzYXRtdG9PVzJnMHZLdWxldmdieTNHTjJpVDhGbUQtQTVpYnI5ZTE1WFU1aTdKc2RnVmhvcTM3bEdOcjhqRlRYWjQ2VXJYVlN2R2lXNFY2UFdIaDY4UURUdG1jbzRIbjVadnhQOUczUDdNeTA?oc=5",
+   "source": "بوابة أخبار اليوم الإلكترونية",
+   "published": "2026-12-02T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "أرقام التواصل مع هيئة السكة الحديد وتقديم الشكاوى والمقترحات .. تعرف عليها",
+   "url": "https://news.google.com/rss/articles/CBMiogRBVV95cUxQWnZGSmNWdVM3VDhmV1M0V0lvaGdTaUxOWDh1MEFER0VEQlZBcXpqRUpOazdObHNHMUd6YmphN1lEanE4X2xtV0lMcVRWc2dPQjVwOXM5YThtWnJSbGpobmhhVzgtU2J4U2xEU2RVR0ItNERFdE93djlRWHF2azR4V211U1JfeVVyNEQyWWRibTRFZVZxZGstYVhUOFF6ZE1KdXA3Y1ZSeUppY1FVem8yelV6M0FxTGo0bzJlWVNtbkc2QWtqbHRMWHVfTm5fdU9UcjFnZ2t6c19Fb1ZIb3l1YUJYV0dNVEpVY0dMRU9zdkE4bkl2UWtVS3Q2ckpweXRKLTFqckgtNW9SUUo4NHY5N2dTUHN5V2FsX01UUnlfeml1bHBEb2ZIV1hqM05CeDBuUHlBWi1hZXJEQ2FUYUs1VlRxQzdmTjNWUENmbFRFUW00TlVjdFlVc1B0Qnk4bDZrZHhTZGUzdVk1Y3ctcnBPdWU3RDlWdWNVZGNqajgtTUtqMlMtZWZBT1dXSVlWdGU1dHItYkdKa0xDd21vRUYtd3UxRUwzeTluNEhKMUd1OENiaVpMQkItOFVVWGRkYXNYQ1JpVWlmckphNlZtZnh5TjQyb3J2c0NuanNkQU5wV2VTWmppNVlBTVZqS2NNc19YUUdfQl9YM2xzbURIVUcwQWYtVGNCM0FGT3V0dUJZbUc0SEJyY2RZS3ZFM2owWUFvUWc?oc=5",
+   "source": "صوت الأمة",
+   "published": "2026-12-01T20:11:00Z",
+   "via": "Google News",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "تعرف على أرقام التواصل مع هيئة السكة الحديد وتقديم الشكاوى والمقترحات",
+   "url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxOTXUyTW1iR3VKbmtYNFB4bWhDTzNKWmNfUFlCN1VHZFktWnJRZTY3c0VpN1g1M2RnY09kVnNrM1lyUk5CVWhXNTFCZ1pCeHFWTHBMMU5WNWhpM1YyUUFKWFZ5T1QwdWZQVXBwM0FwYXNvYmY2LVl4V1BWeXlNc2E1c3QwQ1lULS1rcTd3Rlk5cEs3ZjRKMlM1d1ItNnFJVHc0c3JvLXRxbV9YWU14cmQyNHBDMXZLdlI1Y2dJbTN5Mlp2dFFZeWdjX255aFZDZW5wNjZHcVhGWXRPX0VuckNZTkdTN09DV3VXYXNhNWF5UzR6MjQyQm5YaXpXeDhOMTE2Vmd6NmpKODI4SVpkalVfc2Q3V1ItbkY5TWxuVDdCaUkzdURlUHdyVUl1eVZwdF81ekhMWGlLLVlULWhHYzRQMFdiWGFCcWJmdGtzeW80VXJtUFktMGd6cXlxRzZqNDVVdFpkR2RoamJ6X2FLVmVPSElPWGVyYWExVHlwU0o4cVZtS0VJLWhtOXF2eDJHSjBXR0pxUXVnOWFJNWhoVWVaUElNc1dOeWJoQlljT2FzdGo0TjJyc3BhWm5fMDluUzB5Y3c1V3pMVWoxMGRCVlpFdmNpMzVsMjZLUm41a210bE5tdUtINTBFQnJTSFhOd9IB6ANBVV95cUxQMElnUVJHMVlDUVpEbC04cmYxcTdDV1U5QjNvV3J2ZE5DcHBvZzFqaFNMdHNVeDlxXzAxT1NtVHBBcVFFNTZESUpHaHhJYU9meHVUVjFlWGlsbjRxY01nNU9SazNEX3lmRE5uTEI1Z04tSTItdUVNVUJhWTE0VW9YWHNOWDVodW9KMWpfeFpoZk5ZeUNYVEh5anBweWFoeVNNOGFVaGJXNDY0eDVPR1hFYWc2N09rSndMZW0yQ1hmN19NM1lCNVZpeC1oUDdnekx4c3ZmVjRhWEJyOUVRVzRTSlRYRWdHZzBEbV9YWWhtRUlza3VMRDFKd2RlZXVoZGEzWERfZ0RhR1lFZXJnRFJ5UWJjR2JaUlF4aWtvMVpLOHlzRVpkcHBhSjBOSlhDZ0dwYk9MTVQtQUlqVHJxZ3ROZC1mM0NvUTJHSVFWc045QVlGOU1TNmQ1MUdfN1BlRXUtNnk0V3BMRWJiRzg2ZWw0a28xNFpPX3ZlczBSdERtZWVkZVZHNl9WOFkyTmdPV2Y4SUlKSmN4QWRGNnYwdUNOWkJ5MnZ2MXIzUTBGWVF3TlBWSTRPOHdsRkRwdm9xNFBCSFhWRXZ2Wk1fMlEyek9nTmJZT01rellSOXhiVVkyTW8weEhrSUNJQg?oc=5",
+   "source": "اليوم السابع",
+   "published": "2026-12-01T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "تخفيضات 50%.. خدمات استثنائية تقدمها السكة الحديد لكبار السن وذوي الهمم",
+   "url": "https://news.google.com/rss/articles/CBMiggRBVV95cUxOemJGT0J0XzZnWFl3TDlsRWRkWjFTdnR6ZDZ2ZFFPY1ctLXB0bHhycDVqODBfYkg3cEQ5OWlDWEZsV2ozZnFwLWFlNmVLOTJ0UEw3R2pFMGhCSExkRFFzZk82czV5UjRGd1oxb0VfbXo5NmpVdWNTZkZuWjVvMDBleUVRRlNPV3hIVWFqTHIweFE0SHFKTXdyWVY0d2x0TmNqRmlJRHlEVld0cEh4MDlINHU5UEFJemkxY0Q1UHZuTDJ0NXc2a3hVUkNZREFOUDR6cFJITXRycDlhV2JNelBwMnJoakpMdER6bEFnMDR1YUVDR0tmVTI1NlJpWlVwai1IeW1BWXc4M3RUQWJxR3I0eWtEUHJaTEo3NzRUVjdHc2V3UDhPeWM3RC1CRWtEeXp5RnBqRkF1OUhpMWZqQlBodlBneHJXazZMRUVuakFzSTNOZ0t4czdnRmhMcGFIcFhFdnFXV1Rva2tFUkYwYlNQNGtrbDNVWWZBNUtDM1BUb3JRb3p1bWRZRGlxUmw5emVNUnYxODJ5bXVqVlA0M2xIS1VjQ0lkTnZvTWxWcmZ6UHZRdFNtRlRyeU05WkJ6TDhFUm1QbGdOakdQYmFHR0doZHI0dEJlN1JiTExIaGVPNnROZ2N3YmczYnF4Ql9DZHBBLXZoVGFOdG9QZWZMY2kyQ1hR0gH8A0FVX3lxTE1ndEZxa1lEeGhSdS0yWjRhZG5VTDFuRjNjVDNITUxNQldpZmV6LXlNMXVKb2luQ3ZESDZ6NHJ5TzgtOWoyX1V2RHYtODdsNDk3YjR5ckJma1ZiT1lpMFNWV3QtcWtkelpSNW5CVDdjSFBrOUR2Vmt5emh3V00zaXBmVUc3TzhmOVh6UGlUZWZtV3dWSEQ1QnhUcmYzSURTYlcxMlJJNmJiMDR5S2sxWlpmUFRnUDR1Q3V3bHR2RHpJVUJzZ1NYU1MxS3F3SEcyNUxRVktIZjZ1c1l3UktqakN3YktaSlNwdVhqWTNhRlBQdHRjcEhhRVoyY1VucDM0UE1HejFUcEJ5ZVJObDNVa0FIZ1RYQ0luVnFFOHhrNlRROTUzRjFydmxiQ04wTVVlNHV0cmxxYXFvUXdCNkw1NHlYZ0RFaVh1Wk1kQWh4eTdEZVFicVpjWWwyMGlpcENCM2FDdmZGTENqYkJPZFo0bGpySGZ1Q0txWS1YbnNkNko1UTBFM0dJWktENE9nbllKQTJnQTZHM3FjQThDa0QtZnM5OVlORXpMTWZGdVpzdG1ROXBFWGs1aDFDUTNZbWFDR0tXSG1FVFBLUUlRWEstRUlHbFNFMTYzdThwSXBuQUNNU3JUeEhRZzN3dEc0VHI5U0dSd0h6Q1N5VXQtRlQ?oc=5",
+   "source": "اليوم السابع",
+   "published": "2026-11-30T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "3421 وظيفة جديدة بالسكة الحديد.. تفاصيل الفرص والتقديم",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFByTkp6U0lZdDhWOEtfWGFreks2UTBnOEtwUDdtR2pKeXZyWmdrc3VMb25jNHk4eGlSZEZJUEVmZmhzVFliZmlj?oc=5",
+   "source": "صدى البلد",
+   "published": "2026-11-30T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "بالصور- غلق 8 معابر غير قانونية على خط السكة الحديد في البحيرة",
+   "url": "https://news.google.com/rss/articles/CBMikARBVV95cUxQNjdta2wwYnNWM2l6Um9xUDZIYVhPSHhybldxTWx4MVlaZWVNRjR5NmlmV1NTOGdjdzBQR2xjZlBCajhteTluN1JsWVZuNU5NLUwwajRMZGpxVXpJeUViMzZmZXh6WmtQVVhmUThNbzNtb2FPNnJlQXVyS3V1V2dZME5NVDg0eE82UTEwUUg0SUpzSW13MGU5VkRXVFBtVllCRkZ1SHJhUEtSX1g1YzRqa3NRTm0xdG85NmlqZ3c4Z3BiRHl5SDB5djZiSzQ4QnR1UUduWV9CQUxoWi1NaC04aG5pNXQ2b2oxR2ZOMGhzYUM0TVhzT3JYQnJnWDMtMTRlUkJVNENmenZSX1NFQlE5ZFhXY3BxV0k5V3hhd0U1MTVNeklvV3VMVWpGSEVnUVE3Q0x3V3VYZ0V4TjlXb3NsZlpZbWFMQ1FEcE5kcDVHRnd6ZDRXaDZfTGwyWlRqVzlVUUNGYnpEQUdnRE9RS3lVSm5sSWU4N1R6Q3EwQ0hpdXQ2S2FsSEEtdUVucl9aTTMtTTdNWnRDLUJBb2NJM252MlhJbzJYdkZkMkh4dWJ6WFRMMjZzNU8wcDRQY01TcjA3anFKdllHWFZkWjA4VVhNM3VfNmFFRVpPVmZ2dGtMR01GWDFRQy1rTnBRNEpXeTl0RU9HRldERTVkMVdSWWFLSXRPZ01hYmJpeHFsTDl5dUbSAZYEQVVfeXFMTXMyS1lEVjFnbGE0TWhWZEVjVjUzUEhuajR5blhKaTVLR0pjOXJkWUlJb1Q3bENtWk1iTmd5NFJDcmprNEd5ekJqUTZuSG5EOW9OQVc2WGhjR1R0cEdyUWJ1TWFxVlNrNlVvRFc5aU9DeEo3X2V5UGpqc3ZQbUp1NVo2NEN3TE9vMEsyOFZBdURiRGVSX1IwbTg1V1VweVA0QXdibV82ZlE4NmhaZ1Znc2NPeDlXWGNvWDJzcjVpbUwxcFhXWUh1SjdlWUNPTVJnRHdWQTk2VjFTemdkYjh5cUktdzlsM1hMbzktdTZIT09pUkVrVERjd0RhYTNmdklYbk9PQW15dks0dHZRWVotbUNjUlhRQjZwZjJrNkxERW95aEIxdmUtTkF2ckhXbE8yOFdsUFY3NF9IZDVnOGhDUHkxNWthT01QbDlkTDQ3OUY1dEJ1ZFVUcFd0cUdVV2dHVC1CSG05cGpaODFNdmZOak1FdmlxMm5fbnZXNjdpajhhV290aG1Tb2Y1YkVYajA0QTZ4QmhzdHBXbjc3YS14ZEZTQVVscUNlU1VEQzdQSGVyeWYxNy02SlFOemRCOVlCTnd1RGl0eEdrNjM5TThGTVZQWkg0cW1EcHRscEFwYmQtYWd6WTlVMng3ZmhPY2RGWlEwZldEcmpGc3RKaWkxakZmX0o3R1BaZ0c5ZUF6OWZGRG5zbVJ3?oc=5",
+   "source": "Masrawy",
+   "published": "2026-11-30T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "التقديم في وظائف السكة الحديد 2026.. الخطوات والمستندات المطلوبة",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5id05XSHV3WFlnT2xSVmdDUXVKalVOZnhUWVRFd25IbV9CMW44UExTd3FQR29zOGFJd01tS2xvNDR4Qy1PelBOTFlMazdYNFVUTnBzQk5JNl85SGJmM01abDNNUFJsSF9OVzg4a09DX2tmNElxOTdOT1hFc0E?oc=5",
+   "source": "العين الإخبارية",
+   "published": "2026-11-29T08:00:00Z",
+   "via": "Google News",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  }
+ ],
+ "youtube": [
+  {
+   "title": "عمرك سألت نفسك ليه إشارات السكة الحديد ألوانها أحمر وأصفر وأخضر؟",
+   "url": "https://www.youtube.com/watch?v=kH0YbajF-qQ",
+   "source": "أخبار عالم النقل ",
+   "published_text": "قبل 31 دقيقة",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "هيئة السكة الحديد تعلن عن تذاكر سفر أسبوعية ...تعرف على التفاصيل",
+   "url": "https://www.youtube.com/watch?v=4CcQHHiFBlU",
+   "source": "MBC MASR 2",
+   "published_text": "قبل 7 سنوات",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "شوف واحكم بنفسك هدفين زيزو فى السكه الحديد .. مين الهدف الاجمل الاول ولا التانى ..؟! #النادى_الاهلي",
+   "url": "https://www.youtube.com/watch?v=NaJd6CSXYXU",
+   "source": "Abade 305 HD",
+   "published_text": "قبل شهر واحد",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "هذا الصباح | ما الذي يحتوى عليه معهد السكة الحديد؟ جولة خاصة لكاميرا إكسترا نيوز في المعهد",
+   "url": "https://www.youtube.com/watch?v=ia4zJDMawBc",
+   "source": "eXtra news",
+   "published_text": "قبل 6 سنوات",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "السكة حديد .. ماض عريق ومستقبل مشرق #تعليق_صوتي #غير_رسمي #وثائقي",
+   "url": "https://www.youtube.com/watch?v=IqLaqFvasmQ",
+   "source": "Mohammed Izzaldeen",
+   "published_text": "قبل 5 سنوات",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "ليه بيحطوا الحجارة علي خطوط السكة الحديد ..!!",
+   "url": "https://www.youtube.com/watch?v=rG-xdOvipis",
+   "source": "OSHA SALAH",
+   "published_text": "قبل 4 سنوات",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "ملخص مباراة | مسار 3-1 السكة الحديد | دوري المحترفين المصري",
+   "url": "https://www.youtube.com/watch?v=mQwqKVEuMUg",
+   "source": "kora plus",
+   "published_text": "خلال 3 أشهر",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "«المشكلة في التسعير».. الرئيس السيسي منفعلا يكشف أسباب تدهور السكة الحديد في الماضي",
+   "url": "https://www.youtube.com/watch?v=KJbz6sFofvQ",
+   "source": "Sada Elbalad - صدى البلد",
+   "published_text": "قبل 5 سنوات",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "شاهد خطورة اقتحام و عبور مزلقان قطار السكة الحديد والبوابات مغلقة #حوادث_فظيعة #السكك_الحديدية #قطار",
+   "url": "https://www.youtube.com/watch?v=LTCQhO9jqdE",
+   "source": "وجه مصر",
+   "published_text": "قبل 7 سنوات",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "بعد تداول \"فيديو منع راكب قطار بسبب شورت\".. السكة الحديد تقرر فتح تحقيق: لا نتدخل في زي الركاب",
+   "url": "https://www.youtube.com/watch?v=vso_o8zF6j4",
+   "source": "العربية مصر",
+   "published_text": "قبل سنة واحدة",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "3421 وظيفة في السكة الحديد بمؤهل متوسط.. التقديم يقفل 13 ديسمبر",
+   "url": "https://www.youtube.com/watch?v=MP73KYY7ppw",
+   "source": "العربية 24 | أنباء الدول العربية",
+   "published_text": "قبل أسبوعين",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "ملخص مباراة | السكة الحديد 0-0 الإسماعيلي | دوري المحترفين المصري",
+   "url": "https://www.youtube.com/watch?v=voJ6gIVYkE8",
+   "source": "kora plus",
+   "published_text": "قبل شهرين",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "أهداف مباراة | الأهلي - السكة الحديد | 3-0 | دور الـ 32 من كأس مصر",
+   "url": "https://www.youtube.com/watch?v=3pw9LVbFdWw",
+   "source": "ON Sport",
+   "published_text": "قبل شهر واحد",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "وزير النقل : متوسط رواتب العاملين فى السكة الحديد 8 ألاف جنيه شهريا",
+   "url": "https://www.youtube.com/watch?v=lfX7puxbcjs",
+   "source": "Sada Elbalad - صدى البلد",
+   "published_text": "قبل 4 سنوات",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "Railway Engineering | هندسة السكة الحديد | شرح لوحة التشغيل بالبرج وإعداد الطرق",
+   "url": "https://www.youtube.com/watch?v=ZBZOw1zFrIk",
+   "source": "AhmedAAbulkhair",
+   "published_text": "قبل 6 سنوات",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "رسالة من مواطن لركاب السكة الحديد",
+   "url": "https://www.youtube.com/watch?v=jWJUhYvqbhI",
+   "source": "الهيئة القومية لسكك حديد مصر",
+   "published_text": "خلال 4 أشهر",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "ياترى ايه وظيفة جرار الإمداد وجرار الدليل في السكة الحديد ؟",
+   "url": "https://www.youtube.com/watch?v=04EOLr7MtM8",
+   "source": "أخبار عالم النقل ",
+   "published_text": "قبل 3 سنوات",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "كل المعلومات عن مدارس السكة الحديد بعد الاعداديه",
+   "url": "https://www.youtube.com/watch?v=mO1EtNmG3ac",
+   "source": "مستر محمد ربيع",
+   "published_text": "قبل 5 سنوات",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "🔥 أهداف مباراة الأهلي 3-0 السكة الحديد | صواريخ زيزو وهدف عالمي من عمر الساعي! 🔴⚽",
+   "url": "https://www.youtube.com/watch?v=NbBOpaV7gQ0",
+   "source": "Foot Arena",
+   "published_text": "قبل شهر واحد",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "يركب القضبان: آلية ميكانيكية لتركيب خط السكة الحديد بدقة وسرعة",
+   "url": "https://www.youtube.com/watch?v=EsBnq1iHte8",
+   "source": "Grassroot Rural Works",
+   "published_text": "خلال 3 أشهر",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "سكك حديد مصر - قطارات مصرية الجزء الثاني - Egyptian Trains 2026 Part 2",
+   "url": "https://www.youtube.com/watch?v=jr9b-Zy6TGM",
+   "source": "Mena Mano",
+   "published_text": "خلال 4 أشهر",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "كيفية التسجيل والشروط لحجز تذاكر قطارات سكك حديد مصر",
+   "url": "https://www.youtube.com/watch?v=vk6fz9tr0Zs",
+   "source": "تجربتي - tgrobaty",
+   "published_text": "قبل سنة واحدة",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "سكك حديد مصر - قطارات مصرية - Egyptian Trains 2026",
+   "url": "https://www.youtube.com/watch?v=sC-4nZPB1PE",
+   "source": "Mena Mano",
+   "published_text": "خلال 6 أشهر",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "سكك حديد مصر",
+   "url": "https://www.youtube.com/watch?v=M2tkzQB6xlk",
+   "source": "emilzaki",
+   "published_text": "قبل 17 سنة",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "شوف وحش السكة الحديد الجديد , مصر تشغل أسرع الة في بناء خطوط السكة الحديد بمشروع القطار السريع",
+   "url": "https://www.youtube.com/watch?v=PIJHEI41AKY",
+   "source": "بانوراما مصر - PANORAMA",
+   "published_text": "قبل سنة واحدة",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "الجزء الاول - قطارات سكك حديد مصر ٢٠٢٤ - Trains Railways Egypt 2024",
+   "url": "https://www.youtube.com/watch?v=0rh-SQ4VxnE",
+   "source": "Ahmed Omran",
+   "published_text": "قبل سنتين",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "قطارات سكك حديد مصر ٢٠٢١ الجزء الأول | Egypt Railways Trains 2021 Part 1",
+   "url": "https://www.youtube.com/watch?v=6ZdjKI8E7-E",
+   "source": "Mohamed Reda",
+   "published_text": "قبل 5 سنوات",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "تحميل تطبيق سكك حديد مصر Egyptian National Railways",
+   "url": "https://www.youtube.com/watch?v=L50-BVSWBmI",
+   "source": "Ahmed Elserafy",
+   "published_text": "قبل سنة واحدة",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "قطارات سكك حديد مصر ٢٠٢٥، الجزء الثاني - Egyptian Railways trains 2025, part 2",
+   "url": "https://www.youtube.com/watch?v=yEv5oUVp_CI",
+   "source": "Amr Veto - عمرو ڤيتو",
+   "published_text": "قبل سنة واحدة",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "قطارات سكك حديد مصر ٢٠٢٥ - Trains Railways Egypt 2025",
+   "url": "https://www.youtube.com/watch?v=8osIEVUTs30",
+   "source": "Mena Mano",
+   "published_text": "قبل سنة واحدة",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "الجزء الثاني - part 2 قطارات سكك حديد مصر ٢٠٢٤ - Trains Railways Egypt 2024",
+   "url": "https://www.youtube.com/watch?v=PeVX7sB10Jg",
+   "source": "Ahmed Omran",
+   "published_text": "قبل سنتين",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "قطارات سكك حديد مصر ٢٠٢١ 🇪🇬 Trains Railways Egypt  2021",
+   "url": "https://www.youtube.com/watch?v=jQ6UgNMR4Ik",
+   "source": "Ahmed Omran",
+   "published_text": "قبل 5 سنوات",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "سكك حديد مصر - قطارات مصرية 2017 - Railways Egypt - Egyptian trains 2017",
+   "url": "https://www.youtube.com/watch?v=tRVL5PxX2bg",
+   "source": "Mena Mano",
+   "published_text": "قبل 9 سنوات",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "خطوات حجز قطارات سكك حديد مصر بفودافون كاش",
+   "url": "https://www.youtube.com/watch?v=RfQHEEHYe_4",
+   "source": "تجربتي - tgrobaty",
+   "published_text": "قبل 3 سنوات",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "فيلم سكك حديد مصر شامل 2023 -قطارات مصرية -Egyptian trains-trainz 2019-جرار الامريكي-الكندي-الهنشل",
+   "url": "https://www.youtube.com/watch?v=a5Eu1M8PsFE",
+   "source": "hossam hassan el rossye trainz egypt",
+   "published_text": "قبل 3 سنوات",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "Trains Railways egypt 2019 - قطارات سكك حديد مصر ٢٠١٩",
+   "url": "https://www.youtube.com/watch?v=LDt1QhzU2k4",
+   "source": "Ahmed Omran",
+   "published_text": "قبل 7 سنوات",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "[الجزء الثالث]قطارات سكك حديد مصر ٢٠٢٢ - Trains Railways Egypt 2022",
+   "url": "https://www.youtube.com/watch?v=CpjRnOe1isg",
+   "source": "Ahmed Omran",
+   "published_text": "قبل 4 سنوات",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "رئيس هيئة السكة الحديد يكشف حجم التطور في خلال الـ 10 سنوات الماضية",
+   "url": "https://www.youtube.com/watch?v=P7P3ko1q4vA",
+   "source": "Al Nahar TV",
+   "published_text": "قبل 4 سنوات",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "هيئة السكك الحديدية تطلق فيلمًا توعويًا يرصد الجهود المتواصلة لإعداد وتجهيز القطارات",
+   "url": "https://www.youtube.com/watch?v=Lsw934jM4YI",
+   "source": "الهيئة القومية لسكك حديد مصر",
+   "published_text": "خلال 4 أشهر",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "رئيس هيئة السكة الحديد لإكسترا نيوز: بدأنا مشروع كبير لتطوير المزلقانات وسننتهي منه عام 2021",
+   "url": "https://www.youtube.com/watch?v=ElGEKHCcoaY",
+   "source": "eXtra news",
+   "published_text": "قبل 7 سنوات",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "لقاء خاص مع المهندس سامى عفيفي نائب رئيس هيئة السكة الحديد عن آخر مستجدات تطوير السكة الحديد",
+   "url": "https://www.youtube.com/watch?v=fqU1km9t2sA",
+   "source": "الهيئة القومية لسكك حديد مصر",
+   "published_text": "قبل 6 سنوات",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "لقاء خاص مع المهندس اشرف رسلان رئيس هيئة السكة الحديد على هامش استقباله العربات الجديد",
+   "url": "https://www.youtube.com/watch?v=kdGMBvcsYZk",
+   "source": "الهيئة القومية لسكك حديد مصر",
+   "published_text": "قبل 6 سنوات",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "هيئة السكة  الحديد: تغيير رقم الخط الساخن المختصر من 147 إلى 15047 من أول يوليو المقبل",
+   "url": "https://www.youtube.com/watch?v=XmSD5QTJhj4",
+   "source": "صباحك مصري",
+   "published_text": "قبل 7 سنوات",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "لقاء خاص مع رئيس هيئة السكة الحديد على هامش استقباله الدفعة الاولى من العربات الجديدة للسكة الحديد",
+   "url": "https://www.youtube.com/watch?v=MQSSbApM6Ls",
+   "source": "الهيئة القومية لسكك حديد مصر",
+   "published_text": "قبل 6 سنوات",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "هذا الصباح | رئيس هيئة السكة الحديد في حوار خاص عن القطارات الجديدة على خطوط الصعيد",
+   "url": "https://www.youtube.com/watch?v=myptvs__KMg",
+   "source": "eXtra news",
+   "published_text": "قبل 6 سنوات",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "هيئة السكة الحديد تعلن عن 1750 وظيفة شاغرة بالقاهرة والمحافظات",
+   "url": "https://www.youtube.com/watch?v=3i1fY55fDQU",
+   "source": "وزارة النقل المصرية",
+   "published_text": "قبل 5 سنوات",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "وزير النقل ورئيس هيئة السكة الحديد يتفقدا عدد من القطارات الجديدة بمحطة سكك حديد مصر",
+   "url": "https://www.youtube.com/watch?v=yEZARrAYetc",
+   "source": "الهيئة القومية لسكك حديد مصر",
+   "published_text": "قبل 6 سنوات",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "رئيس هيئة السكة الحديد: وفرنا كمامات للمواطنين داخل محطات السكة الحديد",
+   "url": "https://www.youtube.com/watch?v=uAusBu6hzwQ",
+   "source": "صباحك مصري",
+   "published_text": "قبل 6 سنوات",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "رئيس هيئة السكة الحديد :يوضح تفاصيل قرار وقف سائقى فيديو المخدرات عن العمل وإحالتهم للتحقيق",
+   "url": "https://www.youtube.com/watch?v=aolTd_hvzKE",
+   "source": "Dream TV Egypt",
+   "published_text": "قبل 9 سنوات",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "المواجهة| رئيس هيئة السكة الحديد يكشف عن خطة \"النقل\" لتطوير مرافق السكة الحديد",
+   "url": "https://www.youtube.com/watch?v=MM09XCDOaz4",
+   "source": "eXtra news",
+   "published_text": "قبل 8 سنوات",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "خطوات حجز مقعدك عبر «أبلكيشن» هيئة السكة الحديد الجديد",
+   "url": "https://www.youtube.com/watch?v=3GNTtNeUOrM",
+   "source": "AlmasryAlyoum المصري اليوم ",
+   "published_text": "قبل 8 سنوات",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "هذا الصباح| وصول دفعة جديدة من العربات الروسية.. رئيس هيئة السكة الحديد يكشف التفاصيل ويوضح المميزات",
+   "url": "https://www.youtube.com/watch?v=eaIRfr1upAY",
+   "source": "eXtra news",
+   "published_text": "قبل 6 سنوات",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "المواجهة| رئيس هيئة السكة الحديد يشرح كيفية تطوير الهيئة بعد توجيهات الرئيس السيسي",
+   "url": "https://www.youtube.com/watch?v=x2WqX4aci3s",
+   "source": "eXtra news",
+   "published_text": "قبل 8 سنوات",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "مسابقة تعيين 2500 وظيفة لجميع المؤهلات بفروع هيئة السكة الحديد 2021 - 2022 التفاصيل كاملة من هنا 👇",
+   "url": "https://www.youtube.com/watch?v=9EC5VkF15Uw",
+   "source": "وظـائف ومـعلومات Hammouda Shehata",
+   "published_text": "قبل 5 سنوات",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "وزير النقل  رئيس هيئة السكة الحديد يشهدان الانطلاقة الجديدة لقطارات السكك الحديدية عالية المستوى",
+   "url": "https://www.youtube.com/watch?v=CLItffMzPOo",
+   "source": "الهيئة القومية لسكك حديد مصر",
+   "published_text": "قبل 6 سنوات",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "هيئة السكة الحديد"
+   ]
+  },
+  {
+   "title": "أندية منسية | أقدم نادي في مصر والشرق الأوسط .. حكاية نادي السكة الحديد",
+   "url": "https://www.youtube.com/watch?v=bpHSexrBNZM",
+   "source": "Docan - دُكان ",
+   "published_text": "قبل سنتين",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "نادي السكة الحديد"
+   ]
+  },
+  {
+   "title": "يوم فى نادى السكه الحديد  الرياضى",
+   "url": "https://www.youtube.com/watch?v=14RcG7QtTYc",
+   "source": "يوميات عائله علاء ",
+   "published_text": "قبل 4 سنوات",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "نادي السكة الحديد"
+   ]
+  },
+  {
+   "title": "خروجة ماتتفوتش! ألعاب مائية وانتعاش في نادي السكة الحديد!",
+   "url": "https://www.youtube.com/watch?v=LhTruB9mG0A",
+   "source": "فسح وخروجات حياة",
+   "published_text": "قبل سنة واحدة",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "نادي السكة الحديد"
+   ]
+  },
+  {
+   "title": "صباح ONTime - استعدادات نادي السكة الحديد لمنافسات دوري المحترفين",
+   "url": "https://www.youtube.com/watch?v=ECISCozTq3E",
+   "source": "ON Sport",
+   "published_text": "قبل 3 سنوات",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "نادي السكة الحديد"
+   ]
+  },
+  {
+   "title": "ملخص مباراة | السكة الحديد 1-2 مسار | دوري المحترفين المصري",
+   "url": "https://www.youtube.com/watch?v=W29Os310Koo",
+   "source": "kora plus",
+   "published_text": "خلال 9 أشهر",
+   "published": null,
+   "via": "YouTube",
+   "kw": [
+    "نادي السكة الحديد"
+   ]
+  }
+ ],
+ "telegram": [
+  {
+   "title": "أما الأسر في الخُمسين الثاني والثالث للثروة، أي عماد الطبقة الوسطى الدنيا والوسطى، فسجلت أدنى مستويات التغطية عند 55%إلى 56%، لأنها تخسر التأمين الرسمي في سوق العمل وتفقد",
+   "text": "أما الأسر في الخُمسين الثاني والثالث للثروة، أي عماد الطبقة الوسطى الدنيا والوسطى، فسجلت أدنى مستويات التغطية عند 55%إلى 56%، لأنها تخسر التأمين الرسمي في سوق العمل وتفقد في الوقت ذاته أهلية الحصول على التحويلات النقدية الموجهة للأشد فقراً. ولا عجب بعد ذلك أن يكشف تقرير البارومتر العربي في دورته التاسعة الصادر في مارس 2026 أن 72% من المصريين يصفون الوضع الاقتصادي بأنه سيء (45%) أو سيء جداً (28%)، وأن 60% منهم يضعون الاقتصاد في صدارة التحديات الأكثر إلحاحاً التي تواجه البلاد، مقابل 47% قبل أربع سنوات. مراجعة فرضية “سياسة بلا اسم” بعد قراءة هذه التراكمات الرقمية المتقاطعة، أجدني مدفوعاً إلى مراجعة إحدى نتائج مقالي السابق في “مصر 360”. فقد كتبتُ آنذاك أن سياسة تكاليف المعيشة في مصر تعمل خارج قنوات القرار، وأنها تكتفي ببناء ما يشبه “حق النقض الصامت” الذي يقيّد اندفاع السلطة ولا يصنع بدائل. غير أن تفحص بحث الدخل والإنفاق يدفعني إلى صياغة أدق. سياسة تكاليف المعيشة في مصر لم تعد بلا قناة مؤسسية؛ لديها قناة بالفعل، لكنها تعمل في اتجاه واحد من أعلى إلى أسفل. تتضح معالم هذه القناة في التصميم التقني لمعادلة الفقر والحماية. تحدد الدولة خطوط الفقر المادي السنوية للفرد بين ما يقارب 2,127 إلى 2,372 جنيهاً شهرياً للفرد الواحد، وتحدد خطوط الفقر المدقع بين 17,049 و19,408 جنيهات سنوياً. ثم تقيس نجاح سياستها بمعيار وحيد هو كفاءة الاستهداف الضيق، فتبرز المذكرة الإيضاحية بفخر أن نحو 70% من المستفيدين من برنامج “تكافل وكرامة” هم من الفقراء، وتشيد بانخفاض الفقر في مراكز “حياة كريمة” بالوجه القبلي. نحن أمام صراع بين مفهومين متناقضين للحماية. الأول تتبناه الدولة ويجعل الحماية أداة ضبط لإدارة الحد الأدنى من الكفاف ومنع الانفجار الاجتماعي عبر برامج انتقائية ومبادرات رئاسية محددة النطاق. والثاني ينشده المجتمع بوصفه حقاً عاماً في الأمان الاقتصادي وجودة المرافق والخدمات العامة. ويمنحنا مؤشر الفقر متعدد الأبعاد في المسح الجديد جسراً مباشراً نحو كوارث البنية التحتية، التي ناقشتُها في مقالي الأول عقب حريق الطريق الدائري عند الوراق وتصادم القطارين في العياط. ارتفع الفقر متعدد الأبعاد وفق المنهجية الوطنية، التي تضم سبعة أبعاد وتسعة عشر مؤشراً، من 21.3% عام 2021/2022 إلى 23.8% عام 2023/2024. وأقرت المذكرة الإيضاحية بأن انقطاعات الكهرباء مثّلت أكبر تحدٍ واجه الأسر خلال فترة المسح، في مقابل تحسن نسبي في الوصول الشكلي إلى المياه النظيفة والصرف الصحي والسكن. هنا يكمن الخلل البنيوي في فلسفة القياس الرسمية. تكتفي الدولة بسؤال هل دخلت ماسورة المياه إلى المنزل أو وصل سلك الكهرباء إلى القرية، لكنها تتجاهل سؤال الأمان والجودة والكلفة الكلية للحياة. لا يقيس مؤشر الفقر متعدد الأبعاد ما إذا كان الطريق الذي يُدفع مقابله مليارات الجنيهات آمناً من ناقلات الوقود المشتعلة، ولا ما إذا كانت المدرسة تغني عن الدرس الخصوصي، ولا ما إذا كان القطار يصل بركابه دون تصادم. وحين تنفجر كارثة الوراق أو العياط، فإنها تكشف فجوة الأمان نفسها التي أسقطتها الجداول الرسمية من حساباتها. على هذا الضوء يتضح أن التراكم الإحصائي لا يقل دلالة عن الصدام اليومي على الطرقات أو الغضب على منصات التواصل. فالدولة التي تحاول إدارة الكفاف عبر تأجيل الأرقام عامين، وتقليص مساهمة الدعم العيني إلى 3.7%، وتحميل كبر حجم الأسرة مسؤولية إفقار سبعين في المئة من العاملين بأجر، تجد نفسها أمام مجتمع يعيش في عجز سنوي بين دخله وإنفاقه وتآكل في شبكاته الأهلية. وبذلك يتبدل السؤال الذي ينبغي أن يشغل التحليل السياسي اليوم. لم يعد السؤال هو ما إذا كانت سياسة تكاليف المعيشة تملك قناة أم لا، بل متى ينكسر احتكار الدولة لتعريف الحماية وتوقيت إعلان الرقم، قبل أن يفرض التآكل المتزامن للأجور والأمان العام تعريفه الخاص على الشارع والسياسة. <p>The post ما فاتني في مقال سياسة بلا اسم first appeared on masr360.</p> https://masr360.net/2026/12/29/%d9%85%d8%a7-%d9%81%d8%a7%d8%aa%d9%86%d9%8a-%d9%81%d9%8a-%d9%85%d9%82%d8%a7%d9%84-%d8%b3%d9%8a%d8%a7%d8%b3%d8%a9-%d8%a8%d9%84%d8%a7-%d8%a7%d8%b3%d9%85/",
+   "url": "https://t.me/Egypt_News/1905614",
+   "source": "اخبار مصر",
+   "published": "2026-12-29T10:06:06+00:00",
+   "via": "Telegram",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "وشدد عبد الغفار على أهمية الالتزام بالإجراءات الوقائية، وعدم التهاون مع أعراض العدوى التنفسية، بما يسهم في الحد من انتشار الفيروسات وحماية الأطفال والمواطنين. وأكد أن الو",
+   "text": "وشدد عبد الغفار على أهمية الالتزام بالإجراءات الوقائية، وعدم التهاون مع أعراض العدوى التنفسية، بما يسهم في الحد من انتشار الفيروسات وحماية الأطفال والمواطنين. وأكد أن الوزارة تتابع الوضع الوبائي بشكل مستمر، وتعمل على تعزيز جاهزية المنشآت الصحية لاستقبال أي حالات محتملة، مشيرًا إلى أن الالتزام بالإجراءات الاحترازية يبقى الضمانة الأساسية للحد من انتشار الفيروسات التنفسية خلال الفترة المقبلة. وشدد وزير الصحة على أن حماية الأطفال وكبار السن وأصحاب الأمراض المزمنة تبدأ من الالتزام بالكمامة والنظافة الشخصية والتباعد الاجتماعي، داعيًا الأسر إلى عدم إرسال أطفالها إلى المدرسة عند ظهور أعراض العدوى عليهم. تحرك حكومي واسع لتأمين السلع والوقود.. وتنسيق مكثف مع البنك المركزي رئيس الوزراء مصطفى مدبولي قالت مصادر بالحكومة إن هناك تنسيقا كامل مع البنك المركزي لتأمين احتياجات البلاد من السلع الأساسية والمنتجات البترولية، وضمان انتظام الإمدادات في ظل التطورات المتسارعة التي تشهدها المنطقة. وتابع رئيس الوزراء مصطفى مدبولي خلال اجتماع ضم محافظ البنك المركزي حسن عبد الله، ووزير المالية أحمد كجوك، ووزير البترول والثروة المعدنية كريم بدوي، جهود توفير الاعتمادات المالية اللازمة لتأمين المخزون الاستراتيجي من السلع والمنتجات البترولية إلى جانب الإجراءات المالية والتدابير المطلوبة لدعم توافر مستلزمات الإنتاج والاحتياجات الأساسية. يأتي هذا التحرك في وقت تفرض التطورات الإقليمية والدولية تحديات متزايدة على أسواق الطاقة وسلاسل الإمداد، مع ما يمكن أن تترتب عليه من تقلبات في أسعار النفط وتكاليف النقل والشحن وتوافر بعض السلع الأساسية. ولم يتضمن البيان الصادر عن الاجتماع الإعلان عن نقص في السلع أو الوقود، أو الكشف عن حجم المخزونات الحالية ومدد كفايتها، لكنه أشار إلى متابعة الإجراءات اللازمة لتعزيز الجاهزية وضمان استمرار توافر الاحتياجات الأساسية والمواد البترولية. القوى العاملة بالنواب توافق على مد الدورة النقابية عامًا.. وتؤجل تعديلات قانون النقابات لحين إجراء “حوار مجتمعي” اجتماع لجنة القوى العاملة بالنواب وافقت لجنة القوى العاملة بمجلس النواب خلال اجتماعها، أمس الاثنين، على استمرار الدورة النقابية العمالية الحالية لمدة سنة. وقررت اللجنة تأجيل نظر باقي التعديلات المقدمة من الحكومة إلى شهر يناير لإجراء حوار مجتمعي موسع يستمر خلال شهري يناير وفبراير. وقال حسن رداد، وزير العمل، إنه يرحب بكافة المقترحات والرؤى التي تستهدف تطوير العمل النقابي والمنظومة النقابية، بما يتوافق مع حرية التنظيم النقابي ويحقق مصالح العمال والتنظيمات النقابية. وأضاف: أي مشروع مقدم من الدولة أو النواب نرحب به ما دام يحقق المطلوب. وكانت منظمات حقوقية معنية بشؤون العمل- بينها دار الخدمات النقابية والعمالية، والمركز المصري للحقوق الاقتصادية والاجتماعية، والمبادرة المصرية للحقوق الشخصية ـ سبق وأعلنت رفضها للتمديد منذ بدء طرح فكرة التمديد الثاني في أكتوبر 2026، واستندت في موقفها إلى أن تمديد الدورة للمرة الثانية (بعد تمديد أول لمدة 6 أشهر بموجب القانون رقم 74 لسنة 2026) يُطيل بقاء مجالس إدارات انتهت ولايتها، ويُفرغ مبدأ دورية الانتخابات من مضمونه. وحذرت من أن استمرار المجالس دون تجديد تفويضها من الجمعيات العمومية يُضعف الرقابة العمالية، ويعوق تصعيد قيادات شابة وجديدة، ويُكرّس التدخل الإداري في شؤون النقابات، بما يخالف الدستور والمعايير الدولية. ارتفاع حصيلة ضحايا انهيار عقار أسيوط إلى 15 أربع وفيات بينهم طفلتان و15 مصابا انهيار عقار أسيوط كشفت تقارير عن وفاة 4 أشخاص، بينهم طفلتان وعروس لم يمض على زفافها أيام، وإصابة 15 آخرين، إثر انهيار عقار سكني مكوّن من 3 طوابق بحي غرب مدينة أسيوط (منطقة المصلى بشارع علي كاكولا قرب ميدان البدري)، وفقًا للحصيلة الأولية المتداولة اليوم الثلاثاء مع استمرار جهود الإنقاذ ورفع الأنقاض. وكان محافظ أسيوط قد تلقى إخطارا من غرفة العمليات المركزية بالمحافظة يفيد انهيار المنزل، وعلى الفور جرى الدفع بسيارات الإسعاف وقوات الحماية المدنية وفرق الإنقاذ السريع التابعة للمحافظة إلى موقع الحادث، بمشاركة رئيس حي غرب ونوابه، للتعامل الفوري مع الموقف. وكانت محافظة أسيوط شهدت قبل أيام انهيار منزل سكني آخر في مركز ديروط (شرق مزلقان القرشية)، والذي أسفر بدوره عن وفيات ومصابين. إدانات دولية للعدوان الأمريكي على كوبا وجلسة طارئة لمجلس الأمن وترامب يحذر من الرد الهجوم الأمريكي على كوبا دعت دول الاتحاد الأوروبي والبرازيل وكندا والمكسيك وأستراليا الولايات المتحدة إلى ضبط النفس وتجنب تصعيد عسكري جديد في كوبا، مع التأكيد على ضرورة احترام القانون الدولي وسيادة الجزيرة وحق شعبها في تقرير مصيره.",
+   "url": "https://t.me/Egypt_News/1905568",
+   "source": "اخبار مصر",
+   "published": "2026-12-29T08:39:55+00:00",
+   "via": "Telegram",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "السكة الحديد: تعديل مواعيد بعض القطارات بالوجه القبلي اعتبارا من الجمعة المقبل قررت الهيئة القومية لسكك حديد مصر تعديل مواعيد بعض القطارات العاملة على خطوط الوجه القبلي، ",
+   "text": "السكة الحديد: تعديل مواعيد بعض القطارات بالوجه القبلي اعتبارا من الجمعة المقبل قررت الهيئة القومية لسكك حديد مصر تعديل مواعيد بعض القطارات العاملة على خطوط الوجه القبلي، اعتبارا من يوم الجمعة القادمة، حرصا منها على تحسين مستوي الخدمة المقدمة للركاب، والعمل على تيسير حركة تنقلاتهم. وقالت الهيئة، في بيان اليوم، إن جدول التشغيل سيكون على النحو التالي: قطار رقم 982 مكيف (القاهرة – أسوان): تعديل موعد قيامه من محطة القاهرة ليصبح الساعة 13:00 بدلا من الساعة 12:00. https://www.shorouknews.com/news/view.aspx?cdate=29122026&id=71ffc82d-ca2d-4dd8-a1e2-d8734c8a9043",
+   "url": "https://t.me/Egypt_News/1905557",
+   "source": "اخبار مصر",
+   "published": "2026-12-29T08:18:36+00:00",
+   "via": "Telegram",
+   "kw": [
+    "السكة الحديد",
+    "سكك حديد مصر"
+   ]
+  },
+  {
+   "title": "السكة الحديد: اجراء تعديلات في جداول تشغيل بعض خطوط وسط الدلتا اعتباراً من الجمعة 25 ديسمبر 2026 #صدى_البلد",
+   "text": "السكة الحديد: اجراء تعديلات في جداول تشغيل بعض خطوط وسط الدلتا اعتباراً من الجمعة 25 ديسمبر 2026 #صدى_البلد",
+   "url": "https://t.me/ElbaladNews/38959",
+   "source": "صدى البلد",
+   "published": "2026-12-21T17:47:54+00:00",
+   "via": "Telegram",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "مجلس الوزراء يوافق على طلب السكة الحديد للتعاقد على تصنيع وتوريد 500 عربة ركاب مكيفة",
+   "text": "مجلس الوزراء يوافق على طلب السكة الحديد للتعاقد على تصنيع وتوريد 500 عربة ركاب مكيفة",
+   "url": "https://t.me/ElbaladNews/38910",
+   "source": "صدى البلد",
+   "published": "2026-12-16T17:32:12+00:00",
+   "via": "Telegram",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "عودة حركة القطارات لطبيعتها بعد رفع الجرار الخارج عن القضبان بالمنيا",
+   "text": "عودة حركة القطارات لطبيعتها بعد رفع الجرار الخارج عن القضبان بالمنيا",
+   "url": "https://t.me/ElbaladNews/38906",
+   "source": "صدى البلد",
+   "published": "2026-12-16T15:31:26+00:00",
+   "via": "Telegram",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "دون إصابات أو خسائر خروج عربة قطار عن القضبان بالقرب من مغاغة بالمنيا #صدى_البلد",
+   "text": "دون إصابات أو خسائر خروج عربة قطار عن القضبان بالقرب من مغاغة بالمنيا #صدى_البلد",
+   "url": "https://t.me/ElbaladNews/38901",
+   "source": "صدى البلد",
+   "published": "2026-12-16T10:28:38+00:00",
+   "via": "Telegram",
+   "kw": [
+    "السكة الحديد"
+   ]
+  },
+  {
+   "title": "تخفيضات تصل 50%.. «السكة الحديد» تكشف تفاصيل منظومة اشتراكات الجمهور الجديدة #صدى_البلد المزيد || https://www.elbalad.news/7217140",
+   "text": "تخفيضات تصل 50%.. «السكة الحديد» تكشف تفاصيل منظومة اشتراكات الجمهور الجديدة #صدى_البلد المزيد || https://www.elbalad.news/7217140",
+   "url": "https://t.me/ElbaladNews/38883",
+   "source": "صدى البلد",
+   "published": "2026-12-14T19:00:31+00:00",
+   "via": "Telegram",
+   "kw": [
+    "السكة الحديد"
+   ]
+  }
+ ]
+}
