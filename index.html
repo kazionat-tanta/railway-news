@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أخبار السكة الحديد</title>
+<meta name="description" content="كل أخبار السكة الحديد في مكان واحد: صحف ومصادر مصرية، يوتيوب، تيليجرام. يتحدث أوتوماتيك.">
+<style>
+:root{--ink:#12232e;--muted:#5c7480;--line:#dbe4e8;--bg:#f4f7f8;--brand:#0f4c5c;--brand2:#12626f;--chip:#e6eef0;--chipon:#0f4c5c}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;font-size:16px;line-height:1.55}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:10;background:var(--brand);color:#fff;padding:10px 12px 8px;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+h1{margin:0;font-size:19px;font-weight:700;display:flex;align-items:center;gap:8px}
+h1 span.dot{width:9px;height:9px;border-radius:50%;background:#8be28b;display:inline-block}
+.sub{font-size:12px;opacity:.85;margin-top:2px}
+.searchbar{display:flex;gap:6px;margin-top:9px}
+.searchbar input{flex:1;min-width:0;border:0;border-radius:10px;padding:11px 12px;font-size:15px;font-family:inherit;background:#fff;color:var(--ink)}
+.searchbar button{border:0;border-radius:10px;background:#ffffff22;color:#fff;font-size:14px;padding:0 12px;font-family:inherit}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:8px 0 2px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{white-space:nowrap;border:1px solid #ffffff44;background:#ffffff18;color:#fff;border-radius:999px;padding:6px 11px;font-size:13px;font-family:inherit;display:inline-flex;align-items:center;gap:6px}
+.chip.on{background:#fff;color:var(--brand);border-color:#fff;font-weight:700}
+.chip .x{font-size:15px;line-height:1;opacity:.75;padding:0 1px}
+.addkw{display:flex;gap:6px;margin-top:6px}
+.addkw input{flex:1;min-width:0;border:0;border-radius:9px;padding:9px 10px;font-size:14px;font-family:inherit;background:#ffffff1f;color:#fff}
+.addkw input::placeholder{color:#ffffffaa}
+.addkw button{border:0;border-radius:9px;background:#fff;color:var(--brand);font-weight:700;font-size:14px;padding:0 14px;font-family:inherit}
+nav.tabs{display:flex;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:9}
+nav.tabs button{flex:1;border:0;background:none;padding:12px 4px;font-size:14px;font-family:inherit;color:var(--muted);border-bottom:3px solid transparent;font-weight:600}
+nav.tabs button.on{color:var(--brand);border-bottom-color:var(--brand)}
+main{padding:10px 12px 24px;max-width:760px;margin:0 auto}
+.item{background:#fff;border:1px solid var(--line);border-radius:12px;padding:11px 12px;margin-bottom:9px}
+.item h2{margin:0 0 6px;font-size:15.5px;font-weight:600;line-height:1.45}
+.meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:12px;color:var(--muted)}
+.src{background:var(--chip);color:#274d59;border-radius:6px;padding:2px 7px;font-weight:600}
+.kind{background:#fdf0d5;color:#8a5a00;border-radius:6px;padding:2px 7px;font-weight:600}
+.item .go{color:var(--brand2);font-weight:700}
+.more{display:block;width:100%;border:1px solid var(--line);background:#fff;color:var(--brand);border-radius:10px;padding:12px;font-size:15px;font-family:inherit;font-weight:600;margin-top:4px}
+.empty{text-align:center;color:var(--muted);padding:40px 10px;font-size:15px}
+footer{max-width:760px;margin:0 auto;padding:4px 12px 30px;font-size:12px;color:var(--muted);line-height:1.7}
+footer b{color:#3c5a66}
+.loading{text-align:center;color:var(--muted);padding:30px}
+.skel{height:64px;border-radius:12px;background:linear-gradient(90deg,#eef3f5,#e2eaed,#eef3f5);background-size:200% 100%;animation:sk 1.2s infinite;margin-bottom:9px}
+@keyframes sk{0%{background-position:200% 0}100%{background-position:-200% 0}}
+</style>
+</head>
+<body>
+<header>
+  <h1><span class="dot"></span> أخبار السكة الحديد</h1>
+  <div class="sub" id="updated">بيتحمّل…</div>
+  <div class="searchbar">
+    <input id="q" type="search" placeholder="ابحث في كل اللي اتجمع…" autocomplete="off">
+    <button id="clearq" title="مسح البحث">مسح</button>
+  </div>
+  <div class="chips" id="chips"></div>
+  <div class="addkw">
+    <input id="newkw" type="text" placeholder="أضف كلمة مفتاحية (مثال: نادي السكة الحديد)" maxlength="40">
+    <button id="addkw">أضف</button>
+  </div>
+</header>
+<nav class="tabs" id="tabs">
+  <button data-tab="news" class="on">أخبار</button>
+  <button data-tab="youtube">يوتيوب</button>
+  <button data-tab="telegram">تيليجرام</button>
+  <button data-tab="all">الكل</button>
+</nav>
+<main>
+  <div id="list"><div class="skel"></div><div class="skel"></div><div class="skel"></div></div>
+</main>
+<footer id="foot"></footer>
+<script>
+var LS='railway_news_kw_v1';
+var D=null, S={tab:'news', kw:null, q:'', kws:[], shown:40};
+
+function esc(s){return (s||'').replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function txt(it){return ((it.title||'')+' '+(it.text||'')+' '+(it.source||''));}
+
+function loadKws(){
+  var saved=null;
+  try{ saved=JSON.parse(localStorage.getItem(LS)||'null'); }catch(e){}
+  if(!saved || !saved.length) saved=(D.keywords||['السكة الحديد']).slice();
+  S.kws=saved;
+}
+function saveKws(){ try{ localStorage.setItem(LS, JSON.stringify(S.kws)); }catch(e){} }
+
+function relTime(iso){
+  if(!iso) return '';
+  var t=Date.parse(iso); if(isNaN(t)) return '';
+  var d=(Date.now()-t)/1000;
+  if(d<90) return 'دلوقتي';
+  if(d<3600) return 'قبل '+(Math.round(d/60))+' دقيقة';
+  if(d<86400) return 'قبل '+(Math.round(d/3600))+' ساعة';
+  if(d<86400*30) return 'قبل '+(Math.round(d/86400))+' يوم';
+  var dt=new Date(t);
+  try{ return dt.toLocaleDateString('ar-EG',{day:'numeric',month:'long',year:'numeric'}); }
+  catch(e){ return dt.toISOString().slice(0,10); }
+}
+
+function pool(){
+  if(!D) return [];
+  if(S.tab==='all') return [].concat(D.news||[], D.youtube||[], D.telegram||[]);
+  return (D[S.tab]||[]);
+}
+function matches(it){
+  var t=txt(it);
+  if(S.kw){
+    var inkw=(it.kw||[]).indexOf(S.kw)>=0;
+    if(!inkw && t.indexOf(S.kw)<0) return false;
+  }
+  if(S.q){
+    var words=S.q.split(/\s+/).filter(Boolean);
+    for(var i=0;i<words.length;i++){ if(t.indexOf(words[i])<0) return false; }
+  }
+  return true;
+}
+
+function renderChips(){
+  var h='<button class="chip'+(S.kw===null?' on':'')+'" data-kw="">كل الكلمات</button>';
+  for(var i=0;i<S.kws.length;i++){
+    var k=S.kws[i];
+    h+='<button class="chip'+(S.kw===k?' on':'')+'" data-kw="'+esc(k)+'">'+esc(k)+
+       '<span class="x" data-del="'+esc(k)+'" title="شيل الكلمة">×</span></button>';
+  }
+  document.getElementById('chips').innerHTML=h;
+}
+
+function render(){
+  renderChips();
+  var items=pool().filter(matches);
+  var box=document.getElementById('list');
+  if(!items.length){
+    box.innerHTML='<div class="empty">مفيش حاجة مطابقة'+(S.q?' للبحث «'+esc(S.q)+'»':'')+
+      (S.kw?' في «'+esc(S.kw)+'»':'')+'.<br>جرّب كلمة تانية أو شيل الفلتر.</div>';
+    return;
+  }
+  var h='';
+  var n=Math.min(items.length,S.shown);
+  for(var i=0;i<n;i++){
+    var it=items[i];
+    var when=it.published? relTime(it.published) : (it.published_text||'');
+    var kindLabel=it.via==='YouTube'?'يوتيوب':(it.via==='Telegram'?'تيليجرام':'خبر');
+    h+='<a class="item" href="'+esc(it.url)+'" target="_blank" rel="noopener">'+
+       '<h2>'+esc(it.title)+'</h2>'+
+       '<div class="meta"><span class="src">'+esc(it.source||'')+'</span>'+
+       '<span class="kind">'+kindLabel+'</span>'+
+       (when?'<span>'+esc(when)+'</span>':'')+
+       '<span class="go">افتح الأصل ↗</span></div></a>';
+  }
+  if(items.length>n){
+    h+='<button class="more" id="more">عرض المزيد ('+(items.length-n)+' فاضل)</button>';
+  }
+  box.innerHTML=h;
+  var m=document.getElementById('more');
+  if(m) m.onclick=function(){ S.shown+=40; render(); };
+}
+
+function buildFoot(){
+  var st=D.source_status||{}, errs=D.errors||[];
+  var parts=[];
+  if(st.google_news) parts.push('Google News: '+st.google_news+' نتيجة');
+  if(st.direct_feeds!==undefined) parts.push('RSS مواقع: '+st.direct_feeds);
+  if(st.youtube) parts.push('يوتيوب: '+st.youtube);
+  if(st.telegram) parts.push('تيليجرام: '+st.telegram);
+  document.getElementById('foot').innerHTML=
+    '<div><b>المصادر اللي بتتقرا:</b> Google News RSS (صحف ومصادر مصرية: المصري اليوم، اليوم السابع، اليوم السابع، بوابة الأهرام، جريدة المال، صدى البلد…)، '+
+    'خلاصات RSS لمواقع مصرية، بحث يوتيوب، وقنوات تيليجرام عامة (صدى البلد، اخبار مصر).</div>'+
+    '<div style="margin-top:6px"><b>حالة آخر تحديث:</b> '+esc(parts.join(' · ')||'—')+
+    (errs.length?' · '+errs.length+' مصدر مشتغلش':'')+'</div>'+
+    '<div style="margin-top:6px"><b>ملحوظة:</b> كل عنصر جاي من مصدره ومكتوب عليه اسم المصدر، ومفيش أي خبر مكتوب هنا من عندنا. '+
+    'فيسبوك وX مش بيتجمعوا أوتوماتيك لأنهم محتاجين تسجيل دخول أو API مدفوع.</div>';
+}
+
+function boot(){
+  fetch('data/news.json?t='+Date.now()).then(function(r){
+    if(!r.ok) throw new Error('HTTP '+r.status);
+    return r.json();
+  }).then(function(d){
+    D=d;
+    loadKws();
+    document.getElementById('updated').textContent='آخر تحديث: '+relTime(d.generated_at)+' · '+
+      ((d.counts.news||0)+(d.counts.youtube||0)+(d.counts.telegram||0))+' عنصر';
+    buildFoot(); render();
+  }).catch(function(e){
+    document.getElementById('list').innerHTML='<div class="empty">مش قادر أجيب البيانات دلوقتي.<br>'+
+      'جرّب تحديث الصفحة بعد شوية.</div>';
+    document.getElementById('updated').textContent='آخر تحديث: —';
+  });
+}
+
+document.getElementById('tabs').addEventListener('click',function(e){
+  var b=e.target.closest('button[data-tab]'); if(!b) return;
+  S.tab=b.getAttribute('data-tab'); S.shown=40;
+  var btns=this.querySelectorAll('button'); for(var i=0;i<btns.length;i++) btns[i].classList.remove('on');
+  b.classList.add('on'); render();
+});
+document.getElementById('chips').addEventListener('click',function(e){
+  var del=e.target.getAttribute('data-del');
+  if(del){
+    e.stopPropagation(); e.preventDefault();
+    S.kws=S.kws.filter(function(k){return k!==del;});
+    if(!S.kws.length) S.kws=['السكة الحديد'];
+    if(S.kw===del) S.kw=null;
+    saveKws(); render(); return;
+  }
+  var b=e.target.closest('.chip'); if(!b) return;
+  var kw=b.getAttribute('data-kw');
+  S.kw=kw?kw:null; S.shown=40; render();
+});
+document.getElementById('addkw').addEventListener('click',function(){
+  var inp=document.getElementById('newkw');
+  var v=(inp.value||'').trim();
+  if(!v) return;
+  if(S.kws.indexOf(v)<0) S.kws.push(v);
+  inp.value=''; saveKws(); S.kw=v; S.shown=40; render();
+});
+document.getElementById('newkw').addEventListener('keydown',function(e){ if(e.key==='Enter'){ e.preventDefault(); document.getElementById('addkw').click(); }});
+var qi=document.getElementById('q');
+qi.addEventListener('input',function(){ S.q=(qi.value||'').trim(); S.shown=40; render(); });
+document.getElementById('clearq').addEventListener('click',function(){ qi.value=''; S.q=''; S.shown=40; render(); });
+boot();
+</script>
+</body>
+</html>
